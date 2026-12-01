@@ -3,48 +3,48 @@ LIB1
 还珠楼主
 江湖与仙侠
 据维基文库 · 公有领域（作者 1961 年去世）
-895
+762
 1	目录
 4	第一回　月夜棹孤舟　巫峡啼猿登栈道　天涯逢知己　移家结伴隐名山
-25	第二回　舞长剑　师徒逞身手　上峨眉　烟雨锁空蒙
-38	第三回　云中鹤深山话前因　多臂熊截江逢侠士
-53	第四回　见首神龙　醉道人挥金纵饮　离巢孤雏　赵燕儿别母从师
-67	第五回　鹤舞空山　侠客惊蛇怪　云迷蜀岭　孝子拜仙师
-77	第六回　名山借灵物　仙侠夜话　古洞斩妖蛇　父女重逢
-89	第七回　擒淫贼　大闹施家巷　逢狭路　智敌八指僧
-103	第八回　林中比剑　云中鹤绝处逢生　寺内谈心　小火神西行求救
-128	第九回　古庙逢凶　众孝廉禅堂遭毒手　石牢逃命　憨公子夜雨越东墙
-171	第十回　拯孤穷　淑女垂青　订良缘　醉仙作伐
-196	第十一回　潜心避祸　小住碧筠庵　一念真诚　情感追云叟
-224	第十二回　白日宣淫　多臂熊隔户听春声　黑夜锄奸　一侠女禅关歼巨盗
-262	第十三回　周轻云学道辟邪村　金罗汉搬兵五云步
-285	第十四回　九华山白侠遇凶僧　镇云洞红药逢仙侣
-307	第十五回　齐漱溟访道入名山　荀兰因深闺失爱女
-329	第十六回　散家财　合籍注长生　承衣钵　一门归正果
-343	第十七回　闲寻幽壑　巧遇肉芝　独劈华岩　惊逢巨蟒
-364	第十八回　惊怪异　深宵闻厉声　策群力　仙崖诛毒蟒
-374	第十九回　独抱热肠　芝仙乞命　功服灵药　侠女多情
-395	第二十回　金蝉初会碧眼佛　朱梅误中白骨箭
-419	第二十一回　金罗汉访友紫金泷　许飞娘传书五云步
-446	第二十二回　晤薛蟒　三上紫金泷　访异人　结嫌白鹿洞
-476	第二十三回　小孟尝结客挥金　莽教师当场出丑
-496	第二十四回　望门投止　赵心源门内接银镖　渡水登萍　陶孟仁江心观绝技
-522	第二十五回　赛仙朔三次戏法元　小孟尝二番逢矮叟
-544	第二十六回　白露横江　良朋谈往事　青霓掣电　侠女报亲仇
-568	第二十七回　逐洪涛　投江遇救　背师言　为宝倾生
-590	第二十八回　得青霓　余莹姑下山　认朱砂　秦素因感旧
-612	第二十九回　金鞭崖陶钧学剑　碧筠庵朱梅赴约
-626	第三十回　烛影忽摇红　满殿阴风来鬼祖　剑光同闪电　昏林黑月会妖人
-648	第三十一回　力诛四寇　周侠女送友碧筠庵　夜探强敌　醉道人飞身慈云寺
-664	第三十二回　弥天星雨　两次破金蚕　彻地金光　一番诛丑怪
-686	第三十三回　秘笈误　良朋三世重逢　始结师生完夙孽　寒月森　剑气四侠倾盖　同施身手探慈云
-708	第三十四回　小灵猴僧舍宣淫　女昆仑密室被困
-728	第三十五回　密室困昆仑　艳艳红霞　飞剑惊芒寒敌胆　禅林逢异教　漠漠黄雾　迅雷忽震散妖氛
-759	第三十六回　诛淫孽　火焚色界天　救丽姝　大闹慈云寺
-788	第三十七回　访能人　马夜叉独上玄阴宫　窥秘戏　柳燕娘动情天魔舞
-815	第三十八回　蓦接金牌　四剑侠奉命回武当　齐集广场　众凶邪同心敌正教
-842	第三十九回　宝镜散子母阴魂　诸剑仙斗法完小劫　神雷破都天恶煞　一侠女轻敌受重伤
-866	第四十回　烟云尽扫　同返辟邪村　毒瘴全消　大破慈云寺
+21	第二回　舞长剑　师徒逞身手　上峨眉　烟雨锁空蒙
+31	第三回　云中鹤深山话前因　多臂熊截江逢侠士
+42	第四回　见首神龙　醉道人挥金纵饮　离巢孤雏　赵燕儿别母从师
+52	第五回　鹤舞空山　侠客惊蛇怪　云迷蜀岭　孝子拜仙师
+59	第六回　名山借灵物　仙侠夜话　古洞斩妖蛇　父女重逢
+67	第七回　擒淫贼　大闹施家巷　逢狭路　智敌八指僧
+78	第八回　林中比剑　云中鹤绝处逢生　寺内谈心　小火神西行求救
+100	第九回　古庙逢凶　众孝廉禅堂遭毒手　石牢逃命　憨公子夜雨越东墙
+140	第十回　拯孤穷　淑女垂青　订良缘　醉仙作伐
+162	第十一回　潜心避祸　小住碧筠庵　一念真诚　情感追云叟
+187	第十二回　白日宣淫　多臂熊隔户听春声　黑夜锄奸　一侠女禅关歼巨盗
+222	第十三回　周轻云学道辟邪村　金罗汉搬兵五云步
+242	第十四回　九华山白侠遇凶僧　镇云洞红药逢仙侣
+260	第十五回　齐漱溟访道入名山　荀兰因深闺失爱女
+278	第十六回　散家财　合籍注长生　承衣钵　一门归正果
+289	第十七回　闲寻幽壑　巧遇肉芝　独劈华岩　惊逢巨蟒
+306	第十八回　惊怪异　深宵闻厉声　策群力　仙崖诛毒蟒
+313	第十九回　独抱热肠　芝仙乞命　功服灵药　侠女多情
+331	第二十回　金蝉初会碧眼佛　朱梅误中白骨箭
+352	第二十一回　金罗汉访友紫金泷　许飞娘传书五云步
+376	第二十二回　晤薛蟒　三上紫金泷　访异人　结嫌白鹿洞
+403	第二十三回　小孟尝结客挥金　莽教师当场出丑
+419	第二十四回　望门投止　赵心源门内接银镖　渡水登萍　陶孟仁江心观绝技
+442	第二十五回　赛仙朔三次戏法元　小孟尝二番逢矮叟
+460	第二十六回　白露横江　良朋谈往事　青霓掣电　侠女报亲仇
+480	第二十七回　逐洪涛　投江遇救　背师言　为宝倾生
+499	第二十八回　得青霓　余莹姑下山　认朱砂　秦素因感旧
+518	第二十九回　金鞭崖陶钧学剑　碧筠庵朱梅赴约
+529	第三十回　烛影忽摇红　满殿阴风来鬼祖　剑光同闪电　昏林黑月会妖人
+547	第三十一回　力诛四寇　周侠女送友碧筠庵　夜探强敌　醉道人飞身慈云寺
+560	第三十二回　弥天星雨　两次破金蚕　彻地金光　一番诛丑怪
+579	第三十三回　秘笈误　良朋三世重逢　始结师生完夙孽　寒月森　剑气四侠倾盖　同施身手探慈云
+598	第三十四回　小灵猴僧舍宣淫　女昆仑密室被困
+615	第三十五回　密室困昆仑　艳艳红霞　飞剑惊芒寒敌胆　禅林逢异教　漠漠黄雾　迅雷忽震散妖氛
+642	第三十六回　诛淫孽　火焚色界天　救丽姝　大闹慈云寺
+668	第三十七回　访能人　马夜叉独上玄阴宫　窥秘戏　柳燕娘动情天魔舞
+691	第三十八回　蓦接金牌　四剑侠奉命回武当　齐集广场　众凶邪同心敌正教
+715	第三十九回　宝镜散子母阴魂　诸剑仙斗法完小劫　神雷破都天恶煞　一侠女轻敌受重伤
+736	第四十回　烟云尽扫　同返辟邪村　毒瘴全消　大破慈云寺
 
 
 
@@ -60,43 +60,43 @@ LIB1
 <align=center><size=70%>据维基文库 · 公有领域（作者 1961 年去世）</size></align><align=center><b>目　录</b></align>
 
 第一回　月夜棹孤舟　巫峡啼猿登…<pos=88%>5
-第二回　舞长剑　师徒逞身手　上…<pos=88%>26
-第三回　云中鹤深山话前因　多臂…<pos=88%>39
-第四回　见首神龙　醉道人挥金纵…<pos=88%>54
-第五回　鹤舞空山　侠客惊蛇怪　…<pos=88%>68
-第六回　名山借灵物　仙侠夜话　…<pos=88%>78
-第七回　擒淫贼　大闹施家巷　逢…<pos=88%>90
-第八回　林中比剑　云中鹤绝处逢…<pos=88%>104
-第九回　古庙逢凶　众孝廉禅堂遭…<pos=88%>129
-第十回　拯孤穷　淑女垂青　订良…<pos=88%>172
-第十一回　潜心避祸　小住碧筠庵…<pos=88%>197
-第十二回　白日宣淫　多臂熊隔户…<pos=88%>225
-第十三回　周轻云学道辟邪村　金…<pos=88%>263
-第十四回　九华山白侠遇凶僧　镇…<pos=88%>286第十五回　齐漱溟访道入名山　荀…<pos=88%>308
-第十六回　散家财　合籍注长生　…<pos=88%>330
-第十七回　闲寻幽壑　巧遇肉芝　…<pos=88%>344
-第十八回　惊怪异　深宵闻厉声　…<pos=88%>365
-第十九回　独抱热肠　芝仙乞命　…<pos=88%>375
-第二十回　金蝉初会碧眼佛　朱梅…<pos=88%>396
-第二十一回　金罗汉访友紫金泷　…<pos=88%>420
-第二十二回　晤薛蟒　三上紫金泷…<pos=88%>447
-第二十三回　小孟尝结客挥金　莽…<pos=88%>477
-第二十四回　望门投止　赵心源门…<pos=88%>497
-第二十五回　赛仙朔三次戏法元　…<pos=88%>523
-第二十六回　白露横江　良朋谈往…<pos=88%>545
-第二十七回　逐洪涛　投江遇救　…<pos=88%>569
-第二十八回　得青霓　余莹姑下山…<pos=88%>591
-第二十九回　金鞭崖陶钧学剑　碧…<pos=88%>613
-第三十回　烛影忽摇红　满殿阴风…<pos=88%>627第三十一回　力诛四寇　周侠女送…<pos=88%>649
-第三十二回　弥天星雨　两次破金…<pos=88%>665
-第三十三回　秘笈误　良朋三世重…<pos=88%>687
-第三十四回　小灵猴僧舍宣淫　女…<pos=88%>709
-第三十五回　密室困昆仑　艳艳红…<pos=88%>729
-第三十六回　诛淫孽　火焚色界天…<pos=88%>760
-第三十七回　访能人　马夜叉独上…<pos=88%>789
-第三十八回　蓦接金牌　四剑侠奉…<pos=88%>816
-第三十九回　宝镜散子母阴魂　诸…<pos=88%>843
-第四十回　烟云尽扫　同返辟邪村…<pos=88%>867<align=center><b>第一回　月夜棹孤舟　巫峡啼猿登栈道　天涯</b></align>
+第二回　舞长剑　师徒逞身手　上…<pos=88%>22
+第三回　云中鹤深山话前因　多臂…<pos=88%>32
+第四回　见首神龙　醉道人挥金纵…<pos=88%>43
+第五回　鹤舞空山　侠客惊蛇怪　…<pos=88%>53
+第六回　名山借灵物　仙侠夜话　…<pos=88%>60
+第七回　擒淫贼　大闹施家巷　逢…<pos=88%>68
+第八回　林中比剑　云中鹤绝处逢…<pos=88%>79
+第九回　古庙逢凶　众孝廉禅堂遭…<pos=88%>101
+第十回　拯孤穷　淑女垂青　订良…<pos=88%>141
+第十一回　潜心避祸　小住碧筠庵…<pos=88%>163
+第十二回　白日宣淫　多臂熊隔户…<pos=88%>188
+第十三回　周轻云学道辟邪村　金…<pos=88%>223
+第十四回　九华山白侠遇凶僧　镇…<pos=88%>243第十五回　齐漱溟访道入名山　荀…<pos=88%>261
+第十六回　散家财　合籍注长生　…<pos=88%>279
+第十七回　闲寻幽壑　巧遇肉芝　…<pos=88%>290
+第十八回　惊怪异　深宵闻厉声　…<pos=88%>307
+第十九回　独抱热肠　芝仙乞命　…<pos=88%>314
+第二十回　金蝉初会碧眼佛　朱梅…<pos=88%>332
+第二十一回　金罗汉访友紫金泷　…<pos=88%>353
+第二十二回　晤薛蟒　三上紫金泷…<pos=88%>377
+第二十三回　小孟尝结客挥金　莽…<pos=88%>404
+第二十四回　望门投止　赵心源门…<pos=88%>420
+第二十五回　赛仙朔三次戏法元　…<pos=88%>443
+第二十六回　白露横江　良朋谈往…<pos=88%>461
+第二十七回　逐洪涛　投江遇救　…<pos=88%>481
+第二十八回　得青霓　余莹姑下山…<pos=88%>500
+第二十九回　金鞭崖陶钧学剑　碧…<pos=88%>519
+第三十回　烛影忽摇红　满殿阴风…<pos=88%>530第三十一回　力诛四寇　周侠女送…<pos=88%>548
+第三十二回　弥天星雨　两次破金…<pos=88%>561
+第三十三回　秘笈误　良朋三世重…<pos=88%>580
+第三十四回　小灵猴僧舍宣淫　女…<pos=88%>599
+第三十五回　密室困昆仑　艳艳红…<pos=88%>616
+第三十六回　诛淫孽　火焚色界天…<pos=88%>643
+第三十七回　访能人　马夜叉独上…<pos=88%>669
+第三十八回　蓦接金牌　四剑侠奉…<pos=88%>692
+第三十九回　宝镜散子母阴魂　诸…<pos=88%>716
+第四十回　烟云尽扫　同返辟邪村…<pos=88%>737<align=center><b>第一回　月夜棹孤舟　巫峡啼猿登栈道　天涯</b></align>
 <align=center><b>逢知己　移家结伴隐名山</b></align>
 
 　　话说四川峨眉山，乃是蜀中有名的一个胜
@@ -350,56 +350,7 @@ LIB1
 　　光阴易过，不觉到了动身的那一天。一干
 学童和各人的家长，以及新教读夫子马湘，都
 来送行。燕儿独自送了二十余里，几次经李、
-周三人催促，方才挥泪而别。
-　　NewPP limit report Parsed by mw‐api‐ex
-t.codfw.main‐5f564dc
-48‐t4765 Cached time:
- 20261115180712 Cach
-e expiry: 2592000 Re
-duced expiry: false 
-Complications: [] CP
-U time usage: 0.065 
-seconds Real time us
-age: 0.076 seconds P
-reprocessor visited 
-node count: 28/10000
-00 Revision size: 16
-055/2097152 bytes Po
-st‐expand include si
-ze: 946/2097152 bytes Template argument 
-size: 116/2097152 by
-tes Highest expansio
-n depth: 5/100 Expen
-sive parser function
- count: 0/500 Unstri
-p recursion depth: 0
-/20 Unstrip post‐exp
-and size: 0/5000000 
-bytes Lua time usage:
- 0.009/10.000 second
-s Lua memory usage: 
-704015/52428800 byte
-s Number of Wikibase
- entities loaded: 0/
-500　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 43.993 1 Temp
-late:Novel 100.00% 4
-3.993 1 -total 94.55%
- 41.596 1 Template:M
-ain_subject
-　　Render ID 616d8b1b
--e11f-11f1-87d8-c703
-039d9049
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:137608:
-|#|:idhash:canonical!
-zh and timestamp 20261115180712 and revi
-sion id 11128994. Re
-ndering was triggere
-d because: api-parse<align=center><b>第二回　舞长剑　师徒逞身手　上峨眉　烟雨</b></align>
+周三人催促，方才挥泪而别。<align=center><b>第二回　舞长剑　师徒逞身手　上峨眉　烟雨</b></align>
 <align=center><b>锁空蒙</b></align>
 
 　　话说李、周父女三人辞别村众，往山中行
@@ -543,56 +494,7 @@ d because: api-parse<align=center><b>第二回　舞长剑　师徒逞身手　
 一大跳。且喜相隔路远，他们不曾注意到我，
 我于是舍了大路，由山坡翻过去，抄山路赶了
 来。不知老师可知道这个和尚的来历么？”要
-知周淳怎样回答，且看下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐788c5667f9‐
-5zptx Cached time: 2
-0261116151904 Cache 
-expiry: 2592000 Reduced expiry: false Co
-mplications: [] CPU 
-time usage: 0.044 se
-conds Real time usag
-e: 0.055 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 9095
-/2097152 bytes Post‐
-expand include size:
- 953/2097152 bytes T
-emplate argument siz
-e: 98/2097152 bytes 
-Highest expansion de
-pth: 5/100 Expensive
- parser function count: 0/500 Unstrip re
-cursion depth: 0/20 
-Unstrip post‐expand 
-size: 0/5000000 byte
-s Lua time usage: 0.
-007/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 30.510 1 Temp
-late:Novel 100.00% 3
-0.510 1 -total 91.29% 27.854 1 Template:M
-ain_subject
-　　Render ID 0eecb388
--e1d1-11f1-8f3e-03f7
-6a83617f
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:1141727:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116151904 and revi
-sion id 11128995. Re
-ndering was triggere
-d because: page_view<align=center><b>第三回　云中鹤深山话前因　多臂熊截江逢侠</b></align>
+知周淳怎样回答，且看下回分解。<align=center><b>第三回　云中鹤深山话前因　多臂熊截江逢侠</b></align>
 <align=center><b>士</b></align>
 
 　　话说周淳听了燕儿之言大惊，说道：“好
@@ -754,55 +656,7 @@ d because: page_view<align=center><b>第三回　云中鹤深山话前因　多
 他师徒二人归心似箭，也不曾注意旁人，便由
 酒保引往雅座。燕儿忽然看见一件东西，甚是
 眼熟，不禁大吃一惊，连忙喊周淳来看。要知
-后事如何，且看下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐85bfb985f‐wn54d Cached time: 20
-261116000430 Cache e
-xpiry: 2592000 Reduc
-ed expiry: false Com
-plications: [] CPU t
-ime usage: 0.044 sec
-onds Real time usage:
- 0.060 seconds Prepr
-ocessor visited node
- count: 32/1000000 R
-evision size: 10165/
-2097152 bytes Post‐e
-xpand include size: 
-951/2097152 bytes Te
-mplate argument size:
- 96/2097152 bytes Highest expansion dept
-h: 5/100 Expensive p
-arser function count:
- 0/500 Unstrip recur
-sion depth: 0/20 Uns
-trip post‐expand siz
-e: 0/5000000 bytes L
-ua time usage: 0.007
-/10.000 seconds Lua 
-memory usage: 704015
-/52428800 bytes Numb
-er of Wikibase entit
-ies loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 100.00% 35.643 1 Temp
-late:Novel 100.00% 3
-5.643 1 -total 92.94%
- 33.128 1 Template:M
-ain_subject
-　　Render ID 4b78ce47
--e151-11f1-a24e-35a6
-d9f2e1fb
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:1141804:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116000430 and revi
-sion id 11128996. Re
-ndering was triggered because: page_view<align=center><b>第四回　见首神龙　醉道人挥金纵饮　离巢孤</b></align>
+后事如何，且看下回分解。<align=center><b>第四回　见首神龙　醉道人挥金纵饮　离巢孤</b></align>
 <align=center><b>雏　赵燕儿别母从师</b></align>
 
 　　话说周淳师徒二人进知味楼去用饭，忽然
@@ -950,55 +804,7 @@ ndering was triggered because: page_view<align=center><b>第四回　见首神
 是神微力弱，奄奄一息。祇见那人手臂上有七
 颗红痣，鲜明非常。周淳心想此非善地，便扔
 些干粮与他，随即纵了出来。喊燕儿时，忽然
-踪影不见。要知后事如何，且看下回分解。
-　　NewPP limit report
- Parsed by mw‐web.codfw.main‐5757f89b77‐
-f4xfx Cached time: 2
-0261115230753 Cache 
-expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.041 se
-conds Real time usag
-e: 0.054 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 9358
-/2097152 bytes Post‐
-expand include size:
- 971/2097152 bytes T
-emplate argument size: 116/2097152 bytes
- Highest expansion d
-epth: 5/100 Expensiv
-e parser function co
-unt: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand
- size: 0/5000000 byt
-es Lua time usage: 0.
-007/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,ms,calls,template) 1
-00.00% 33.080 1 Temp
-late:Novel 100.00% 3
-3.080 1 -total 91.61%
- 30.306 1 Template:M
-ain_subject
-　　Render ID 62b3aadf
--e149-11f1-b458-f374
-d471d8c3
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:1141818:
-|#|:idhash:canonical!
-zh and timestamp 202
-61115230753 and revi
-sion id 11128997. Rendering was triggere
-d because: page_view<align=center><b>第五回　鹤舞空山　侠客惊蛇怪　云迷蜀岭　</b></align>
+踪影不见。要知后事如何，且看下回分解。<align=center><b>第五回　鹤舞空山　侠客惊蛇怪　云迷蜀岭　</b></align>
 <align=center><b>孝子拜仙师</b></align>
 
 　　话说周淳听了那人之言，连忙跳出一看，
@@ -1094,56 +900,7 @@ d because: page_view<align=center><b>第五回　鹤舞空山　侠客惊蛇怪
 大师处有此异物，便叫紫绡去借。大师先还不
 肯，说那蜈蚣是她镇洞之宝。后来经我亲身前
 往，昨天才借到。恰好壮士与师兄到此，想是
-那妖伏诛之日不远了。”
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐85bfb985f‐q
-gbgn Cached time: 20
-261116030029 Cache e
-xpiry: 2592000 Reduc
-ed expiry: false Com
-plications: [] CPU t
-ime usage: 0.045 seconds Real time usage:
- 0.063 seconds Prepr
-ocessor visited node
- count: 32/1000000 R
-evision size: 6018/2
-097152 bytes Post‐ex
-pand include size: 9
-59/2097152 bytes Tem
-plate argument size:
- 104/2097152 bytes H
-ighest expansion dep
-th: 5/100 Expensive 
-parser function coun
-t: 0/500 Unstrip rec
-ursion depth: 0/20 U
-nstrip post‐expand size: 0/5000000 bytes
- Lua time usage: 0.0
-09/10.000 seconds Lu
-a memory usage: 7040
-15/52428800 bytes Nu
-mber of Wikibase ent
-ities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 42.508 1 Temp
-late:Novel 100.00% 4
-2.508 1 -total 93.63%
- 39.799 1 Template:M
-ain_subject
-　　Render ID e120553b-e169-11f1-85a2-bd9d
-1d9cfd63
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:1141952:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116030029 and revi
-sion id 11128998. Re
-ndering was triggere
-d because: page_view<align=center><b>第六回　名山借灵物　仙侠夜话　古洞斩妖蛇</b></align>
+那妖伏诛之日不远了。”<align=center><b>第六回　名山借灵物　仙侠夜话　古洞斩妖蛇</b></align>
 <align=center><b>　父女重逢</b></align>
 
 　　白云大师说罢，便由壁上取出一个长匣，
@@ -1259,56 +1016,7 @@ d because: page_view<align=center><b>第六回　名山借灵物　仙侠夜话
 等候轻云到来，等了三个多月，也不曾来，心
 中十分不解。这时已是正月下旬。成都城厢内
 外庵观林立，古迹甚多。有一天，闷坐店房，
-十分无聊，信步走到南门外武侯祠去游玩。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐5f564dc
-48‐6ztlj Cached time: 20261116034022 Cach
-e expiry: 2592000 Re
-duced expiry: false 
-Complications: [] CP
-U time usage: 0.041 
-seconds Real time us
-age: 0.051 seconds P
-reprocessor visited 
-node count: 32/10000
-00 Revision size: 72
-89/2097152 bytes Pos
-t‐expand include siz
-e: 959/2097152 bytes
- Template argument s
-ize: 104/2097152 byt
-es Highest expansion depth: 5/100 Expens
-ive parser function 
-count: 0/500 Unstrip
- recursion depth: 0/
-20 Unstrip post‐expa
-nd size: 0/5000000 b
-ytes Lua time usage:
- 0.006/10.000 second
-s Lua memory usage: 
-704015/52428800 byte
-s Number of Wikibase
- entities loaded: 0/
-500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 100.00% 31.753 1 Temp
-late:Novel 100.00% 3
-1.753 1 -total 94.31%
- 29.948 1 Template:M
-ain_subject
-　　Render ID 737729cf
--e16f-11f1-aa8f-51fd
-3bbafb20
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:1142132:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116034022 and revi
-sion id 11128999. Re
-ndering was triggered because: api-parse<align=center><b>第七回　擒淫贼　大闹施家巷　逢狭路　智敌</b></align>
+十分无聊，信步走到南门外武侯祠去游玩。<align=center><b>第七回　擒淫贼　大闹施家巷　逢狭路　智敌</b></align>
 <align=center><b>八指僧</b></align>
 
 　　这武侯祠乃是蜀中有名的古迹，壁上名人
@@ -1469,56 +1177,7 @@ ndering was triggered because: api-parse<align=center><b>第七回　擒淫贼
 离这钟不远，有一户人家，于是便走了过去，
 想问个明白。谁想才到那家门口，便隐隐听得
 有哭喊救命之声。周淳天生侠肝义胆，不由绕
-到屋后，纵身上去一看，祇吓得心惊胆破。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐85bfb985f‐2
-hxgz Cached time: 20261116120346 Cache e
-xpiry: 2592000 Reduc
-ed expiry: false Com
-plications: [] CPU t
-ime usage: 0.047 sec
-onds Real time usage:
- 0.061 seconds Prepr
-ocessor visited node
- count: 32/1000000 R
-evision size: 10119/
-2097152 bytes Post‐e
-xpand include size: 
-953/2097152 bytes Te
-mplate argument size:
- 98/2097152 bytes Hi
-ghest expansion depth: 5/100 Expensive p
-arser function count:
- 0/500 Unstrip recur
-sion depth: 0/20 Uns
-trip post‐expand siz
-e: 0/5000000 bytes L
-ua time usage: 0.008
-/10.000 seconds Lua 
-memory usage: 704015
-/52428800 bytes Numb
-er of Wikibase entit
-ies loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 33.459 1 Template:Novel 100.00% 3
-3.459 1 -total 93.30%
- 31.219 1 Template:M
-ain_subject
-　　Render ID c673c5f4
--e1b5-11f1-92ed-9d98
-0807ed8f
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:1142254:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116120346 and revi
-sion id 11129000. Re
-ndering was triggere
-d because: page_view<align=center><b>第八回　林中比剑　云中鹤绝处逢生　寺内谈</b></align>
+到屋后，纵身上去一看，祇吓得心惊胆破。<align=center><b>第八回　林中比剑　云中鹤绝处逢生　寺内谈</b></align>
 <align=center><b>心　小火神西行求救</b></align>
 
 　　话说周淳听见那家院内有哭喊救命之声，
@@ -1838,57 +1497,7 @@ d because: page_view<align=center><b>第八回　林中比剑　云中鹤绝处
 了智通的信，分别出门请人。不提。毛太吃完
 早饭，也不通知智通，一人离了慈云寺，往城
 内去寻周淳报仇。要知后事如何，且看下回分
-解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐5f564dc
-48‐rcr67 Cached time:
- 20261116034022 Cach
-e expiry: 2592000 Re
-duced expiry: false 
-Complications: [] CP
-U time usage: 0.042 
-seconds Real time usage: 0.053 seconds P
-reprocessor visited 
-node count: 32/10000
-00 Revision size: 20
-308/2097152 bytes Po
-st‐expand include si
-ze: 971/2097152 byte
-s Template argument 
-size: 116/2097152 by
-tes Highest expansio
-n depth: 5/100 Expen
-sive parser function
- count: 0/500 Unstri
-p recursion depth: 0
-/20 Unstrip post‐exp
-and size: 0/5000000 bytes Lua time usage:
- 0.006/10.000 second
-s Lua memory usage: 
-704015/52428800 byte
-s Number of Wikibase
- entities loaded: 0/
-500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 30.086 1 Temp
-late:Novel 100.00% 3
-0.086 1 -total 94.26%
- 28.358 1 Template:M
-ain_subject
-　　Render ID 737719d8-e16f-11f1-a8ac-7b8a
-3dd373c6
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:1142270:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116034022 and revi
-sion id 11129001. Re
-ndering was triggere
-d because: api-parse<align=center><b>第九回　古庙逢凶　众孝廉禅堂遭毒手　石牢</b></align>
+解。<align=center><b>第九回　古庙逢凶　众孝廉禅堂遭毒手　石牢</b></align>
 <align=center><b>逃命　憨公子夜雨越东墙</b></align>
 
 　　话说贵州贵阳县，有一家书香人家姓周，
@@ -2483,56 +2092,7 @@ d because: api-parse<align=center><b>第九回　古庙逢凶　众孝廉禅堂
 　　云从还待起身叩谢，觉得腿际隐隐作痛，
 想是刚才在树枝上过墙时被墙碰伤的。加以累
 了一夜，实在疲乏不过。便也不再客气，仍复
-将身睡下，将自己逃难经过说了一个大概。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐78f4cdd445‐
-z7xh2 Cached time: 2
-0261116162229 Cache expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.027 se
-conds Real time usag
-e: 0.039 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 3747
-9/2097152 bytes Post
-‐expand include size:
- 977/2097152 bytes T
-emplate argument siz
-e: 122/2097152 bytes
- Highest expansion d
-epth: 5/100 Expensive parser function co
-unt: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand
- size: 0/5000000 byt
-es Lua time usage: 0.
-004/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 21.926 1 Temp
-late:Novel 100.00% 21.926 1 -total 94.18%
- 20.649 1 Template:M
-ain_subject
-　　Render ID eae1a1d4
--e1d9-11f1-8ca8-f786
-9ee7bb4f
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:1142337:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116162229 and revi
-sion id 11129002. Re
-ndering was triggere
-d because: page_view<align=center><b>第十回　拯孤穷　淑女垂青　订良缘　醉仙作</b></align>
+将身睡下，将自己逃难经过说了一个大概。<align=center><b>第十回　拯孤穷　淑女垂青　订良缘　醉仙作</b></align>
 <align=center><b>伐</b></align>
 
 　　那父女二人听了，甚为动容。云从又问他
@@ -2852,56 +2412,7 @@ d because: page_view<align=center><b>第十回　拯孤穷　淑女垂青　订
 留下祸胎，非常后悔。又怕毛太笑他不知人，
 祇得找话遮掩过去。又一面加紧防备，一面暗
 中变卖庙产，准备别营巢穴。欲知后事如何，
-且看下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐5cf446f5dc‐
-59b4z Cached time: 2
-0261116133348 Cache 
-expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.035 se
-conds Real time usage: 0.048 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 2010
-0/2097152 bytes Post
-‐expand include size:
- 947/2097152 bytes T
-emplate argument siz
-e: 92/2097152 bytes 
-Highest expansion de
-pth: 5/100 Expensive
- parser function cou
-nt: 0/500 Unstrip re
-cursion depth: 0/20 
-Unstrip post‐expand 
-size: 0/5000000 bytes Lua time usage: 0.
-006/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 28.384 1 Temp
-late:Novel 100.00% 2
-8.384 1 -total 91.66%
- 26.016 1 Template:M
-ain_subject
-　　Render ID 5a4b8e0f
--e1c2-11f1-9d96-f9c9934db7a4
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:1142421:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116133348 and revi
-sion id 11129004. Re
-ndering was triggere
-d because: page_view<align=center><b>第十一回　潜心避祸　小住碧筠庵　一念真诚</b></align>
+且看下回分解。<align=center><b>第十一回　潜心避祸　小住碧筠庵　一念真诚</b></align>
 <align=center><b>　情感追云叟</b></align>
 
 　　话说周淳与毛太交手，正在危急之间，幸
@@ -3263,57 +2774,7 @@ d because: page_view<align=center><b>第十一回　潜心避祸　小住碧筠
 要，祇是那粉面佛俞德炼就五毒追魂红云砂，
 十分厉害。我同老前辈虽不怕他们，小弟兄如何吃当得起，所以我等要下手，以速为妙，等
 到破了他的巢穴，就是救兵到来，也无济于事，
-老前辈以为如何？”
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐5f564dc
-48‐rb6db Cached time:
- 20261116034022 Cach
-e expiry: 2592000 Re
-duced expiry: false 
-Complications: [] CP
-U time usage: 0.023 
-seconds Real time us
-age: 0.035 seconds P
-reprocessor visited 
-node count: 32/1000000 Revision size: 22
-967/2097152 bytes Po
-st‐expand include si
-ze: 962/2097152 byte
-s Template argument 
-size: 107/2097152 by
-tes Highest expansio
-n depth: 5/100 Expen
-sive parser function
- count: 0/500 Unstri
-p recursion depth: 0
-/20 Unstrip post‐exp
-and size: 0/5000000 
-bytes Lua time usage:
- 0.004/10.000 second
-s Lua memory usage: 704015/52428800 byte
-s Number of Wikibase
- entities loaded: 0/
-500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 20.979 1 Temp
-late:Novel 100.00% 2
-0.979 1 -total 92.53%
- 19.412 1 Template:M
-ain_subject
-　　Render ID 737728a7
--e16f-11f1-9e56-b164
-a3f02b18
-　　Saved in parser cache with key zhwikis
-ource:pcache:1145497:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116034022 and revi
-sion id 11129005. Re
-ndering was triggere
-d because: api-parse<align=center><b>第十二回　白日宣淫　多臂熊隔户听春声　黑</b></align>
+老前辈以为如何？”<align=center><b>第十二回　白日宣淫　多臂熊隔户听春声　黑</b></align>
 <align=center><b>夜锄奸　一侠女禅关歼巨盗</b></align>
 
 　　追云叟也不还言，掐指一算，说道：“不
@@ -3825,57 +3286,7 @@ d because: api-parse<align=center><b>第十二回　白日宣淫　多臂熊隔
 她说轻云眉梢有红线三道，杀劫太重，我不能
 不时时警戒而已。”　　正说间，忽见正西方半空中有几道红线飞
 来，追云叟说声：“快走！”便同他二人起在
-空中。不知后事如何，且看下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐5f564dc
-48‐wc6cc Cached time:
- 20261116034028 Cach
-e expiry: 2592000 Re
-duced expiry: false 
-Complications: [] CP
-U time usage: 0.039 
-seconds Real time us
-age: 0.050 seconds P
-reprocessor visited 
-node count: 32/1000000 Revision size: 32
-329/2097152 bytes Po
-st‐expand include si
-ze: 980/2097152 byte
-s Template argument 
-size: 125/2097152 by
-tes Highest expansio
-n depth: 5/100 Expen
-sive parser function
- count: 0/500 Unstri
-p recursion depth: 0
-/20 Unstrip post‐exp
-and size: 0/5000000 
-bytes Lua time usage:
- 0.006/10.000 second
-s Lua memory usage: 704015/52428800 byte
-s Number of Wikibase
- entities loaded: 0/
-500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 27.402 1 Temp
-late:Novel 100.00% 2
-7.402 1 -total 93.48%
- 25.616 1 Template:M
-ain_subject
-　　Render ID 770aa942
--e16f-11f1-8b64-f79f
-ee980039
-　　Saved in parser cache with key zhwikis
-ource:pcache:1145498:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116034028 and revi
-sion id 11129006. Re
-ndering was triggere
-d because: api-parse<align=center><b>第十三回　周轻云学道辟邪村　金罗汉搬兵五</b></align>
+空中。不知后事如何，且看下回分解。<align=center><b>第十三回　周轻云学道辟邪村　金罗汉搬兵五</b></align>
 <align=center><b>云步</b></align>
 
 　　话说追云叟正与醉道人、周轻云在慈云寺
@@ -4171,56 +3582,7 @@ d because: api-parse<align=center><b>第十三回　周轻云学道辟邪村　
 如遇真正厉害敌人到此，可由俞德出面，与他
 定一日期，以决胜负。千万不可造次迎敌，以
 免像上次吃亏，要紧要紧。”说完，别了众人，
-便往三山五岳，寻访能人相助去了。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐85bfb985f‐m
-8b6j Cached time: 20261116031737 Cache e
-xpiry: 2592000 Reduc
-ed expiry: false Com
-plications: [] CPU t
-ime usage: 0.024 sec
-onds Real time usage:
- 0.035 seconds Prepr
-ocessor visited node
- count: 32/1000000 R
-evision size: 18729/
-2097152 bytes Post‐e
-xpand include size: 
-954/2097152 bytes Te
-mplate argument size:
- 99/2097152 bytes Hi
-ghest expansion depth: 5/100 Expensive p
-arser function count:
- 0/500 Unstrip recur
-sion depth: 0/20 Uns
-trip post‐expand siz
-e: 0/5000000 bytes L
-ua time usage: 0.004
-/10.000 seconds Lua 
-memory usage: 704015
-/52428800 bytes Numb
-er of Wikibase entit
-ies loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 21.280 1 Template:Novel 100.00% 2
-1.280 1 -total 93.29%
- 19.852 1 Template:M
-ain_subject
-　　Render ID 45dca67a
--e16c-11f1-95d0-65eb
-dd4d618e
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862223:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116031737 and revi
-sion id 11129007. Re
-ndering was triggere
-d because: page_view<align=center><b>第十四回　九华山白侠遇凶僧　镇云洞红药逢</b></align>
+便往三山五岳，寻访能人相助去了。<align=center><b>第十四回　九华山白侠遇凶僧　镇云洞红药逢</b></align>
 <align=center><b>仙侣</b></align>
 
 　　话说法元离了慈云寺，去约请三山五岳的
@@ -4487,56 +3849,7 @@ d because: page_view<align=center><b>第十四回　九华山白侠遇凶僧　
 荒山，来多加指教，正是她莫大的造化。我师
 徒请还请不到，岂有不愿之理？”说罢，便对
 红药道：“我们走吧。”仍旧用手夹着红药，
-与云姑作别后，将足一顿，破空而去。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐7594759564‐wxm9q Cached tim
-e: 20261117014402 Ca
-che expiry: 2592000 
-Reduced expiry: fals
-e Complications: [] 
-CPU time usage: 0.05
-9 seconds Real time 
-usage: 0.074 seconds
- Preprocessor visite
-d node count: 32/100
-0000 Revision size: 
-16776/2097152 bytes 
-Post‐expand include 
-size: 954/2097152 by
-tes Template argumen
-t size: 99/2097152 bytes Highest expansi
-on depth: 5/100 Expe
-nsive parser functio
-n count: 0/500 Unstr
-ip recursion depth: 
-0/20 Unstrip post‐ex
-pand size: 0/5000000
- bytes Lua time usag
-e: 0.008/10.000 seco
-nds Lua memory usage:
- 704015/52428800 byt
-es Number of Wikibas
-e entities loaded: 0
-/500
-　　Transclusion expan
-sion time report (%,ms,calls,template) 1
-00.00% 48.432 1 Temp
-late:Novel 100.00% 4
-8.432 1 -total 93.97%
- 45.511 1 Template:M
-ain_subject
-　　Render ID 5d796e2d
--e228-11f1-8075-ef0f
-a4f752cf
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862224:
-|#|:idhash:canonical!
-zh and timestamp 202
-61117014402 and revi
-sion id 11129008. Rendering was triggere
-d because: api-parse<align=center><b>第十五回　齐漱溟访道入名山　荀兰因深闺失</b></align>
+与云姑作别后，将足一顿，破空而去。<align=center><b>第十五回　齐漱溟访道入名山　荀兰因深闺失</b></align>
 <align=center><b>爱女</b></align>
 
 　　说了半天，这个云姑这样大的本领，她是
@@ -4806,55 +4119,7 @@ d because: api-parse<align=center><b>第十五回　齐漱溟访道入名山　
 度你。说是已赠了一粒易骨仙丹，不知可曾服
 用？”兰因听了，越发心喜，便将前事说了一
 遍，又说丹药未曾服用。漱溟道：“那你索性
-入山再服吧。”　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐85bfb985f‐b
-xvdv Cached time: 20
-261116101322 Cache e
-xpiry: 2592000 Reduc
-ed expiry: false Com
-plications: [] CPU t
-ime usage: 0.037 sec
-onds Real time usage:
- 0.054 seconds Prepr
-ocessor visited node
- count: 32/1000000 R
-evision size: 16772/
-2097152 bytes Post‐e
-xpand include size: 954/2097152 bytes Te
-mplate argument size:
- 99/2097152 bytes Hi
-ghest expansion dept
-h: 5/100 Expensive p
-arser function count:
- 0/500 Unstrip recur
-sion depth: 0/20 Uns
-trip post‐expand siz
-e: 0/5000000 bytes L
-ua time usage: 0.006
-/10.000 seconds Lua 
-memory usage: 704015
-/52428800 bytes Numb
-er of Wikibase entit
-ies loaded: 0/500　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 33.019 1 Temp
-late:Novel 100.00% 3
-3.019 1 -total 88.60%
- 29.256 1 Template:M
-ain_subject
-　　Render ID 5a3d9d7d
--e1a6-11f1-83e0-6ffe
-da214ade
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862225:
-|#|:idhash:canonical!
-zh and timestamp 20261116101322 and revi
-sion id 11129009. Re
-ndering was triggere
-d because: page_view<align=center><b>第十六回　散家财　合籍注长生　承衣钵　一</b></align>
+入山再服吧。”<align=center><b>第十六回　散家财　合籍注长生　承衣钵　一</b></align>
 <align=center><b>门归正果</b></align>
 
 　　兰因知夫妻俱不能在家久待，便问家事如
@@ -5005,56 +4270,7 @@ d because: page_view<align=center><b>第十六回　散家财　合籍注长生
 面有几个像蚯蚓般的字。我想砍不动的原因，
 必定在此。一时性起，便把餐霞大师赠我的金
 丸取出，照着那山石打去。这一打，差点惹下了杀身之祸。金丸才打了三粒，那块石头便倒
-了下来。”
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐6c48999599‐
-975rm Cached time: 2
-0261119195213 Cache 
-expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.057 se
-conds Real time usag
-e: 0.081 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 9298/2097152 bytes Post‐
-expand include size:
- 956/2097152 bytes T
-emplate argument siz
-e: 101/2097152 bytes
- Highest expansion d
-epth: 5/100 Expensiv
-e parser function co
-unt: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand
- size: 0/5000000 byt
-es Lua time usage: 0.
-012/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes Number of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 51.840 1 Temp
-late:Novel 100.00% 5
-1.840 1 -total 90.73%
- 47.034 1 Template:M
-ain_subject
-　　Render ID b6c4e388
--e452-11f1-bfe6-dd4f
-5ac62e8d
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862226:|#|:idhash:canonical!
-zh and timestamp 202
-61119195213 and revi
-sion id 11129010. Re
-ndering was triggere
-d because: page_view<align=center><b>第十七回　闲寻幽壑　巧遇肉芝　独劈华岩　</b></align>
+了下来。”<align=center><b>第十七回　闲寻幽壑　巧遇肉芝　独劈华岩　</b></align>
 <align=center><b>惊逢巨蟒</b></align>
 
 　　金蝉继续说道：“接着一阵黄风过去，腥
@@ -5308,56 +4524,7 @@ d because: page_view<align=center><b>第十七回　闲寻幽壑　巧遇肉芝
 声音，非常凄厉，情知有异。连忙纵身出洞，
 往四下一看，祇见星月皎洁，银河在天，适才
 那一种声音，夹着一阵极奇怪的笛声，由醉仙
-崖那边随风吹来。
-　　NewPP limit report Parsed by mw‐api‐ex
-t.eqiad.main‐7594759
-564‐tdm72 Cached tim
-e: 20261117014404 Ca
-che expiry: 2592000 
-Reduced expiry: fals
-e Complications: [] 
-CPU time usage: 0.04
-2 seconds Real time 
-usage: 0.058 seconds
- Preprocessor visite
-d node count: 32/100
-0000 Revision size: 
-15859/2097152 bytes 
-Post‐expand include 
-size: 956/2097152 bytes Template argumen
-t size: 101/2097152 
-bytes Highest expans
-ion depth: 5/100 Exp
-ensive parser functi
-on count: 0/500 Unst
-rip recursion depth:
- 0/20 Unstrip post‐e
-xpand size: 0/500000
-0 bytes Lua time usa
-ge: 0.006/10.000 sec
-onds Lua memory usag
-e: 704015/52428800 b
-ytes Number of Wikib
-ase entities loaded:
- 0/500　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 34.820 1 Temp
-late:Novel 100.00% 3
-4.820 1 -total 94.21%
- 32.803 1 Template:M
-ain_subject
-　　Render ID 5eaa9a6a
--e228-11f1-a23e-05cc
-0ac745a6
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862227:
-|#|:idhash:canonical!
-zh and timestamp 20261117014404 and revi
-sion id 11129011. Re
-ndering was triggere
-d because: api-parse<align=center><b>第十八回　惊怪异　深宵闻厉声　策群力　仙</b></align>
+崖那边随风吹来。<align=center><b>第十八回　惊怪异　深宵闻厉声　策群力　仙</b></align>
 <align=center><b>崖诛毒蟒</b></align>
 
 　　灵云纵到高处，借着星月之光，往醉仙崖
@@ -5456,57 +4623,7 @@ d because: api-parse<align=center><b>第十八回　惊怪异　深宵闻厉声
 一个沉不住气，误用此矛，便要误事。它出来
 时，又是其疾如风，所以要特别注意。好在妖
 蛇头上有一头长发，容易辨认。那时你看清它
-的七寸子，口喊如意神矛，放将出去。”
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐5f564dc
-48‐bp549 Cached time:
- 20261116034025 Cach
-e expiry: 2592000 Reduced expiry: false 
-Complications: [] CP
-U time usage: 0.044 
-seconds Real time us
-age: 0.055 seconds P
-reprocessor visited 
-node count: 32/10000
-00 Revision size: 62
-77/2097152 bytes Pos
-t‐expand include siz
-e: 956/2097152 bytes
- Template argument s
-ize: 101/2097152 byt
-es Highest expansion
- depth: 5/100 Expens
-ive parser function count: 0/500 Unstrip
- recursion depth: 0/
-20 Unstrip post‐expa
-nd size: 0/5000000 b
-ytes Lua time usage:
- 0.007/10.000 second
-s Lua memory usage: 
-704015/52428800 byte
-s Number of Wikibase
- entities loaded: 0/
-500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 29.517 1 Temp
-late:Novel 100.00% 29.517 1 -total 91.89%
- 27.121 1 Template:M
-ain_subject
-　　Render ID 7540e1b9
--e16f-11f1-b1eb-ab9c
-5a986bfe
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862228:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116034025 and revi
-sion id 11129012. Re
-ndering was triggere
-d because: api-parse<align=center><b>第十九回　独抱热肠　芝仙乞命　功服灵药　</b></align>
+的七寸子，口喊如意神矛，放将出去。”<align=center><b>第十九回　独抱热肠　芝仙乞命　功服灵药　</b></align>
 <align=center><b>侠女多情</b></align>
 
 　　话说朱梅从身旁取出如意神矛交与飞侠孙
@@ -5770,56 +4887,7 @@ d because: api-parse<align=center><b>第十九回　独抱热肠　芝仙乞命
 为清水，流到地底下去。金蝉忙跑到朱梅跟前
 看时，已是晕死过去，不禁号啕大哭，忙求母
 亲将梅姊救转。妙一夫人看了这般景象，不禁
-点头叹道：“情魔为孽，一至于此！”
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐78f4cdd445‐
-vtrwh Cached time: 2
-0261116145923 Cache 
-expiry: 2592000 Reduced expiry: false Co
-mplications: [] CPU 
-time usage: 0.039 se
-conds Real time usag
-e: 0.052 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 1656
-4/2097152 bytes Post
-‐expand include size:
- 956/2097152 bytes T
-emplate argument siz
-e: 101/2097152 bytes
- Highest expansion d
-epth: 5/100 Expensiv
-e parser function count: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand
- size: 0/5000000 byt
-es Lua time usage: 0.
-007/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 29.244 1 Temp
-late:Novel 100.00% 2
-9.244 1 -total 92.89% 27.165 1 Template:M
-ain_subject
-　　Render ID 4efe5b4f
--e1ce-11f1-b1fb-4702
-c0af752a
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862229:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116145923 and revi
-sion id 11129013. Re
-ndering was triggere
-d because: page_view<align=center><b>第二十回　金蝉初会碧眼佛　朱梅误中白骨箭</b></align>
+点头叹道：“情魔为孽，一至于此！”<align=center><b>第二十回　金蝉初会碧眼佛　朱梅误中白骨箭</b></align>
 
 　　妙一夫人忙叫金蝉不要惊慌，朱梅不过误
 遭暗算，有她在此，绝不妨事。金蝉才止住悲
@@ -6120,56 +5188,7 @@ d because: page_view<align=center><b>第二十回　金蝉初会碧眼佛　朱
 你天资、心地俱好，如不嫌弃，可就在我这里
 参修。我已同你师父说过，你意如何？”孙南
 听了，自然高兴，急忙跪谢夫人成全之恩。从此孙南便在此山，与灵云、金蝉等一同练习剑
-术。不提。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐78f4cdd445‐
-djg49 Cached time: 2
-0261116180959 Cache 
-expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.046 se
-conds Real time usag
-e: 0.058 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 19170/2097152 bytes Post
-‐expand include size:
- 948/2097152 bytes T
-emplate argument siz
-e: 93/2097152 bytes 
-Highest expansion de
-pth: 5/100 Expensive
- parser function cou
-nt: 0/500 Unstrip re
-cursion depth: 0/20 
-Unstrip post‐expand 
-size: 0/5000000 byte
-s Lua time usage: 0.
-007/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes Number of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 28.943 1 Temp
-late:Novel 100.00% 2
-8.943 1 -total 93.43%
- 27.042 1 Template:M
-ain_subject
-　　Render ID ef617af2
--e1e8-11f1-bad0-ddef
-c8f4a94a
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862230:|#|:idhash:canonical!
-zh and timestamp 202
-61116180959 and revi
-sion id 11129014. Re
-ndering was triggere
-d because: page_view<align=center><b>第二十一回　金罗汉访友紫金泷　许飞娘传书</b></align>
+术。不提。<align=center><b>第二十一回　金罗汉访友紫金泷　许飞娘传书</b></align>
 <align=center><b>五云步</b></align>
 
 　　话说金身罗汉法元，在九华与齐灵云斗剑，
@@ -6514,56 +5533,7 @@ d because: page_view<align=center><b>第二十一回　金罗汉访友紫金泷
 举动闪烁，言语支吾，便疑心晓月禅师不曾外
 出，想是不愿见他。人家既然表示拒绝，也就
 不好意思往下追问。朱洪又不留他洞内暂住，
-神情非常冷淡。祇得辞别二人，无精打采地往山下走去。要知后事如何，且看下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐788c5667f9‐
-6mntd Cached time: 2
-0261116175915 Cache 
-expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.036 se
-conds Real time usag
-e: 0.049 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 2179
-6/2097152 bytes Post‐expand include size:
- 957/2097152 bytes T
-emplate argument siz
-e: 102/2097152 bytes
- Highest expansion d
-epth: 5/100 Expensiv
-e parser function co
-unt: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand
- size: 0/5000000 byt
-es Lua time usage: 0.
-006/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase entities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 28.112 1 Temp
-late:Novel 100.00% 2
-8.112 1 -total 93.58%
- 26.306 1 Template:M
-ain_subject
-　　Render ID 6f86ee4b
--e1e7-11f1-a6a0-ebe5
-83d9f59e
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862231:
-|#|:idhash:canonical!zh and timestamp 202
-61116175915 and revi
-sion id 11129015. Re
-ndering was triggere
-d because: page_view<align=center><b>第二十二回　晤薛蟒　三上紫金泷　访异人　</b></align>
+神情非常冷淡。祇得辞别二人，无精打采地往山下走去。要知后事如何，且看下回分解。<align=center><b>第二十二回　晤薛蟒　三上紫金泷　访异人　</b></align>
 <align=center><b>结嫌白鹿洞</b></align>
 
 　　话说金身罗汉法元见病维摩朱洪神情冷淡，
@@ -6964,56 +5934,7 @@ d because: page_view<align=center><b>第二十二回　晤薛蟒　三上紫金
 快去叫他们来一齐动手，没有商量余地。”
 　　赛苏秦还待哀求，忽听窗外一声断喝道：
 “气死我也！”说罢，蹿进一人，原来正是陶
-钧。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐78f4cdd445‐
-fs5zq Cached time: 20261116180143 Cache 
-expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.046 se
-conds Real time usag
-e: 0.060 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 2531
-1/2097152 bytes Post
-‐expand include size:
- 959/2097152 bytes T
-emplate argument siz
-e: 104/2097152 bytes
- Highest expansion depth: 5/100 Expensiv
-e parser function co
-unt: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand
- size: 0/5000000 byt
-es Lua time usage: 0.
-006/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 30.749 1 Template:Novel 100.00% 3
-0.749 1 -total 92.23%
- 28.361 1 Template:M
-ain_subject
-　　Render ID c7bddf46
--e1e7-11f1-a9c9-c3ec
-45264b21
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862232:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116180143 and revi
-sion id 11129016. Re
-ndering was triggere
-d because: page_view<align=center><b>第二十三回　小孟尝结客挥金　莽教师当场出</b></align>
+钧。<align=center><b>第二十三回　小孟尝结客挥金　莽教师当场出</b></align>
 <align=center><b>丑</b></align>
 
 　　原来陶钧自听陶全之言，便留心观察众人
@@ -7250,55 +6171,7 @@ d because: page_view<align=center><b>第二十三回　小孟尝结客挥金　
 赵某怎配做公子的师父，我不过在此避难。公
 子如以朋友相待，赵某当尽心相授。”陶钧还
 是不依，赵心源祇得受了陶钧四拜，从此朝夕
-用功，艺业大进。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐798df4c8ff‐5b9jl Cached time: 2
-0261117014050 Cache 
-expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.021 se
-conds Real time usag
-e: 0.031 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 1485
-4/2097152 bytes Post
-‐expand include size:
- 951/2097152 bytes T
-emplate argument siz
-e: 96/2097152 bytes Highest expansion de
-pth: 5/100 Expensive
- parser function cou
-nt: 0/500 Unstrip re
-cursion depth: 0/20 
-Unstrip post‐expand 
-size: 0/5000000 byte
-s Lua time usage: 0.
-004/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 100.00% 19.155 1 Temp
-late:Novel 100.00% 1
-9.155 1 -total 92.68%
- 17.752 1 Template:M
-ain_subject
-　　Render ID eb0889f9
--e227-11f1-91b4-53bd
-6cf04b19
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862233:
-|#|:idhash:canonical!
-zh and timestamp 202
-61117014050 and revi
-sion id 11129017. Re
-ndering was triggered because: page_view<align=center><b>第二十四回　望门投止　赵心源门内接银镖　</b></align>
+用功，艺业大进。<align=center><b>第二十四回　望门投止　赵心源门内接银镖　</b></align>
 <align=center><b>渡水登萍　陶孟仁江心观绝技</b></align>
 
 　　那赵心源原名崇韶，乃是江西世家，祖上
@@ -7629,56 +6502,7 @@ ndering was triggered because: page_view<align=center><b>第二十四回　望
 不出所以然来，好生不快。又想那少年既然说
 约会朋友商量要事，也许如厕时，在路上相遇，
 或者不是存心要避自己。便打算在汉口住两天，好寻觅此人，收为门下，省得被峨眉派又网罗
-了去。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐86f799d575‐
-m87k6 Cached time: 2
-0261118063906 Cache 
-expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.066 se
-conds Real time usag
-e: 0.086 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 20727/2097152 bytes Post
-‐expand include size:
- 983/2097152 bytes T
-emplate argument siz
-e: 128/2097152 bytes
- Highest expansion d
-epth: 5/100 Expensiv
-e parser function co
-unt: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand
- size: 0/5000000 byt
-es Lua time usage: 0.
-010/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes Number of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 45.209 1 Temp
-late:Novel 100.00% 4
-5.209 1 -total 93.50%
- 42.272 1 Template:M
-ain_subject
-　　Render ID c04b331d
--e31a-11f1-9f56-9f8e
-36c63d69
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862234:|#|:idhash:canonical!
-zh and timestamp 202
-61118063906 and revi
-sion id 11129019. Re
-ndering was triggere
-d because: page_view<align=center><b>第二十五回　赛仙朔三次戏法元　小孟尝二番</b></align>
+了去。<align=center><b>第二十五回　赛仙朔三次戏法元　小孟尝二番</b></align>
 <align=center><b>逢矮叟</b></align>
 
 　　法元酒饭用罢，便会账下楼，去寻客店。
@@ -7945,55 +6769,7 @@ d because: page_view<align=center><b>第二十五回　赛仙朔三次戏法元
 且喜连日晴明，南方气候温和，又加以二人武
 功有根底，尚不难耐。坐定以后，许钺便开始
 叙说以前结仇经过。要知后事如何，且看下回
-分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐6c48999599‐82rl5 Cached time: 2
-0261119202032 Cache 
-expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.056 se
-conds Real time usag
-e: 0.072 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 1678
-0/2097152 bytes Post
-‐expand include size:
- 957/2097152 bytes T
-emplate argument siz
-e: 102/2097152 bytes Highest expansion d
-epth: 5/100 Expensiv
-e parser function co
-unt: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand
- size: 0/5000000 byt
-es Lua time usage: 0.
-010/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 100.00% 41.310 1 Temp
-late:Novel 100.00% 4
-1.310 1 -total 93.24%
- 38.518 1 Template:M
-ain_subject
-　　Render ID ab73b192
--e456-11f1-8d1f-396f
-947a57f7
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862235:
-|#|:idhash:canonical!
-zh and timestamp 202
-61119202032 and revi
-sion id 11129021. Re
-ndering was triggered because: page_view<align=center><b>第二十六回　白露横江　良朋谈往事　青霓掣</b></align>
+分解。<align=center><b>第二十六回　白露横江　良朋谈往事　青霓掣</b></align>
 <align=center><b>电　侠女报亲仇</b></align>
 
 　　许钺道：“我家祖先世代在大明承袭武职，
@@ -8292,55 +7068,7 @@ ndering was triggered because: page_view<align=center><b>第二十六回　白
 陶钧闻言诧异，猛回头，见那叫素因的妙年女
 尼，站近自己身旁，笑容可掬。不知她如何知
 道自己乳名？正要发问，忽听素因口中说一声：
-“不好！”要知许钺性命如何，且看下回分解。
-　　NewPP limit report Parsed by mw‐web.eq
-iad.main‐85bfb985f‐7
-9h57 Cached time: 20
-261116120022 Cache e
-xpiry: 2592000 Reduc
-ed expiry: false Com
-plications: [] CPU t
-ime usage: 0.027 sec
-onds Real time usage:
- 0.035 seconds Prepr
-ocessor visited node
- count: 32/1000000 R
-evision size: 18754/
-2097152 bytes Post‐e
-xpand include size: 
-965/2097152 bytes Template argument size:
- 110/2097152 bytes H
-ighest expansion dep
-th: 5/100 Expensive 
-parser function coun
-t: 0/500 Unstrip rec
-ursion depth: 0/20 U
-nstrip post‐expand s
-ize: 0/5000000 bytes
- Lua time usage: 0.0
-05/10.000 seconds Lu
-a memory usage: 7040
-15/52428800 bytes Nu
-mber of Wikibase ent
-ities loaded: 0/500
-　　Transclusion expansion time report (%,
-ms,calls,template) 1
-00.00% 19.487 1 Temp
-late:Novel 100.00% 1
-9.487 1 -total 92.72%
- 18.068 1 Template:M
-ain_subject
-　　Render ID 4cdbdfbb
--e1b5-11f1-ada9-6f0c
-e2bd0650
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862236:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116120022 and revision id 11129022. Re
-ndering was triggere
-d because: page_view<align=center><b>第二十七回　逐洪涛　投江遇救　背师言　为</b></align>
+“不好！”要知许钺性命如何，且看下回分解。<align=center><b>第二十七回　逐洪涛　投江遇救　背师言　为</b></align>
 <align=center><b>宝倾生</b></align>
 
 　　话说陶钧正奇怪素因女尼唤他的乳名，忽
@@ -8618,57 +7346,7 @@ d because: page_view<align=center><b>第二十七回　逐洪涛　投江遇救
 光明，照得清澈异常。那穿树叶的女子接过镜、
 珠二宝，正不断连声夸赞好宝，果然价值连城。
 那穿蓝衣的女子忽然大惊失色，道一声：“哎
-呀！不好！”便直往穿树叶女子身后躲去。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐5f564dc
-48‐6dxxd Cached time:
- 20261116034030 Cach
-e expiry: 2592000 Re
-duced expiry: false Complications: [] CP
-U time usage: 0.055 
-seconds Real time us
-age: 0.066 seconds P
-reprocessor visited 
-node count: 32/10000
-00 Revision size: 17
-546/2097152 bytes Po
-st‐expand include si
-ze: 953/2097152 byte
-s Template argument 
-size: 98/2097152 byt
-es Highest expansion
- depth: 5/100 Expens
-ive parser function 
-count: 0/500 Unstrip recursion depth: 0/
-20 Unstrip post‐expa
-nd size: 0/5000000 b
-ytes Lua time usage:
- 0.008/10.000 second
-s Lua memory usage: 
-704015/52428800 byte
-s Number of Wikibase
- entities loaded: 0/
-500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 38.377 1 Temp
-late:Novel 100.00% 3
-8.377 1 -total 94.43% 36.240 1 Template:M
-ain_subject
-　　Render ID 783bdb66
--e16f-11f1-9f9a-d962
-2c545c69
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862237:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116034030 and revi
-sion id 11129023. Re
-ndering was triggere
-d because: api-parse<align=center><b>第二十八回　得青霓　余莹姑下山　认朱砂　</b></align>
+呀！不好！”便直往穿树叶女子身后躲去。<align=center><b>第二十八回　得青霓　余莹姑下山　认朱砂　</b></align>
 <align=center><b>秦素因感旧</b></align>
 
 　　莹姑以为藏在暗处，不会被人发现。谁想
@@ -8948,56 +7626,7 @@ d because: api-parse<align=center><b>第二十八回　得青霓　余莹姑下
 惜别，知朱梅脾气特别，不敢深留。
 　　当下众人分手，除许钺明春到三游洞投师，
 暂时不走外，素因同莹姑回转白龙庵，朱梅便
-带了陶钧，驾起剑光，往青城山金鞭崖而去。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5757f89b77‐
-r5wcs Cached time: 2
-0261116080645 Cache expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.036 se
-conds Real time usag
-e: 0.049 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 1774
-6/2097152 bytes Post
-‐expand include size:
- 959/2097152 bytes T
-emplate argument siz
-e: 104/2097152 bytes
- Highest expansion d
-epth: 5/100 Expensive parser function co
-unt: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand
- size: 0/5000000 byt
-es Lua time usage: 0.
-006/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 25.780 1 Temp
-late:Novel 100.00% 25.780 1 -total 90.70%
- 23.382 1 Template:M
-ain_subject
-　　Render ID aa135fdc
--e194-11f1-8b09-93e6
-41ce2663
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862238:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116080645 and revi
-sion id 11129024. Re
-ndering was triggere
-d because: page_view<align=center><b>第二十九回　金鞭崖陶钧学剑　碧筠庵朱梅赴</b></align>
+带了陶钧，驾起剑光，往青城山金鞭崖而去。<align=center><b>第二十九回　金鞭崖陶钧学剑　碧筠庵朱梅赴</b></align>
 <align=center><b>约</b></align>
 
 　　矮叟朱梅的大弟子纪登，在师父下山后，
@@ -9158,56 +7787,7 @@ d because: page_view<align=center><b>第二十九回　金鞭崖陶钧学剑　
 殿中谈话，听说矮叟朱梅与邱林先后来到，便
 都入房相见。邱林坐起之后，先谢了矮叟朱梅
 赐丹之恩，然后说起慈云寺中景况及他脱险情
-形。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐78f4cdd445‐
-xmgss Cached time: 20261116161347 Cache 
-expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.031 se
-conds Real time usag
-e: 0.039 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 1011
-0/2097152 bytes Post
-‐expand include size:
- 951/2097152 bytes T
-emplate argument siz
-e: 96/2097152 bytes 
-Highest expansion depth: 5/100 Expensive
- parser function cou
-nt: 0/500 Unstrip re
-cursion depth: 0/20 
-Unstrip post‐expand 
-size: 0/5000000 byte
-s Lua time usage: 0.
-005/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 21.484 1 Template:Novel 100.00% 2
-1.484 1 -total 92.24%
- 19.817 1 Template:M
-ain_subject
-　　Render ID b3bebe6c
--e1d8-11f1-b817-ffad
-e9d4f094
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862239:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116161347 and revi
-sion id 11129025. Re
-ndering was triggere
-d because: page_view<align=center><b>第三十回　烛影忽摇红　满殿阴风来鬼祖　剑</b></align>
+形。<align=center><b>第三十回　烛影忽摇红　满殿阴风来鬼祖　剑</b></align>
 <align=center><b>光同闪电　昏林黑月会妖人</b></align>
 
 　　原来醉道人与张老四父女护送周云从打邱
@@ -9475,55 +8055,7 @@ d because: page_view<align=center><b>第三十回　烛影忽摇红　满殿阴
 水犀牛陆虎、关海银龙白缙等四人业已到了面
 前。轻云见来人势众，知道邱林带病不能动手，
 便说道：“师兄快先走一步，等我打发他们便
-了。”说罢，便迎上前去。
-　　NewPP limit report
- Parsed by mw‐web.eqiad.main‐5cf446f5dc‐
-s972l Cached time: 2
-0261116125728 Cache 
-expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.033 se
-conds Real time usag
-e: 0.042 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 1685
-0/2097152 bytes Post
-‐expand include size:
- 980/2097152 bytes T
-emplate argument size: 125/2097152 bytes
- Highest expansion d
-epth: 5/100 Expensiv
-e parser function co
-unt: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand
- size: 0/5000000 byt
-es Lua time usage: 0.
-005/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,ms,calls,template) 1
-00.00% 22.485 1 Temp
-late:Novel 100.00% 2
-2.485 1 -total 92.19%
- 20.728 1 Template:M
-ain_subject
-　　Render ID 46e9ee02
--e1bd-11f1-b135-3f60
-977b9af4
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862240:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116125728 and revi
-sion id 11129027. Rendering was triggere
-d because: page_view<align=center><b>第三十一回　力诛四寇　周侠女送友碧筠庵　</b></align>
+了。”说罢，便迎上前去。<align=center><b>第三十一回　力诛四寇　周侠女送友碧筠庵　</b></align>
 <align=center><b>夜探强敌　醉道人飞身慈云寺</b></align>
 
 　　那金光鼎四人本是好色淫贼，因法元叫智
@@ -9712,56 +8244,7 @@ d because: page_view<align=center><b>第三十一回　力诛四寇　周侠女
 去，那真是太好不过。如今事不宜迟，你二位
 急速去吧。我同大众，到辟邪村静候消息便了。”
 说罢，醉道人和顽石大师别了众人，径往慈云
-寺而去。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐5cf446f5dc‐
-7t8f6 Cached time: 2
-0261116131917 Cache 
-expiry: 2592000 Reduced expiry: false Co
-mplications: [] CPU 
-time usage: 0.052 se
-conds Real time usag
-e: 0.068 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 1194
-7/2097152 bytes Post
-‐expand include size:
- 983/2097152 bytes T
-emplate argument siz
-e: 128/2097152 bytes
- Highest expansion d
-epth: 5/100 Expensiv
-e parser function count: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand
- size: 0/5000000 byt
-es Lua time usage: 0.
-009/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 36.063 1 Temp
-late:Novel 100.00% 3
-6.063 1 -total 93.10% 33.576 1 Template:M
-ain_subject
-　　Render ID 53237dc8
--e1c0-11f1-ba72-7f79
-e484d620
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862241:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116131917 and revi
-sion id 11129028. Re
-ndering was triggere
-d because: page_view<align=center><b>第三十二回　弥天星雨　两次破金蚕　彻地金</b></align>
+寺而去。<align=center><b>第三十二回　弥天星雨　两次破金蚕　彻地金</b></align>
 <align=center><b>光　一番诛丑怪</b></align>
 
 　　这时法元通知俞德等，正同众人陪着绿袍
@@ -10040,56 +8523,7 @@ d because: page_view<align=center><b>第三十二回　弥天星雨　两次破
 了观门。真人袍袖一展，一道金光，宛如长虹，
 照得全村通明，起在空中，便自不见。矮叟朱
 梅向不服人，自问也望尘不及。其余众人，更
-是佩服不已。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐85bfb985f‐z
-v2wb Cached time: 20
-261116103736 Cache e
-xpiry: 2592000 Reduced expiry: false Com
-plications: [] CPU t
-ime usage: 0.071 sec
-onds Real time usage:
- 0.131 seconds Prepr
-ocessor visited node
- count: 32/1000000 R
-evision size: 17639/
-2097152 bytes Post‐e
-xpand include size: 
-965/2097152 bytes Te
-mplate argument size:
- 110/2097152 bytes H
-ighest expansion dep
-th: 5/100 Expensive 
-parser function count: 0/500 Unstrip rec
-ursion depth: 0/20 U
-nstrip post‐expand s
-ize: 0/5000000 bytes
- Lua time usage: 0.0
-13/10.000 seconds Lu
-a memory usage: 7040
-15/52428800 bytes Nu
-mber of Wikibase ent
-ities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 92.035 1 Temp
-late:Novel 100.00% 9
-2.035 1 -total 95.97% 88.322 1 Template:M
-ain_subject
-　　Render ID bce45a23
--e1a9-11f1-89dd-150a
-1d33db5a
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862242:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116103736 and revi
-sion id 11129030. Re
-ndering was triggere
-d because: page_view<align=center><b>第三十三回　秘笈误　良朋三世重逢　始结师</b></align>
+是佩服不已。<align=center><b>第三十三回　秘笈误　良朋三世重逢　始结师</b></align>
 <align=center><b>生完夙孽　寒月森　剑气四侠倾盖　同施身手</b></align>
 <align=center><b>探慈云</b></align>
 
@@ -10367,57 +8801,7 @@ d because: page_view<align=center><b>第三十三回　秘笈误　良朋三世
 竟自走去。灵云过来，刚要问笑和尚，金蝉与
 他说些甚么。笑和尚生平从不会说假话，也不
 答应，把大嘴咧着，哈哈一声狂笑，圆脑袋朝
-着众人一晃，无影无踪。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐746d74d64f‐
-99nq4 Cached time: 2
-0261116123344 Cache 
-expiry: 2592000 Redu
-ced expiry: false Complications: [] CPU 
-time usage: 0.024 se
-conds Real time usag
-e: 0.058 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 1738
-5/2097152 bytes Post
-‐expand include size:
- 1009/2097152 bytes 
-Template argument si
-ze: 154/2097152 byte
-s Highest expansion 
-depth: 5/100 Expensi
-ve parser function c
-ount: 0/500 Unstrip recursion depth: 0/2
-0 Unstrip post‐expan
-d size: 0/5000000 by
-tes Lua time usage: 
-0.004/10.000 seconds
- Lua memory usage: 7
-04015/52428800 bytes
- Number of Wikibase 
-entities loaded: 0/5
-00
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 43.453 1 Temp
-late:Novel 100.00% 4
-3.453 1 -total 96.05% 41.735 1 Template:M
-ain_subject
-　　Render ID f624c4ee
--e1b9-11f1-bd71-ab8b
-79ec00d5
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862243:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116123344 and revi
-sion id 11129032. Re
-ndering was triggere
-d because: page_view<align=center><b>第三十四回　小灵猴僧舍宣淫　女昆仑密室被</b></align>
+着众人一晃，无影无踪。<align=center><b>第三十四回　小灵猴僧舍宣淫　女昆仑密室被</b></align>
 <align=center><b>困</b></align>
 
 　　众人见他这般滑稽神气，俱都好笑。孙、
@@ -10662,57 +9046,7 @@ d because: page_view<align=center><b>第三十四回　小灵猴僧舍宣淫　
 阵，便现出一个不高的小门，祇见一个和尚现
 身进来。石玉珠准备先下手为强，正待将剑放
 起，那和尚业已走到床前，口中叫道：“石仙
-姑我来救你，快些随我逃走吧。”
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐5f564dc
-48‐6bpqw Cached time:
- 20261116034035 Cach
-e expiry: 2592000 Re
-duced expiry: false 
-Complications: [] CP
-U time usage: 0.040 
-seconds Real time usage: 0.049 seconds P
-reprocessor visited 
-node count: 32/10000
-00 Revision size: 15
-493/2097152 bytes Po
-st‐expand include si
-ze: 951/2097152 byte
-s Template argument 
-size: 96/2097152 byt
-es Highest expansion
- depth: 5/100 Expens
-ive parser function 
-count: 0/500 Unstrip
- recursion depth: 0/
-20 Unstrip post‐expa
-nd size: 0/5000000 bytes Lua time usage:
- 0.007/10.000 second
-s Lua memory usage: 
-704015/52428800 byte
-s Number of Wikibase
- entities loaded: 0/
-500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 31.474 1 Temp
-late:Novel 100.00% 3
-1.474 1 -total 94.65%
- 29.790 1 Template:M
-ain_subject
-　　Render ID 7b36cb95-e16f-11f1-829b-75c2
-6132ca86
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862244:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116034035 and revi
-sion id 11129034. Re
-ndering was triggere
-d because: api-parse<align=center><b>第三十五回　密室困昆仑　艳艳红霞　飞剑惊</b></align>
+姑我来救你，快些随我逃走吧。”<align=center><b>第三十五回　密室困昆仑　艳艳红霞　飞剑惊</b></align>
 <align=center><b>芒寒敌胆　禅林逢异教　漠漠黄雾　迅雷忽震</b></align>
 <align=center><b>散妖氛</b></align>
 
@@ -11113,56 +9447,7 @@ d because: api-parse<align=center><b>第三十五回　密室困昆仑　艳艳
 各人将剑光收转，由那乌云神鲛网护着大家全
 身。灵云见神网灵异，知不妨事。再检点同来
 人数时，祇不见了笑和尚一个，事在危急，也
-无法兼顾，祇得且自由他。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐5f564dc
-48‐jh57m Cached time: 20261116034056 Cach
-e expiry: 2592000 Re
-duced expiry: false 
-Complications: [] CP
-U time usage: 0.033 
-seconds Real time us
-age: 0.043 seconds P
-reprocessor visited 
-node count: 32/10000
-00 Revision size: 25
-195/2097152 bytes Po
-st‐expand include si
-ze: 1009/2097152 byt
-es Template argument
- size: 154/2097152 b
-ytes Highest expansion depth: 5/100 Expe
-nsive parser functio
-n count: 0/500 Unstr
-ip recursion depth: 
-0/20 Unstrip post‐ex
-pand size: 0/5000000
- bytes Lua time usag
-e: 0.004/10.000 seco
-nds Lua memory usage:
- 704015/52428800 byt
-es Number of Wikibas
-e entities loaded: 0
-/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 100.00% 27.405 1 Temp
-late:Novel 100.00% 2
-7.405 1 -total 84.80%
- 23.240 1 Template:M
-ain_subject
-　　Render ID 87bb245d
--e16f-11f1-817d-45b0
-1d4148fe
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862245:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116034056 and revi
-sion id 11129035. Re
-ndering was triggered because: api-parse<align=center><b>第三十六回　诛淫孽　火焚色界天　救丽姝　</b></align>
+无法兼顾，祇得且自由他。<align=center><b>第三十六回　诛淫孽　火焚色界天　救丽姝　</b></align>
 <align=center><b>大闹慈云寺</b></align>
 
 　　法元见齐灵云放起一片乌云，红砂不能侵
@@ -11548,56 +9833,7 @@ ndering was triggered because: api-parse<align=center><b>第三十六回　诛
 再去寻根问底。也有那口不紧的，立时便有杀
 身之祸。他以为这样采补，既不损人寿数，又
 成全了许多如意婚姻，于理无亏。谁知罪犯天
-条，终难幸免呢。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐788c5667f9‐
-jwpx9 Cached time: 20261116150212 Cache 
-expiry: 2592000 Redu
-ced expiry: false Co
-mplications: [] CPU 
-time usage: 0.023 se
-conds Real time usag
-e: 0.044 seconds Pre
-processor visited no
-de count: 32/1000000
- Revision size: 2429
-5/2097152 bytes Post
-‐expand include size:
- 959/2097152 bytes T
-emplate argument siz
-e: 104/2097152 bytes
- Highest expansion depth: 5/100 Expensiv
-e parser function co
-unt: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand
- size: 0/5000000 byt
-es Lua time usage: 0.
-003/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 29.833 1 Template:Novel 100.00% 2
-9.833 1 -total 85.89%
- 25.622 1 Template:M
-ain_subject
-　　Render ID b3b9b52e
--e1ce-11f1-8d56-63ca
-f49e6a53
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862246:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116150212 and revi
-sion id 11129037. Re
-ndering was triggere
-d because: page_view<align=center><b>第三十七回　访能人　马夜叉独上玄阴宫　窥</b></align>
+条，终难幸免呢。<align=center><b>第三十七回　访能人　马夜叉独上玄阴宫　窥</b></align>
 <align=center><b>秘戏　柳燕娘动情天魔舞</b></align>
 
 　　智通等经晓月禅师介绍后，知道来人神通
@@ -11941,55 +10177,7 @@ d because: page_view<align=center><b>第三十七回　访能人　马夜叉独
 和尚知道厉害，不敢停留，急忙飞回辟邪村向
 大众报告一切。追云叟道：“既然敌人约来了
 许多帮手，明日千万不可大意。”说罢，又同
-大众商量明日迎敌之计。
-　　NewPP limit report Parsed by mw‐web.eq
-iad.main‐85bfb985f‐w
-dkfp Cached time: 20
-261116114125 Cache e
-xpiry: 2592000 Reduc
-ed expiry: false Com
-plications: [] CPU t
-ime usage: 0.030 sec
-onds Real time usage:
- 0.038 seconds Prepr
-ocessor visited node
- count: 32/1000000 R
-evision size: 21656/
-2097152 bytes Post‐e
-xpand include size: 
-977/2097152 bytes Template argument size:
- 122/2097152 bytes H
-ighest expansion dep
-th: 5/100 Expensive 
-parser function coun
-t: 0/500 Unstrip rec
-ursion depth: 0/20 U
-nstrip post‐expand s
-ize: 0/5000000 bytes
- Lua time usage: 0.0
-05/10.000 seconds Lu
-a memory usage: 7040
-15/52428800 bytes Nu
-mber of Wikibase ent
-ities loaded: 0/500
-　　Transclusion expansion time report (%,
-ms,calls,template) 1
-00.00% 20.679 1 Temp
-late:Novel 100.00% 2
-0.679 1 -total 91.63%
- 18.949 1 Template:M
-ain_subject
-　　Render ID a7276331
--e1b2-11f1-86f7-d7de
-214f0f25
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862247:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116114125 and revision id 11129038. Re
-ndering was triggere
-d because: page_view<align=center><b>第三十八回　蓦接金牌　四剑侠奉命回武当　</b></align>
+大众商量明日迎敌之计。<align=center><b>第三十八回　蓦接金牌　四剑侠奉命回武当　</b></align>
 <align=center><b>齐集广场　众凶邪同心敌正教</b></align>
 
 　　那辟邪村外有一座小山，山下有一片广场，
@@ -12340,57 +10528,7 @@ d because: page_view<align=center><b>第三十八回　蓦接金牌　四剑侠
 下两三道匹练般的金光，将白光敌住。朱文知
 道顽石大师那边势弱，不敢怠慢，一手执着天
 遁铜镜，向龙飞那边飞去。作书的一支笔难写
-两家话，且待下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐895dddcbf‐w
-bs8d Cached time: 20
-261116191437 Cache e
-xpiry: 2592000 Reduc
-ed expiry: false Com
-plications: [] CPU t
-ime usage: 0.023 seconds Real time usage:
- 0.035 seconds Prepr
-ocessor visited node
- count: 37/1000000 R
-evision size: 21993/
-2097152 bytes Post‐e
-xpand include size: 
-1330/2097152 bytes T
-emplate argument siz
-e: 134/2097152 bytes
- Highest expansion d
-epth: 5/100 Expensiv
-e parser function co
-unt: 0/500 Unstrip r
-ecursion depth: 0/20
- Unstrip post‐expand size: 0/5000000 byt
-es Lua time usage: 0.
-004/10.000 seconds L
-ua memory usage: 704
-015/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 20.231 1 -tot
-al 95.25% 19.271 1 T
-emplate:Novel 88.07%
- 17.817 1 Template:M
-ain_subject 2.89% 0.
-585 1 Template:PUA　　Render ID f6d94efd
--e1f1-11f1-a236-391a
-4e2495de
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862248:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116191437 and revi
-sion id 11129039. Re
-ndering was triggere
-d because: page_view<align=center><b>第三十九回　宝镜散子母阴魂　诸剑仙斗法完</b></align>
+两家话，且待下回分解。<align=center><b>第三十九回　宝镜散子母阴魂　诸剑仙斗法完</b></align>
 <align=center><b>小劫　神雷破都天恶煞　一侠女轻敌受重伤</b></align>
 
 　　话说那晓月禅师见出去的人连连失利，火
@@ -12696,57 +10834,7 @@ d because: page_view<align=center><b>第三十九回　宝镜散子母阴魂　
 繁多，作者一支秃笔，大有应接不暇之势，所
 以有的须用补叙之笔。这一回结束之后，便要
 归入峨眉七友七个小剑仙的本传，较诸以前回
-目尤为惊险新奇。这且不言。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐7594759
-564‐6vpsk Cached tim
-e: 20261117015825 Ca
-che expiry: 2592000 
-Reduced expiry: fals
-e Complications: [] 
-CPU time usage: 0.026 seconds Real time 
-usage: 0.039 seconds
- Preprocessor visite
-d node count: 32/100
-0000 Revision size: 
-19354/2097152 bytes 
-Post‐expand include 
-size: 1001/2097152 b
-ytes Template argume
-nt size: 146/2097152
- bytes Highest expan
-sion depth: 5/100 Ex
-pensive parser funct
-ion count: 0/500 Uns
-trip recursion depth:
- 0/20 Unstrip post‐expand size: 0/500000
-0 bytes Lua time usa
-ge: 0.004/10.000 sec
-onds Lua memory usag
-e: 704015/52428800 b
-ytes Number of Wikib
-ase entities loaded:
- 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 25.532 1 Temp
-late:Novel 100.00% 2
-5.532 1 -total 94.33%
- 24.084 1 Template:M
-ain_subject　　Render ID 5fdcbb08
--e22a-11f1-8edb-b756
-eeb9d522
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862249:
-|#|:idhash:canonical!
-zh and timestamp 202
-61117015825 and revi
-sion id 11129041. Re
-ndering was triggere
-d because: api-parse<align=center><b>第四十回　烟云尽扫　同返辟邪村　毒瘴全消</b></align>
+目尤为惊险新奇。这且不言。<align=center><b>第四十回　烟云尽扫　同返辟邪村　毒瘴全消</b></align>
 <align=center><b>　大破慈云寺</b></align>
 
 　　话说玉清大师、万里飞虹佟元奇率领笑和
@@ -13131,52 +11219,3 @@ d because: api-parse<align=center><b>第四十回　烟云尽扫　同返辟邪
 便说道：“我尚有事他去，不同诸位回玉清观
 了。”说罢，告辞而去。大家便随二老、苦行
 头陀驾起剑光，返回玉清观内。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐85bfb985f‐t
-5c4r Cached time: 20
-261116051603 Cache e
-xpiry: 2592000 Reduced expiry: false Com
-plications: [] CPU t
-ime usage: 0.041 sec
-onds Real time usage:
- 0.053 seconds Prepr
-ocessor visited node
- count: 32/1000000 R
-evision size: 24102/
-2097152 bytes Post‐e
-xpand include size: 
-962/2097152 bytes Te
-mplate argument size:
- 107/2097152 bytes H
-ighest expansion dep
-th: 5/100 Expensive 
-parser function count: 0/500 Unstrip rec
-ursion depth: 0/20 U
-nstrip post‐expand s
-ize: 0/5000000 bytes
- Lua time usage: 0.0
-06/10.000 seconds Lu
-a memory usage: 7040
-15/52428800 bytes Nu
-mber of Wikibase ent
-ities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 28.752 1 Temp
-late:Novel 100.00% 2
-8.752 1 -total 92.59% 26.620 1 Template:M
-ain_subject
-　　Render ID d15e2d94
--e17c-11f1-a781-0fd9
-a4a3afe5
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:8862250:
-|#|:idhash:canonical!
-zh and timestamp 202
-61116051603 and revi
-sion id 11129042. Re
-ndering was triggere
-d because: page_view

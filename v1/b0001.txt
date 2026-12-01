@@ -3,128 +3,128 @@ LIB1
 曹雪芹 / 高鹗
 经典馆
 据维基文库 · 公有领域
-3223
+2859
 1	目录
 9	第一回　甄士隐梦幻识通灵　贾雨村风尘怀闺秀
 36	第二回　贾夫人仙逝扬州城　冷子兴演说荣国府
 56	第三回　金陵城起复贾雨村　荣国府收养林黛玉　[　1　]
 84	第四回　薄命女偏逢薄命郎　葫芦僧乱判葫芦案
-107	第五回　开生面梦演红楼梦　立新场情传幻境情　[　1　]
-134	第六回　贾宝玉初试云雨情　刘姥姥一进荣国府
-162	第七回　送宫花周瑞叹英莲　谈肄业秦钟结宝玉　[　1　]
-186	第八回　薛宝钗小恙梨香院　贾宝玉大醉绛芸轩　[　1　]
-208	第九回　恋风流情友入家塾　起嫌疑顽童闹学堂　[　1　]
-226	第十回　金寡妇贪利权受辱　张太医论病细穷源
-247	第十一回　庆寿辰宁府排家宴　见熙凤贾瑞起淫心
-270	第十二回　王熙凤毒设相思局　贾天祥正照风月鉴
-288	第十三回　秦可卿死封龙禁尉　王熙凤协理宁国府
-309	第十四回　林如海捐馆扬州城　贾宝玉路谒北静王
-331	第十五回　王凤姐弄权铁槛寺　秦鲸卿得趣馒头庵
-351	第十六回　贾元春才选凤藻宫　秦鲸卿夭逝黄泉路
-379	第十七回　会芳园试才题对额　贾宝玉机敏动诸宾　[　1　]
-404	第十八回　林黛玉误剪香囊袋　贾元春归省庆元宵　[　1　]
-433	第十九回　情切切良宵花解语　意绵绵静日玉生香
-467	第二十回　王熙凤正言弹妒意　林黛玉俏语谑娇音
-488	第二十一回　贤袭人娇嗔箴宝玉　俏平儿软语救贾琏
-512	第二十二回　听曲文宝玉悟禅机　制灯迷贾政悲谶语
-539	第二十三回　西厢记妙词通戏语　牡丹亭艳曲警芳心
-561	第二十四回　醉金刚轻财尚义侠　痴女儿遗帕惹相思
-592	第二十五回　魇魔法姊弟逢五鬼　红楼梦通灵遇双真
-622	第二十六回　蜂腰桥设言传心事　潇湘馆春困发幽情
-650	第二十七回　滴翠亭杨妃戏彩蝶　埋香冢飞燕泣残红
-675	第二十八回　蒋玉菡情赠茜香罗　薛宝钗羞笼红麝串
-710	第二十九回　享福人福深还祷福　痴情女情重愈斟情
-742	第三十回　宝钗借扇机带双敲　龄官划蔷痴及局外　[　1　]
-761	第三十一回　撕扇子作千金一笑　因麒麟伏白首双星　[　1　]
-784	第三十二回　诉肺腑心迷活宝玉　含耻辱情烈死金钏
-806	第三十三回　手足耽耽小动唇舌　不肖种种大承笞挞
-826	第三十四回　情中情因情感妹妹　错里错以错劝哥哥
-853	第三十五回　白玉钏亲尝莲叶羹　黄金莺巧结梅花络
-882	第三十六回　绣鸳鸯梦兆绛芸轩　识分定情悟梨香院
-908	第三十七回　秋爽斋偶结海棠社　蘅芜苑夜拟菊花题
-942	第三十八回　林潇湘魁夺菊花诗　薛蘅芜讽和螃蟹咏
-966	第三十九回　村老妪谎谈承色笑　痴情子实意觅踪迹　[　1　]
-986	第四十回　史太君两宴大观园　金鸳鸯三宣牙牌令
-1020	第四十一回　贾宝玉品茶拢翠庵　刘姥姥醉卧怡红院　[　1　]
-1041	第四十二回　蘅芜君兰言解疑语　潇湘子雅谑补余香
-1069	第四十三回　闲取乐偶攒金庆寿　不了情暂撮土为香
-1094	第四十四回　变生不测凤姐泼醋　喜出望外平儿理妆
-1120	第四十五回　金兰契互剖金兰语　风雨夕闷制风雨词
-1149	第四十六回　尴尬人难免尴尬事　鸳鸯女誓绝鸳鸯偶
-1179	第四十七回　呆霸王调情遭苦打　冷郎君惧祸走他乡
-1207	第四十八回　滥情人情误思游艺　慕雅女雅集苦吟诗
-1233	第四十九回　琉璃世界白雪红梅　脂粉香娃割腥啖膻　[　1　]
-1257	第050回
-1283	第五十一回　薛小妹新编怀古诗　胡庸医乱用虎狼药
-1310	第五十二回　俏平儿情掩虾须镯　勇晴雯病补雀金裘
-1341	第五十三回　宁国府除夕祭宗祠　荣国府元宵开夜宴
-1371	第五十四回　史太君破陈腐旧套　王熙凤效戏彩斑衣
-1403	第五十五回　辱亲女愚妾争闲气　欺幼主刁奴蓄险心
-1433	第五十六回　敏探春兴利除宿弊　识宝钗小惠全大体　[　1　]
-1461	第五十七回　慧紫鹃情辞试莽玉　慈姨妈爱语慰痴颦
-1501	第五十八回　杏子阴假凤泣虚凰　茜纱窗真情揆痴理
-1527	第五十九回　柳叶渚边嗔莺咤燕　绛芸轩里召将飞符
-1547	第六十回　茉莉粉替去蔷薇硝　玫瑰露引来茯苓霜
-1575	第六十一回　投鼠忌器宝玉瞒赃　判冤决狱平儿行权
-1600	第六十二回　憨湘云醉眠芍药裀　呆香菱情解石榴裙
-1642	第六十三回　寿怡红群芳开夜宴　死金丹独艳理亲丧
-1682	第六十四回　幽淑女悲题五美吟　浪荡子情遗九龙佩
-1717	第六十五回　贾二舍偷娶尤二姨　尤三姐思嫁柳二郎　[　1　]
-1739	第六十六回　情小妹耻情归地府　冷二郎一冷入空门
-1759	第六十七回　见土仪颦卿思故里　闻秘事凤姐讯家童　[　1　]
-1788	第六十八回　苦尤娘赚入大观园　酸凤姐大闹宁国府
-1816	第六十九回　弄小巧用借剑杀人　觉大限吞生金自逝
-1843	第七十回　林黛玉重建桃花社　史湘云偶填柳絮词
-1868	第七十一回　嫌隙人有心生嫌隙　鸳鸯女无意遇鸳鸯
-1901	第七十二回　王熙凤恃强羞说病　来旺妇倚势霸成亲
-1929	第七十三回　痴丫头误拾绣春囊　懦小姐不问累金凤
-1957	第七十四回　惑奸谗抄拣大观园　矢孤介杜绝宁国府　[　1　]
-1992	第七十五回　开夜宴异兆发悲音　赏中秋新词得佳谶
-2026	第七十六回　凸碧堂品笛感凄清　凹晶馆联诗悲寂寞
-2055	第七十七回　俏丫鬟抱屈夭风流　美优伶斩情归水月
-2092	第七十八回　老学士闲征姽婳词　痴公子杜撰芙蓉诔
-2131	第七十九回　薛文龙悔娶河东狮　贾迎春误嫁中山狼
-2150	第八十回　懦弱迎春肠回九曲　姣怯香菱病入膏肓　[　1　]
-2172	第八十一回　占旺相四美钓游鱼　奉严词两番入家塾
-2198	第八十二回　老学究讲义警顽心　病潇湘痴魂惊恶梦
-2229	第八十三回　省宫闱贾元妃染恙　闹闺阃薛宝钗吞声
-2259	第八十四回　试文字宝玉始提亲　探惊风贾环重结怨
-2288	第八十五回　贾存周报升郎中任　薛文起复惹放流刑
-2318	第八十六回　受私贿老官翻案牍　寄闲情淑女解琴书
-2344	第八十七回　感深秋抚琴悲往事　坐禅寂走火入邪魔
-2370	第八十八回　博庭欢宝玉赞孤儿　正家法贾珍鞭悍仆
-2395	第八十九回　人亡物在公子填词　蛇影杯弓颦卿绝粒
-2419	第九十回　失绵衣贫女耐嗷嘈　送果品小郎惊叵测
-2443	第九十一回　纵淫心宝蟾工设计　布疑阵宝玉妄谈禅
-2465	第九十二回　评女传巧姐慕贤良　玩母珠贾政参聚散
-2492	第九十三回　甄家仆投靠贾家门　水月庵掀翻风月案
-2517	第九十四回　宴海棠贾母赏花妖　失宝玉通灵知奇祸
-2548	第九十五回　因讹成实元妃薨逝　以假混真宝玉疯颠
-2573	第九十六回　瞒消息凤姐设奇谋　泄机关颦儿迷本性
-2598	第九十七回　林黛玉焚稿断痴情　薛宝钗出闺成大礼
-2634	第九十八回　苦绛珠魂归离恨天　病神瑛泪洒相思地
-2657	第九十九回　守官箴恶奴同破例　阅邸报老舅自担惊
-2680	第一零零回　破好事香菱结深恨　悲远嫁宝玉感离情
-2702	第一零一回　大观园月夜感幽魂　散花寺神签惊异兆
-2731	第一零二回　宁国府骨肉病灾襟　大观园符水驱妖孽
-2751	第一零三回　施毒计金桂自焚身　昧真禅雨村空遇旧
-2777	第一零四回　醉金刚小鳅生大浪　痴公子余痛触前情
-2801	第一零五回　锦衣军查抄宁国府　骢马使弹劾平安州
-2822	第一零六回　王熙凤致祸抱羞惭　贾太君祷天消祸患
-2844	第一零七回　散余资贾母明大义　复世职政老沐天恩
-2868	第一零八回　强欢笑蘅芜庆生辰　死缠绵潇湘闻鬼哭
-2894	第一零九回　候芳魂五儿承错爱　还孽债迎女返真元
-2927	第一一零回　史太君寿终归地府　王凤姐力诎失人心
-2952	第一一一回　鸳鸯女殉主登太虚　狗彘奴欺天招伙盗
-2979	第一一二回　活冤孽妙尼遭大劫　死雠仇赵妾赴冥曹
-3006	第一一三回　忏宿冤凤姐托村妪　释旧憾情婢感痴郎
-3032	第一一四回　王熙凤历幻返金陵　甄应嘉蒙恩还玉阙
-3052	第一一五回　惑偏私惜春矢素志　证同类宝玉失相知
-3078	第一一六回　得通灵幻境悟仙缘　送慈柩故乡全孝道
-3104	第一一七回　阻超凡佳人双护玉　欣聚党恶子独承家
-3132	第一一八回　记微嫌舅兄欺弱女　惊谜语妻妾谏痴人
-3160	第一一九回　中乡魁宝玉却尘缘　沐皇恩贾家延世泽
-3194	第一二零回　甄士隐详说太虚情　贾雨村归结红楼梦
+103	第五回　开生面梦演红楼梦　立新场情传幻境情　[　1　]
+130	第六回　贾宝玉初试云雨情　刘姥姥一进荣国府
+154	第七回　送宫花周瑞叹英莲　谈肄业秦钟结宝玉　[　1　]
+178	第八回　薛宝钗小恙梨香院　贾宝玉大醉绛芸轩　[　1　]
+200	第九回　恋风流情友入家塾　起嫌疑顽童闹学堂　[　1　]
+218	第十回　金寡妇贪利权受辱　张太医论病细穷源
+235	第十一回　庆寿辰宁府排家宴　见熙凤贾瑞起淫心
+254	第十二回　王熙凤毒设相思局　贾天祥正照风月鉴
+268	第十三回　秦可卿死封龙禁尉　王熙凤协理宁国府
+285	第十四回　林如海捐馆扬州城　贾宝玉路谒北静王
+303	第十五回　王凤姐弄权铁槛寺　秦鲸卿得趣馒头庵
+320	第十六回　贾元春才选凤藻宫　秦鲸卿夭逝黄泉路
+344	第十七回　会芳园试才题对额　贾宝玉机敏动诸宾　[　1　]
+369	第十八回　林黛玉误剪香囊袋　贾元春归省庆元宵　[　1　]
+398	第十九回　情切切良宵花解语　意绵绵静日玉生香
+428	第二十回　王熙凤正言弹妒意　林黛玉俏语谑娇音
+445	第二十一回　贤袭人娇嗔箴宝玉　俏平儿软语救贾琏
+465	第二十二回　听曲文宝玉悟禅机　制灯迷贾政悲谶语
+489	第二十三回　西厢记妙词通戏语　牡丹亭艳曲警芳心
+507	第二十四回　醉金刚轻财尚义侠　痴女儿遗帕惹相思
+535	第二十五回　魇魔法姊弟逢五鬼　红楼梦通灵遇双真
+562	第二十六回　蜂腰桥设言传心事　潇湘馆春困发幽情
+586	第二十七回　滴翠亭杨妃戏彩蝶　埋香冢飞燕泣残红
+607	第二十八回　蒋玉菡情赠茜香罗　薛宝钗羞笼红麝串
+638	第二十九回　享福人福深还祷福　痴情女情重愈斟情
+666	第三十回　宝钗借扇机带双敲　龄官划蔷痴及局外　[　1　]
+685	第三十一回　撕扇子作千金一笑　因麒麟伏白首双星　[　1　]
+708	第三十二回　诉肺腑心迷活宝玉　含耻辱情烈死金钏
+727	第三十三回　手足耽耽小动唇舌　不肖种种大承笞挞
+743	第三十四回　情中情因情感妹妹　错里错以错劝哥哥
+767	第三十五回　白玉钏亲尝莲叶羹　黄金莺巧结梅花络
+793	第三十六回　绣鸳鸯梦兆绛芸轩　识分定情悟梨香院
+815	第三十七回　秋爽斋偶结海棠社　蘅芜苑夜拟菊花题
+845	第三十八回　林潇湘魁夺菊花诗　薛蘅芜讽和螃蟹咏
+865	第三十九回　村老妪谎谈承色笑　痴情子实意觅踪迹　[　1　]
+885	第四十回　史太君两宴大观园　金鸳鸯三宣牙牌令
+915	第四十一回　贾宝玉品茶拢翠庵　刘姥姥醉卧怡红院　[　1　]
+936	第四十二回　蘅芜君兰言解疑语　潇湘子雅谑补余香
+960	第四十三回　闲取乐偶攒金庆寿　不了情暂撮土为香
+982	第四十四回　变生不测凤姐泼醋　喜出望外平儿理妆
+1004	第四十五回　金兰契互剖金兰语　风雨夕闷制风雨词
+1029	第四十六回　尴尬人难免尴尬事　鸳鸯女誓绝鸳鸯偶
+1056	第四十七回　呆霸王调情遭苦打　冷郎君惧祸走他乡
+1080	第四十八回　滥情人情误思游艺　慕雅女雅集苦吟诗
+1102	第四十九回　琉璃世界白雪红梅　脂粉香娃割腥啖膻　[　1　]
+1126	第050回
+1152	第五十一回　薛小妹新编怀古诗　胡庸医乱用虎狼药
+1175	第五十二回　俏平儿情掩虾须镯　勇晴雯病补雀金裘
+1202	第五十三回　宁国府除夕祭宗祠　荣国府元宵开夜宴
+1229	第五十四回　史太君破陈腐旧套　王熙凤效戏彩斑衣
+1257	第五十五回　辱亲女愚妾争闲气　欺幼主刁奴蓄险心
+1284	第五十六回　敏探春兴利除宿弊　识宝钗小惠全大体　[　1　]
+1312	第五十七回　慧紫鹃情辞试莽玉　慈姨妈爱语慰痴颦
+1348	第五十八回　杏子阴假凤泣虚凰　茜纱窗真情揆痴理
+1371	第五十九回　柳叶渚边嗔莺咤燕　绛芸轩里召将飞符
+1388	第六十回　茉莉粉替去蔷薇硝　玫瑰露引来茯苓霜
+1413	第六十一回　投鼠忌器宝玉瞒赃　判冤决狱平儿行权
+1434	第六十二回　憨湘云醉眠芍药裀　呆香菱情解石榴裙
+1472	第六十三回　寿怡红群芳开夜宴　死金丹独艳理亲丧
+1508	第六十四回　幽淑女悲题五美吟　浪荡子情遗九龙佩
+1539	第六十五回　贾二舍偷娶尤二姨　尤三姐思嫁柳二郎　[　1　]
+1561	第六十六回　情小妹耻情归地府　冷二郎一冷入空门
+1578	第六十七回　见土仪颦卿思故里　闻秘事凤姐讯家童　[　1　]
+1607	第六十八回　苦尤娘赚入大观园　酸凤姐大闹宁国府
+1631	第六十九回　弄小巧用借剑杀人　觉大限吞生金自逝
+1654	第七十回　林黛玉重建桃花社　史湘云偶填柳絮词
+1675	第七十一回　嫌隙人有心生嫌隙　鸳鸯女无意遇鸳鸯
+1704	第七十二回　王熙凤恃强羞说病　来旺妇倚势霸成亲
+1728	第七十三回　痴丫头误拾绣春囊　懦小姐不问累金凤
+1752	第七十四回　惑奸谗抄拣大观园　矢孤介杜绝宁国府　[　1　]
+1787	第七十五回　开夜宴异兆发悲音　赏中秋新词得佳谶
+1818	第七十六回　凸碧堂品笛感凄清　凹晶馆联诗悲寂寞
+1844	第七十七回　俏丫鬟抱屈夭风流　美优伶斩情归水月
+1878	第七十八回　老学士闲征姽婳词　痴公子杜撰芙蓉诔
+1913	第七十九回　薛文龙悔娶河东狮　贾迎春误嫁中山狼
+1929	第八十回　懦弱迎春肠回九曲　姣怯香菱病入膏肓　[　1　]
+1951	第八十一回　占旺相四美钓游鱼　奉严词两番入家塾
+1973	第八十二回　老学究讲义警顽心　病潇湘痴魂惊恶梦
+2000	第八十三回　省宫闱贾元妃染恙　闹闺阃薛宝钗吞声
+2026	第八十四回　试文字宝玉始提亲　探惊风贾环重结怨
+2051	第八十五回　贾存周报升郎中任　薛文起复惹放流刑
+2077	第八十六回　受私贿老官翻案牍　寄闲情淑女解琴书
+2099	第八十七回　感深秋抚琴悲往事　坐禅寂走火入邪魔
+2121	第八十八回　博庭欢宝玉赞孤儿　正家法贾珍鞭悍仆
+2143	第八十九回　人亡物在公子填词　蛇影杯弓颦卿绝粒
+2163	第九十回　失绵衣贫女耐嗷嘈　送果品小郎惊叵测
+2183	第九十一回　纵淫心宝蟾工设计　布疑阵宝玉妄谈禅
+2201	第九十二回　评女传巧姐慕贤良　玩母珠贾政参聚散
+2224	第九十三回　甄家仆投靠贾家门　水月庵掀翻风月案
+2245	第九十四回　宴海棠贾母赏花妖　失宝玉通灵知奇祸
+2272	第九十五回　因讹成实元妃薨逝　以假混真宝玉疯颠
+2294	第九十六回　瞒消息凤姐设奇谋　泄机关颦儿迷本性
+2316	第九十七回　林黛玉焚稿断痴情　薛宝钗出闺成大礼
+2348	第九十八回　苦绛珠魂归离恨天　病神瑛泪洒相思地
+2368	第九十九回　守官箴恶奴同破例　阅邸报老舅自担惊
+2388	第一零零回　破好事香菱结深恨　悲远嫁宝玉感离情
+2406	第一零一回　大观园月夜感幽魂　散花寺神签惊异兆
+2432	第一零二回　宁国府骨肉病灾襟　大观园符水驱妖孽
+2448	第一零三回　施毒计金桂自焚身　昧真禅雨村空遇旧
+2470	第一零四回　醉金刚小鳅生大浪　痴公子余痛触前情
+2491	第一零五回　锦衣军查抄宁国府　骢马使弹劾平安州
+2509	第一零六回　王熙凤致祸抱羞惭　贾太君祷天消祸患
+2528	第一零七回　散余资贾母明大义　复世职政老沐天恩
+2548	第一零八回　强欢笑蘅芜庆生辰　死缠绵潇湘闻鬼哭
+2571	第一零九回　候芳魂五儿承错爱　还孽债迎女返真元
+2600	第一一零回　史太君寿终归地府　王凤姐力诎失人心
+2622	第一一一回　鸳鸯女殉主登太虚　狗彘奴欺天招伙盗
+2646	第一一二回　活冤孽妙尼遭大劫　死雠仇赵妾赴冥曹
+2669	第一一三回　忏宿冤凤姐托村妪　释旧憾情婢感痴郎
+2692	第一一四回　王熙凤历幻返金陵　甄应嘉蒙恩还玉阙
+2708	第一一五回　惑偏私惜春矢素志　证同类宝玉失相知
+2731	第一一六回　得通灵幻境悟仙缘　送慈柩故乡全孝道
+2753	第一一七回　阻超凡佳人双护玉　欣聚党恶子独承家
+2778	第一一八回　记微嫌舅兄欺弱女　惊谜语妻妾谏痴人
+2803	第一一九回　中乡魁宝玉却尘缘　沐皇恩贾家延世泽
+2834	第一二零回　甄士隐详说太虚情　贾雨村归结红楼梦
 
 
 
@@ -143,115 +143,115 @@ LIB1
 第二回　贾夫人仙逝扬州城　冷子…<pos=88%>37
 第三回　金陵城起复贾雨村　荣国…<pos=88%>57
 第四回　薄命女偏逢薄命郎　葫芦…<pos=88%>85
-第五回　开生面梦演红楼梦　立新…<pos=88%>108
-第六回　贾宝玉初试云雨情　刘姥…<pos=88%>135
-第七回　送宫花周瑞叹英莲　谈肄…<pos=88%>163
-第八回　薛宝钗小恙梨香院　贾宝…<pos=88%>187
-第九回　恋风流情友入家塾　起嫌…<pos=88%>209
-第十回　金寡妇贪利权受辱　张太…<pos=88%>227
-第十一回　庆寿辰宁府排家宴　见…<pos=88%>248
-第十二回　王熙凤毒设相思局　贾…<pos=88%>271
-第十三回　秦可卿死封龙禁尉　王…<pos=88%>289
-第十四回　林如海捐馆扬州城　贾…<pos=88%>310第十五回　王凤姐弄权铁槛寺　秦…<pos=88%>332
-第十六回　贾元春才选凤藻宫　秦…<pos=88%>352
-第十七回　会芳园试才题对额　贾…<pos=88%>380
-第十八回　林黛玉误剪香囊袋　贾…<pos=88%>405
-第十九回　情切切良宵花解语　意…<pos=88%>434
-第二十回　王熙凤正言弹妒意　林…<pos=88%>468
-第二十一回　贤袭人娇嗔箴宝玉　…<pos=88%>489
-第二十二回　听曲文宝玉悟禅机　…<pos=88%>513
-第二十三回　西厢记妙词通戏语　…<pos=88%>540
-第二十四回　醉金刚轻财尚义侠　…<pos=88%>562
-第二十五回　魇魔法姊弟逢五鬼　…<pos=88%>593
-第二十六回　蜂腰桥设言传心事　…<pos=88%>623
-第二十七回　滴翠亭杨妃戏彩蝶　…<pos=88%>651
-第二十八回　蒋玉菡情赠茜香罗　…<pos=88%>676
-第二十九回　享福人福深还祷福　…<pos=88%>711
-第三十回　宝钗借扇机带双敲　龄…<pos=88%>743第三十一回　撕扇子作千金一笑　…<pos=88%>762
-第三十二回　诉肺腑心迷活宝玉　…<pos=88%>785
-第三十三回　手足耽耽小动唇舌　…<pos=88%>807
-第三十四回　情中情因情感妹妹　…<pos=88%>827
-第三十五回　白玉钏亲尝莲叶羹　…<pos=88%>854
-第三十六回　绣鸳鸯梦兆绛芸轩　…<pos=88%>883
-第三十七回　秋爽斋偶结海棠社　…<pos=88%>909
-第三十八回　林潇湘魁夺菊花诗　…<pos=88%>943
-第三十九回　村老妪谎谈承色笑　…<pos=88%>967
-第四十回　史太君两宴大观园　金…<pos=88%>987
-第四十一回　贾宝玉品茶拢翠庵　…<pos=88%>1021
-第四十二回　蘅芜君兰言解疑语　…<pos=88%>1042
-第四十三回　闲取乐偶攒金庆寿　…<pos=88%>1070
-第四十四回　变生不测凤姐泼醋　…<pos=88%>1095
-第四十五回　金兰契互剖金兰语　…<pos=88%>1121
-第四十六回　尴尬人难免尴尬事　…<pos=88%>1150第四十七回　呆霸王调情遭苦打　…<pos=88%>1180
-第四十八回　滥情人情误思游艺　…<pos=88%>1208
-第四十九回　琉璃世界白雪红梅　…<pos=88%>1234
-第050回<pos=88%>1258
-第五十一回　薛小妹新编怀古诗　…<pos=88%>1284
-第五十二回　俏平儿情掩虾须镯　…<pos=88%>1311
-第五十三回　宁国府除夕祭宗祠　…<pos=88%>1342
-第五十四回　史太君破陈腐旧套　…<pos=88%>1372
-第五十五回　辱亲女愚妾争闲气　…<pos=88%>1404
-第五十六回　敏探春兴利除宿弊　…<pos=88%>1434
-第五十七回　慧紫鹃情辞试莽玉　…<pos=88%>1462
-第五十八回　杏子阴假凤泣虚凰　…<pos=88%>1502
-第五十九回　柳叶渚边嗔莺咤燕　…<pos=88%>1528
-第六十回　茉莉粉替去蔷薇硝　玫…<pos=88%>1548
-第六十一回　投鼠忌器宝玉瞒赃　…<pos=88%>1576
-第六十二回　憨湘云醉眠芍药裀　…<pos=88%>1601第六十三回　寿怡红群芳开夜宴　…<pos=88%>1643
-第六十四回　幽淑女悲题五美吟　…<pos=88%>1683
-第六十五回　贾二舍偷娶尤二姨　…<pos=88%>1718
-第六十六回　情小妹耻情归地府　…<pos=88%>1740
-第六十七回　见土仪颦卿思故里　…<pos=88%>1760
-第六十八回　苦尤娘赚入大观园　…<pos=88%>1789
-第六十九回　弄小巧用借剑杀人　…<pos=88%>1817
-第七十回　林黛玉重建桃花社　史…<pos=88%>1844
-第七十一回　嫌隙人有心生嫌隙　…<pos=88%>1869
-第七十二回　王熙凤恃强羞说病　…<pos=88%>1902
-第七十三回　痴丫头误拾绣春囊　…<pos=88%>1930
-第七十四回　惑奸谗抄拣大观园　…<pos=88%>1958
-第七十五回　开夜宴异兆发悲音　…<pos=88%>1993
-第七十六回　凸碧堂品笛感凄清　…<pos=88%>2027
-第七十七回　俏丫鬟抱屈夭风流　…<pos=88%>2056
-第七十八回　老学士闲征姽婳词　…<pos=88%>2093第七十九回　薛文龙悔娶河东狮　…<pos=88%>2132
-第八十回　懦弱迎春肠回九曲　姣…<pos=88%>2151
-第八十一回　占旺相四美钓游鱼　…<pos=88%>2173
-第八十二回　老学究讲义警顽心　…<pos=88%>2199
-第八十三回　省宫闱贾元妃染恙　…<pos=88%>2230
-第八十四回　试文字宝玉始提亲　…<pos=88%>2260
-第八十五回　贾存周报升郎中任　…<pos=88%>2289
-第八十六回　受私贿老官翻案牍　…<pos=88%>2319
-第八十七回　感深秋抚琴悲往事　…<pos=88%>2345
-第八十八回　博庭欢宝玉赞孤儿　…<pos=88%>2371
-第八十九回　人亡物在公子填词　…<pos=88%>2396
-第九十回　失绵衣贫女耐嗷嘈　送…<pos=88%>2420
-第九十一回　纵淫心宝蟾工设计　…<pos=88%>2444
-第九十二回　评女传巧姐慕贤良　…<pos=88%>2466
-第九十三回　甄家仆投靠贾家门　…<pos=88%>2493
-第九十四回　宴海棠贾母赏花妖　…<pos=88%>2518第九十五回　因讹成实元妃薨逝　…<pos=88%>2549
-第九十六回　瞒消息凤姐设奇谋　…<pos=88%>2574
-第九十七回　林黛玉焚稿断痴情　…<pos=88%>2599
-第九十八回　苦绛珠魂归离恨天　…<pos=88%>2635
-第九十九回　守官箴恶奴同破例　…<pos=88%>2658
-第一零零回　破好事香菱结深恨　…<pos=88%>2681
-第一零一回　大观园月夜感幽魂　…<pos=88%>2703
-第一零二回　宁国府骨肉病灾襟　…<pos=88%>2732
-第一零三回　施毒计金桂自焚身　…<pos=88%>2752
-第一零四回　醉金刚小鳅生大浪　…<pos=88%>2778
-第一零五回　锦衣军查抄宁国府　…<pos=88%>2802
-第一零六回　王熙凤致祸抱羞惭　…<pos=88%>2823
-第一零七回　散余资贾母明大义　…<pos=88%>2845
-第一零八回　强欢笑蘅芜庆生辰　…<pos=88%>2869
-第一零九回　候芳魂五儿承错爱　…<pos=88%>2895
-第一一零回　史太君寿终归地府　…<pos=88%>2928第一一一回　鸳鸯女殉主登太虚　…<pos=88%>2953
-第一一二回　活冤孽妙尼遭大劫　…<pos=88%>2980
-第一一三回　忏宿冤凤姐托村妪　…<pos=88%>3007
-第一一四回　王熙凤历幻返金陵　…<pos=88%>3033
-第一一五回　惑偏私惜春矢素志　…<pos=88%>3053
-第一一六回　得通灵幻境悟仙缘　…<pos=88%>3079
-第一一七回　阻超凡佳人双护玉　…<pos=88%>3105
-第一一八回　记微嫌舅兄欺弱女　…<pos=88%>3133
-第一一九回　中乡魁宝玉却尘缘　…<pos=88%>3161
-第一二零回　甄士隐详说太虚情　…<pos=88%>3195<align=center><b>第一回　甄士隐梦幻识通灵　贾雨村风尘怀闺</b></align>
+第五回　开生面梦演红楼梦　立新…<pos=88%>104
+第六回　贾宝玉初试云雨情　刘姥…<pos=88%>131
+第七回　送宫花周瑞叹英莲　谈肄…<pos=88%>155
+第八回　薛宝钗小恙梨香院　贾宝…<pos=88%>179
+第九回　恋风流情友入家塾　起嫌…<pos=88%>201
+第十回　金寡妇贪利权受辱　张太…<pos=88%>219
+第十一回　庆寿辰宁府排家宴　见…<pos=88%>236
+第十二回　王熙凤毒设相思局　贾…<pos=88%>255
+第十三回　秦可卿死封龙禁尉　王…<pos=88%>269
+第十四回　林如海捐馆扬州城　贾…<pos=88%>286第十五回　王凤姐弄权铁槛寺　秦…<pos=88%>304
+第十六回　贾元春才选凤藻宫　秦…<pos=88%>321
+第十七回　会芳园试才题对额　贾…<pos=88%>345
+第十八回　林黛玉误剪香囊袋　贾…<pos=88%>370
+第十九回　情切切良宵花解语　意…<pos=88%>399
+第二十回　王熙凤正言弹妒意　林…<pos=88%>429
+第二十一回　贤袭人娇嗔箴宝玉　…<pos=88%>446
+第二十二回　听曲文宝玉悟禅机　…<pos=88%>466
+第二十三回　西厢记妙词通戏语　…<pos=88%>490
+第二十四回　醉金刚轻财尚义侠　…<pos=88%>508
+第二十五回　魇魔法姊弟逢五鬼　…<pos=88%>536
+第二十六回　蜂腰桥设言传心事　…<pos=88%>563
+第二十七回　滴翠亭杨妃戏彩蝶　…<pos=88%>587
+第二十八回　蒋玉菡情赠茜香罗　…<pos=88%>608
+第二十九回　享福人福深还祷福　…<pos=88%>639
+第三十回　宝钗借扇机带双敲　龄…<pos=88%>667第三十一回　撕扇子作千金一笑　…<pos=88%>686
+第三十二回　诉肺腑心迷活宝玉　…<pos=88%>709
+第三十三回　手足耽耽小动唇舌　…<pos=88%>728
+第三十四回　情中情因情感妹妹　…<pos=88%>744
+第三十五回　白玉钏亲尝莲叶羹　…<pos=88%>768
+第三十六回　绣鸳鸯梦兆绛芸轩　…<pos=88%>794
+第三十七回　秋爽斋偶结海棠社　…<pos=88%>816
+第三十八回　林潇湘魁夺菊花诗　…<pos=88%>846
+第三十九回　村老妪谎谈承色笑　…<pos=88%>866
+第四十回　史太君两宴大观园　金…<pos=88%>886
+第四十一回　贾宝玉品茶拢翠庵　…<pos=88%>916
+第四十二回　蘅芜君兰言解疑语　…<pos=88%>937
+第四十三回　闲取乐偶攒金庆寿　…<pos=88%>961
+第四十四回　变生不测凤姐泼醋　…<pos=88%>983
+第四十五回　金兰契互剖金兰语　…<pos=88%>1005
+第四十六回　尴尬人难免尴尬事　…<pos=88%>1030第四十七回　呆霸王调情遭苦打　…<pos=88%>1057
+第四十八回　滥情人情误思游艺　…<pos=88%>1081
+第四十九回　琉璃世界白雪红梅　…<pos=88%>1103
+第050回<pos=88%>1127
+第五十一回　薛小妹新编怀古诗　…<pos=88%>1153
+第五十二回　俏平儿情掩虾须镯　…<pos=88%>1176
+第五十三回　宁国府除夕祭宗祠　…<pos=88%>1203
+第五十四回　史太君破陈腐旧套　…<pos=88%>1230
+第五十五回　辱亲女愚妾争闲气　…<pos=88%>1258
+第五十六回　敏探春兴利除宿弊　…<pos=88%>1285
+第五十七回　慧紫鹃情辞试莽玉　…<pos=88%>1313
+第五十八回　杏子阴假凤泣虚凰　…<pos=88%>1349
+第五十九回　柳叶渚边嗔莺咤燕　…<pos=88%>1372
+第六十回　茉莉粉替去蔷薇硝　玫…<pos=88%>1389
+第六十一回　投鼠忌器宝玉瞒赃　…<pos=88%>1414
+第六十二回　憨湘云醉眠芍药裀　…<pos=88%>1435第六十三回　寿怡红群芳开夜宴　…<pos=88%>1473
+第六十四回　幽淑女悲题五美吟　…<pos=88%>1509
+第六十五回　贾二舍偷娶尤二姨　…<pos=88%>1540
+第六十六回　情小妹耻情归地府　…<pos=88%>1562
+第六十七回　见土仪颦卿思故里　…<pos=88%>1579
+第六十八回　苦尤娘赚入大观园　…<pos=88%>1608
+第六十九回　弄小巧用借剑杀人　…<pos=88%>1632
+第七十回　林黛玉重建桃花社　史…<pos=88%>1655
+第七十一回　嫌隙人有心生嫌隙　…<pos=88%>1676
+第七十二回　王熙凤恃强羞说病　…<pos=88%>1705
+第七十三回　痴丫头误拾绣春囊　…<pos=88%>1729
+第七十四回　惑奸谗抄拣大观园　…<pos=88%>1753
+第七十五回　开夜宴异兆发悲音　…<pos=88%>1788
+第七十六回　凸碧堂品笛感凄清　…<pos=88%>1819
+第七十七回　俏丫鬟抱屈夭风流　…<pos=88%>1845
+第七十八回　老学士闲征姽婳词　…<pos=88%>1879第七十九回　薛文龙悔娶河东狮　…<pos=88%>1914
+第八十回　懦弱迎春肠回九曲　姣…<pos=88%>1930
+第八十一回　占旺相四美钓游鱼　…<pos=88%>1952
+第八十二回　老学究讲义警顽心　…<pos=88%>1974
+第八十三回　省宫闱贾元妃染恙　…<pos=88%>2001
+第八十四回　试文字宝玉始提亲　…<pos=88%>2027
+第八十五回　贾存周报升郎中任　…<pos=88%>2052
+第八十六回　受私贿老官翻案牍　…<pos=88%>2078
+第八十七回　感深秋抚琴悲往事　…<pos=88%>2100
+第八十八回　博庭欢宝玉赞孤儿　…<pos=88%>2122
+第八十九回　人亡物在公子填词　…<pos=88%>2144
+第九十回　失绵衣贫女耐嗷嘈　送…<pos=88%>2164
+第九十一回　纵淫心宝蟾工设计　…<pos=88%>2184
+第九十二回　评女传巧姐慕贤良　…<pos=88%>2202
+第九十三回　甄家仆投靠贾家门　…<pos=88%>2225
+第九十四回　宴海棠贾母赏花妖　…<pos=88%>2246第九十五回　因讹成实元妃薨逝　…<pos=88%>2273
+第九十六回　瞒消息凤姐设奇谋　…<pos=88%>2295
+第九十七回　林黛玉焚稿断痴情　…<pos=88%>2317
+第九十八回　苦绛珠魂归离恨天　…<pos=88%>2349
+第九十九回　守官箴恶奴同破例　…<pos=88%>2369
+第一零零回　破好事香菱结深恨　…<pos=88%>2389
+第一零一回　大观园月夜感幽魂　…<pos=88%>2407
+第一零二回　宁国府骨肉病灾襟　…<pos=88%>2433
+第一零三回　施毒计金桂自焚身　…<pos=88%>2449
+第一零四回　醉金刚小鳅生大浪　…<pos=88%>2471
+第一零五回　锦衣军查抄宁国府　…<pos=88%>2492
+第一零六回　王熙凤致祸抱羞惭　…<pos=88%>2510
+第一零七回　散余资贾母明大义　…<pos=88%>2529
+第一零八回　强欢笑蘅芜庆生辰　…<pos=88%>2549
+第一零九回　候芳魂五儿承错爱　…<pos=88%>2572
+第一一零回　史太君寿终归地府　…<pos=88%>2601第一一一回　鸳鸯女殉主登太虚　…<pos=88%>2623
+第一一二回　活冤孽妙尼遭大劫　…<pos=88%>2647
+第一一三回　忏宿冤凤姐托村妪　…<pos=88%>2670
+第一一四回　王熙凤历幻返金陵　…<pos=88%>2693
+第一一五回　惑偏私惜春矢素志　…<pos=88%>2709
+第一一六回　得通灵幻境悟仙缘　…<pos=88%>2732
+第一一七回　阻超凡佳人双护玉　…<pos=88%>2754
+第一一八回　记微嫌舅兄欺弱女　…<pos=88%>2779
+第一一九回　中乡魁宝玉却尘缘　…<pos=88%>2804
+第一二零回　甄士隐详说太虚情　…<pos=88%>2835<align=center><b>第一回　甄士隐梦幻识通灵　贾雨村风尘怀闺</b></align>
 <align=center><b>秀</b></align>
 
 <align=center><b>第一回甄士隐梦幻识通灵贾雨村风尘怀闺秀</b></align>
@@ -1632,62 +1632,7 @@ LIB1
 意。况且这梨香院相隔两层房舍，又有街门另
 开，任意可以出入，所以这些子弟们竟可以放
 意畅怀的，因此遂将移居之念渐渐打灭了。
-　　日后如何，下回分解。
-　　NewPP limit report Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-7tq97 Cached time: 2
-0261112011602 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.067 seconds Rea
-l time usage: 0.077 
-seconds Preprocessor
- visited node count:
- 57/1000000 Revision
- size: 17813/2097152 bytes Post‐expand i
-nclude size: 2917/20
-97152 bytes Template
- argument size: 87/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 1/20 Unstrip
- post‐expand size: 3
-984/5000000 bytes Lu
-a time usage: 0.025/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Number of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 50.050 1 -tot
-al 84.79% 42.439 1 T
-emplate:清朝作品 82.46% 
-41.271 1 Template:PD
--old 79.58% 39.832 1
- Template:License 10.
-84% 5.425 1 Template:
-样式:古典小说 1.55% 0.775 
-1 Template:Center
-　　Render ID a00d06ac
--de36-11f1-8060-536762578ba0
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:9908:|#
-|:idhash:canonical!z
-h and timestamp 2026
-1112011602 and revis
-ion id 2703835. Rend
-ering was triggered 
-because: page_view<align=center><b>第五回　开生面梦演红楼梦　立新场情传幻境</b></align>
+　　日后如何，下回分解。<align=center><b>第五回　开生面梦演红楼梦　立新场情传幻境</b></align>
 <align=center><b>情　[　1　]</b></align>
 
 <align=center><b>第五回开生面梦演红楼梦立新场情传幻境情</b></align>
@@ -2445,62 +2390,7 @@ because: page_view<align=center><b>第五回　开生面梦演红楼梦　立�
 子与周瑞家孩子们买果子吃，周瑞家的如何放
 在眼里，执意不肯。刘姥姥感谢不尽，仍从后
 门去了。正是：
-　　　　得意浓时易接济，受恩深处胜亲朋。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐64c57c9
-f96‐dgxqx Cached time: 20261112020012 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.048 seconds
- Real time usage: 0.
-064 seconds Preproce
-ssor visited node co
-unt: 57/1000000 Revi
-sion size: 22371/209
-7152 bytes Post‐expa
-nd include size: 291
-7/2097152 bytes Template argument size: 
-87/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 1/20 Unst
-rip post‐expand size:
- 3756/5000000 bytes 
-Lua time usage: 0.01
-5/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expansion time report (%,
-ms,calls,template) 1
-00.00% 37.257 1 -tot
-al 82.41% 30.706 1 T
-emplate:清朝作品 79.68% 
-29.687 1 Template:PD
--old 74.28% 27.676 1
- Template:License 12.
-76% 4.755 1 Template:
-样式:古典小说 1.70% 0.633 
-1 Template:Center
-　　Render ID cb92eb60
--de3c-11f1-b730-2dbe
-7254e35e
-　　Saved in parser ca
-che with key zhwikisource:pcache:10005:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020012 and revi
-sion id 8090073. Ren
-dering was triggered
- because: api-parse<align=center><b>第七回　送宫花周瑞叹英莲　谈肄业秦钟结宝</b></align>
+　　　　得意浓时易接济，受恩深处胜亲朋。<align=center><b>第七回　送宫花周瑞叹英莲　谈肄业秦钟结宝</b></align>
 <align=center><b>玉　[　1　]</b></align>
 
 <align=center><b>第七回送宫花周瑞叹英莲谈肄业秦钟结宝玉</b></align>
@@ -3698,62 +3588,7 @@ dering was triggered
 这个人，媳妇的病或者就能好了。他那方子上
 有人参，就用前日买的那一斤好的罢。”贾蓉
 听毕话，方出来叫人打药去煎给秦氏吃。不知
-秦氏服了此药病势如何，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐dsvwq Cached time:
- 20261112035821 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complications: [] CPU time us
-age: 0.073 seconds R
-eal time usage: 0.08
-3 seconds Preprocess
-or visited node coun
-t: 53/1000000 Revisi
-on size: 15384/20971
-52 bytes Post‐expand
- include size: 2917/
-2097152 bytes Templa
-te argument size: 87
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursion depth: 1/20 Unstr
-ip post‐expand size:
- 3946/5000000 bytes 
-Lua time usage: 0.02
-5/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 49.880 1 -tot
-al 83.75% 41.776 1 T
-emplate:清朝作品 81.27% 
-40.537 1 Template:PD-old 78.47% 39.143 1
- Template:License 11.
-33% 5.652 1 Template:
-样式:古典小说 2.04% 1.016 
-1 Template:Center
-　　Render ID 4cf27534
--de4d-11f1-a729-09c6
-4301885c
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:11977:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112035821 and revi
-sion id 2371136. Ren
-dering was triggered because: api-parse<align=center><b>第十一回　庆寿辰宁府排家宴　见熙凤贾瑞起</b></align>
+秦氏服了此药病势如何，下回分解。<align=center><b>第十一回　庆寿辰宁府排家宴　见熙凤贾瑞起</b></align>
 <align=center><b>淫心</b></align>
 
 <align=center><b>第十一回庆寿辰宁府排家宴见熙凤贾瑞起淫心</b></align>
@@ -4038,62 +3873,7 @@ dering was triggered because: api-parse<align=center><b>第十一回　庆寿�
 “癞蛤蟆想天鹅肉吃，没人伦的混帐东西，起
 这个念头，叫他不得好死！”凤姐儿道：“等
 他来了，我自有道理。”不知贾瑞来时作何光
-景，且听下回分解。　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐cj6tp Cached time:
- 20261112020642 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time us
-age: 0.077 seconds R
-eal time usage: 0.08
-9 seconds Preprocess
-or visited node coun
-t: 53/1000000 Revision size: 17705/20971
-52 bytes Post‐expand
- include size: 2920/
-2097152 bytes Templa
-te argument size: 90
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursi
-on depth: 0/20 Unstr
-ip post‐expand size:
- 3925/5000000 bytes 
-Lua time usage: 0.02
-6/10.000 seconds Lua
- memory usage: 701705/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 53.620 1 -tot
-al 83.10% 44.556 1 T
-emplate:清朝作品 80.63% 
-43.235 1 Template:PD
--old 78.20% 41.930 1
- Template:License 11.
-64% 6.243 1 Template:
-样式:古典小说 2.08% 1.114 
-1 Template:Center
-　　Render ID b40834a0-de3d-11f1-bfb1-1315
-734c7be2
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:11981:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020642 and revi
-sion id 2371197. Ren
-dering was triggered
- because: api-parse<align=center><b>第十二回　王熙凤毒设相思局　贾天祥正照风</b></align>
+景，且听下回分解。<align=center><b>第十二回　王熙凤毒设相思局　贾天祥正照风</b></align>
 <align=center><b>月鉴</b></align>
 
 <align=center><b>第十二回王熙凤毒设相思局贾天祥正照风月鉴</b></align>
@@ -4297,61 +4077,7 @@ dering was triggered
 是贾母定要贾琏送他去，仍叫带回来。一应土
 仪盘缠，不消烦说，自然要妥贴。作速择了日
 期，贾琏与林黛玉辞别了贾母等，带领仆从，
-登舟往扬州去了。要知端的，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-m69cc Cached time: 2
-0261112022447 Cache 
-expiry: 2592000 Cache expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.039 seconds Rea
-l time usage: 0.048 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 12958/2097152
- bytes Post‐expand i
-nclude size: 2878/20
-97152 bytes Template
- argument size: 90/2
-097152 bytes Highest expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.017/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 100.00% 31.699 1 -tot
-al 96.33% 30.535 1 T
-emplate:清朝作品 93.14% 
-29.524 1 Template:PD
--old 90.23% 28.602 1
- Template:License 2.
-42% 0.769 1 Template:
-Center
-　　Render ID 3abe0474
--de40-11f1-a591-5b23
-a46a3dbc
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:11980:|
-#|:idhash:canonical!
-zh and timestamp 20261112022447 and revi
-sion id 2348237. Ren
-dering was triggered
- because: page_view<align=center><b>第十三回　秦可卿死封龙禁尉　王熙凤协理宁</b></align>
+登舟往扬州去了。要知端的，且听下回分解。<align=center><b>第十三回　秦可卿死封龙禁尉　王熙凤协理宁</b></align>
 <align=center><b>国府</b></align>
 
 <align=center><b>第十三回秦可卿死封龙禁尉王熙凤协理宁国府</b></align>
@@ -4602,65 +4328,7 @@ dering was triggered
 件，家人豪纵，有脸者不服钤束，无脸者不能
 上进。此五件实是宁国府中风俗，不知凤姐如
 何处治，且听下回分解。正是：
-　　　　金紫万千谁治国，裙钗一二可齐家。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐56b89ddc9c‐
-292p5 Cached time: 20261109154149 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.075 seconds Rea
-l time usage: 0.092 
-seconds Preprocessor
- visited node count:
- 97/1000000 Revision
- size: 15615/2097152
- bytes Post‐expand i
-nclude size: 4324/20
-97152 bytes Template argument size: 306/
-2097152 bytes Highes
-t expansion depth: 8
-/100 Expensive parse
-r function count: 0/
-500 Unstrip recursio
-n depth: 1/20 Unstri
-p post‐expand size: 
-4016/5000000 bytes L
-ua time usage: 0.026
-/10.000 seconds Lua 
-memory usage: 701863
-/52428800 bytes Numb
-er of Wikibase entit
-ies loaded: 0/500
-　　Transclusion expansion time report (%,
-ms,calls,template) 1
-00.00% 63.753 1 -tot
-al 79.99% 50.998 1 T
-emplate:清朝作品 76.19% 
-48.571 1 Template:PD
--old 73.82% 47.061 1
- Template:License 10.
-16% 6.477 1 Template:
-样式:古典小说 4.97% 3.171 
-1 Template:僻字 2.23% 
-1.420 1 Template:Lan
- 1.78% 1.132 1 Templ
-ate:Center
-　　Render ID 13a2e2e2
--dc54-11f1-9e08-55f3ff3d2a93
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:11979:|
-#|:idhash:canonical!
-zh and timestamp 202
-61109154149 and revi
-sion id 2371198. Ren
-dering was triggered
- because: page_view<align=center><b>第十四回　林如海捐馆扬州城　贾宝玉路谒北</b></align>
+　　　　金紫万千谁治国，裙钗一二可齐家。<align=center><b>第十四回　林如海捐馆扬州城　贾宝玉路谒北</b></align>
 <align=center><b>静王</b></align>
 
 <align=center><b>第十四回林如海捐馆扬州城贾宝玉路谒北静王</b></align>
@@ -4929,61 +4597,7 @@ dering was triggered
 不以官俗国体所缚。每思相会，只是父亲拘束
 严密，无由得会，今见反来叫他，自是欢喜。
 一面走，一面早瞥见那水溶坐在轿内，好个仪
-表人材。不知近看时又是怎样，且听下回分解。
-　　NewPP limit report Parsed by mw‐web.eq
-iad.main‐85dd68f579‐
-cwsjg Cached time: 2
-0261122092552 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.072 seconds Rea
-l time usage: 0.087 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 17024/2097152 bytes Post‐expand i
-nclude size: 2878/20
-97152 bytes Template
- argument size: 90/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.032/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Number of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 59.609 1 -tot
-al 97.24% 57.967 1 T
-emplate:清朝作品 94.28% 
-56.200 1 Template:PD
--old 90.87% 54.165 1
- Template:License 1.
-78% 1.059 1 Template:
-Center
-　　Render ID b5fc9090
--e656-11f1-abd0-3d9e
-5b96d9bb　　Saved in parser ca
-che with key zhwikis
-ource:pcache:11978:|
-#|:idhash:canonical!
-zh and timestamp 202
-61122092552 and revi
-sion id 13326975. Re
-ndering was triggere
-d because: diff-page<align=center><b>第十五回　王凤姐弄权铁槛寺　秦鲸卿得趣馒</b></align>
+表人材。不知近看时又是怎样，且听下回分解。<align=center><b>第十五回　王凤姐弄权铁槛寺　秦鲸卿得趣馒</b></align>
 <align=center><b>头庵</b></align>
 
 <align=center><b>第十五回王凤姐弄权铁槛寺秦鲸卿得趣馒头庵</b></align>
@@ -5225,62 +4839,7 @@ d because: diff-page<align=center><b>第十五回　王凤姐弄权铁槛寺　
 著他三日后往府里去讨信。那秦钟与智能百般
 不忍分离，背地里多少幽期密约，俱不用细述，只得含恨而别。凤姐又到铁槛寺中照望一番。
 宝珠执意不肯回家，贾珍只得派妇女相伴。后
-回再见。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-cj6zd Cached time: 2
-0261112032410 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.084 seconds Rea
-l time usage: 0.099 seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 15304/2097152
- bytes Post‐expand i
-nclude size: 2878/20
-97152 bytes Template
- argument size: 90/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lua time usage: 0.041/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 68.867 1 -tot
-al 96.59% 66.520 1 T
-emplate:清朝作品 93.94% 
-64.696 1 Template:PD
--old 90.42% 62.269 1
- Template:License 2.
-43% 1.674 1 Template:Center
-　　Render ID 8674bc20
--de48-11f1-bf10-757c
-edaf95d8
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:9906:|#
-|:idhash:canonical!z
-h and timestamp 2026
-1112032410 and revis
-ion id 2112458. Rend
-ering was triggered 
-because: page_view<align=center><b>第十六回　贾元春才选凤藻宫　秦鲸卿夭逝黄</b></align>
+回再见。<align=center><b>第十六回　贾元春才选凤藻宫　秦鲸卿夭逝黄</b></align>
 <align=center><b>泉路</b></align>
 
 <align=center><b>第十六回贾元春才选凤藻宫秦鲸卿夭逝黄泉路</b></align>
@@ -5640,61 +5199,7 @@ because: page_view<align=center><b>第十六回　贾元春才选凤藻宫　�
 下两句。”秦钟道：“并无别话。以前你我见
 识自为高过世人，我今日才知自误了。以后还
 该立志功名，以荣耀显达为是。”说毕，便长
-叹一声，萧然长逝了。　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-l6vsg Cached time: 2
-0261112033034 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.102 seconds Rea
-l time usage: 0.113 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision size: 22857/2097152
- bytes Post‐expand i
-nclude size: 2878/20
-97152 bytes Template
- argument size: 90/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.050/
-10.000 seconds Lua m
-emory usage: 701705/52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 77.059 1 -tot
-al 97.05% 74.785 1 T
-emplate:清朝作品 94.52% 
-72.840 1 Template:PD
--old 91.53% 70.535 1
- Template:License 1.
-93% 1.484 1 Template:
-Center
-　　Render ID 6b566f0e
--de49-11f1-8280-3b3913fc9d52
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12107:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112033034 and revi
-sion id 2091571. Ren
-dering was triggered
- because: page_view<align=center><b>第十七回　会芳园试才题对额　贾宝玉机敏动</b></align>
+叹一声，萧然长逝了。<align=center><b>第十七回　会芳园试才题对额　贾宝玉机敏动</b></align>
 <align=center><b>诸宾　[　1　]</b></align>
 
 <align=center><b>第十七回会芳园试才题对额贾宝玉机敏动诸宾</b></align>
@@ -6935,62 +6440,7 @@ dering was triggered
 一报，不爽不错的。”刚说到这里，只听宝玉
 房中一片声嚷，吵闹起来。正是——
 　　　　情切切良宵花解语，意绵绵静日玉生
-香。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-pzb42 Cached time: 2
-0261112023854 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complications: [] CPU time usag
-e: 0.076 seconds Rea
-l time usage: 0.090 
-seconds Preprocessor
- visited node count:
- 53/1000000 Revision
- size: 27684/2097152
- bytes Post‐expand i
-nclude size: 2920/20
-97152 bytes Template
- argument size: 90/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion depth: 0/20 Unstrip
- post‐expand size: 3
-631/5000000 bytes Lu
-a time usage: 0.030/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 59.978 1 -tot
-al 85.03% 50.999 1 T
-emplate:清朝作品 83.06% 
-49.815 1 Template:PD-old 80.12% 48.053 1
- Template:License 10.
-64% 6.382 1 Template:
-样式:古典小说 1.92% 1.151 
-1 Template:Center
-　　Render ID 3397f56c
--de42-11f1-9ed9-4dfb
-af5250c1
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12104:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112023854 and revi
-sion id 2371202. Ren
-dering was triggered because: page_view<align=center><b>第二十回　王熙凤正言弹妒意　林黛玉俏语谑</b></align>
+香。<align=center><b>第二十回　王熙凤正言弹妒意　林黛玉俏语谑</b></align>
 <align=center><b>娇音</b></align>
 
 <align=center><b>第二十回王熙凤正言弹妒意林黛玉俏语谑娇音</b></align>
@@ -7243,61 +6693,7 @@ dering was triggered because: page_view<align=center><b>第二十回　王熙�
 我只保佑著明儿得一个咬舌的林姐夫，时时刻
 刻你可听‘爱’‘厄’去。阿弥陀佛，那才现
 在我眼里！”说的众人一笑，湘云忙回身跑了。
-要知端详，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eqiad.main‐784b855b47‐
-tk8sp Cached time: 2
-0261112030208 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.036 seconds Rea
-l time usage: 0.049 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 16087/2097152
- bytes Post‐expand include size: 2876/20
-97152 bytes Template
- argument size: 88/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.016/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 32.287 1 -tot
-al 97.13% 31.360 1 T
-emplate:清朝作品 94.00% 
-30.351 1 Template:PD
--old 89.98% 29.054 1
- Template:License 1.
-90% 0.614 1 Template:
-Center
-　　Render ID 7314105d
--de45-11f1-8d7f-77ae
-e719dce5
-　　Saved in parser cache with key zhwikis
-ource:pcache:12103:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112030208 and revi
-sion id 2574399. Ren
-dering was triggered
- because: page_view<align=center><b>第二十一回　贤袭人娇嗔箴宝玉　俏平儿软语</b></align>
+要知端详，下回分解。<align=center><b>第二十一回　贤袭人娇嗔箴宝玉　俏平儿软语</b></align>
 <align=center><b>救贾琏</b></align>
 
 <align=center><b>第二十一回贤袭人娇嗔箴宝玉俏平儿软语救贾</b></align>
@@ -7588,62 +6984,7 @@ dering was triggered
 “我看你躲到那里去。”贾琏道：“我就来。”
 凤姐道：“我有话和你商量。”不知商量何事，
 且听下回分解。正是：
-　　　　淑女从来多抱怨，娇妻自古便含酸。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐b5d89bb
-7b‐6rxlz Cached time:
- 20261112091515 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced expiry: false Complicat
-ions: [] CPU time us
-age: 0.079 seconds R
-eal time usage: 0.09
-3 seconds Preprocess
-or visited node coun
-t: 65/1000000 Revisi
-on size: 18255/20971
-52 bytes Post‐expand
- include size: 2923/
-2097152 bytes Templa
-te argument size: 93
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0/500 Unstrip recursi
-on depth: 1/20 Unstr
-ip post‐expand size:
- 4570/5000000 bytes 
-Lua time usage: 0.02
-5/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 55.730 1 -tot
-al 80.08% 44.630 1 T
-emplate:清朝作品 77.38% 43.126 1 Template:PD
--old 74.62% 41.588 1
- Template:License 14.
-54% 8.104 1 Template:
-样式:古典小说 2.04% 1.138 
-1 Template:Center
-　　Render ID 922c9e46
--de79-11f1-bf49-59b1
-7e4c71c8
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12102:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112091515 and revi
-sion id 2371203. Rendering was triggered
- because: api-parse<align=center><b>第二十二回　听曲文宝玉悟禅机　制灯迷贾政</b></align>
+　　　　淑女从来多抱怨，娇妻自古便含酸。<align=center><b>第二十二回　听曲文宝玉悟禅机　制灯迷贾政</b></align>
 <align=center><b>悲谶语</b></align>
 
 <align=center><b>第二十二回听曲文宝玉悟禅机制灯迷贾政悲谶</b></align>
@@ -7988,63 +7329,7 @@ sion id 2371203. Rendering was triggered
 是厮缠。贾母又与李宫裁并众姊妹说笑了一会，
 也觉有些困倦起来。听了听已是漏下四鼓，命
 将食物撤去，赏散与众人，随起身道：“我们
-安歇罢。明日还是节下，该当早起。明日晚间再玩罢。”且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐9cf88bf6f‐x
-llkc Cached time: 20
-261112083002 Cache e
-xpiry: 2592000 Cache
- expiry source: Temp
-late:PD‐old (current
-year) Reduced expiry:
- false Complications:
- [] CPU time usage: 
-0.072 seconds Real t
-ime usage: 0.082 sec
-onds Preprocessor vi
-sited node count: 93/1000000 Revision si
-ze: 21148/2097152 by
-tes Post‐expand incl
-ude size: 2923/20971
-52 bytes Template ar
-gument size: 93/2097
-152 bytes Highest ex
-pansion depth: 8/100
- Expensive parser fu
-nction count: 0/500 
-Unstrip recursion de
-pth: 1/20 Unstrip po
-st‐expand size: 5515
-/5000000 bytes Lua t
-ime usage: 0.026/10.
-000 seconds Lua memory usage: 701705/524
-28800 bytes Number o
-f Wikibase entities 
-loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 50.824 1 -tot
-al 83.07% 42.219 1 T
-emplate:清朝作品 80.83% 
-41.081 1 Template:PD
--old 78.44% 39.864 1
- Template:License 10.
-60% 5.389 1 Template:
-样式:古典小说 2.00% 1.015 
-1 Template:Center　　Render ID 4119aadd
--de73-11f1-91fb-6b0a
-5ea39960
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:11994:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112083002 and revi
-sion id 2371204. Ren
-dering was triggered
- because: page_view<align=center><b>第二十三回　西厢记妙词通戏语　牡丹亭艳曲</b></align>
+安歇罢。明日还是节下，该当早起。明日晚间再玩罢。”且听下回分解。<align=center><b>第二十三回　西厢记妙词通戏语　牡丹亭艳曲</b></align>
 <align=center><b>警芳心</b></align>
 
 <align=center><b>第二十三回西厢记妙词通戏语牡丹亭艳曲警芳</b></align>
@@ -8314,62 +7599,7 @@ dering was triggered
 不觉心痛神痴，眼中落泪。正没个开交，忽觉
 背上击了一下，及回头看时，原来是……且听
 下回分解。正是：
-　　　　妆晨绣夜心无矣，对月临风恨有之。　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐7xgq5 Cached time:
- 20261112020453 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time us
-age: 0.069 seconds R
-eal time usage: 0.08
-2 seconds Preprocess
-or visited node coun
-t: 85/1000000 Revision size: 16541/20971
-52 bytes Post‐expand
- include size: 2923/
-2097152 bytes Templa
-te argument size: 93
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursi
-on depth: 1/20 Unstr
-ip post‐expand size:
- 5051/5000000 bytes 
-Lua time usage: 0.02
-5/10.000 seconds Lua
- memory usage: 701705/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 49.392 1 -tot
-al 83.28% 41.136 1 T
-emplate:清朝作品 81.07% 
-40.040 1 Template:PD
--old 78.42% 38.735 1
- Template:License 11.
-08% 5.473 1 Template:
-样式:古典小说 1.91% 0.942 
-1 Template:Center
-　　Render ID 731018af-de3d-11f1-a860-65cc
-e819a295
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:11992:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020453 and revi
-sion id 2371206. Ren
-dering was triggered
- because: api-parse<align=center><b>第二十四回　醉金刚轻财尚义侠　痴女儿遗帕</b></align>
+　　　　妆晨绣夜心无矣，对月临风恨有之。<align=center><b>第二十四回　醉金刚轻财尚义侠　痴女儿遗帕</b></align>
 <align=center><b>惹相思</b></align>
 
 <align=center><b>第二十四回醉金刚轻财尚义侠痴女儿遗帕惹相</b></align>
@@ -8776,62 +8006,7 @@ dering was triggered
 正是贾芸。红玉不觉的粉面含羞，问道：“二
 爷在那里拾著的？”贾芸笑道：“你过来，我告诉你。”一面说，一面就上来拉他。那红玉
 急回身一跑，却被门槛绊倒。要知端的，下回
-分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-qbfwl Cached time: 2
-0261112031907 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.041 seconds Rea
-l time usage: 0.052 seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 25660/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lua time usage: 0.017/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 35.958 1 -tot
-al 93.17% 33.501 1 T
-emplate:清朝作品 87.79% 
-31.568 1 Template:PD
--old 85.56% 30.766 1
- Template:License 4.
-09% 1.471 1 Template:Center
-　　Render ID d1da87d0
--de47-11f1-b809-472e
-7825b4ba
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:11991:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112031907 and revi
-sion id 2114151. Ren
-dering was triggered
- because: page_view<align=center><b>第二十五回　魇魔法姊弟逢五鬼　红楼梦通灵</b></align>
+分解。<align=center><b>第二十五回　魇魔法姊弟逢五鬼　红楼梦通灵</b></align>
 <align=center><b>遇双真</b></align>
 
 <align=center><b>第二十五回魇魔法姊弟逢五鬼红楼梦通灵遇双</b></align>
@@ -9224,63 +8399,7 @@ dering was triggered
 的姻缘了。你说忙的可笑不可笑。”林黛玉不觉的红了脸，啐了一口道：“你们这起人不是
 好人，不知怎么死！再不跟著好人学，只跟著
 凤姐贫嘴烂舌的学。”一面说，一面摔帘子出
-去了。不知端详，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-wtvwp Cached time: 2
-0261112015046 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.067 seconds Real time usage: 0.080 
-seconds Preprocessor
- visited node count:
- 65/1000000 Revision
- size: 24690/2097152
- bytes Post‐expand i
-nclude size: 2923/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 1/20 Unstrip
- post‐expand size: 4171/5000000 bytes Lu
-a time usage: 0.026/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 53.139 1 -tot
-al 84.52% 44.915 1 T
-emplate:清朝作品 81.77% 
-43.450 1 Template:PD
--old 79.48% 42.236 1
- Template:License 10.64% 5.655 1 Template:
-样式:古典小说 1.86% 0.987 
-1 Template:Center
-　　Render ID 7a362151
--de3b-11f1-91b4-b1a5
-e45f4741
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:11990:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112015046 and revi
-sion id 2371212. Ren
-dering was triggered
- because: page_view<align=center><b>第二十六回　蜂腰桥设言传心事　潇湘馆春困</b></align>
+去了。不知端详，且听下回分解。<align=center><b>第二十六回　蜂腰桥设言传心事　潇湘馆春困</b></align>
 <align=center><b>发幽情</b></align>
 
 <align=center><b>第二十六回蜂腰桥设言传心事潇湘馆春困发幽</b></align>
@@ -9632,62 +8751,7 @@ dering was triggered
 　　　　呜咽一声犹未了，落花满地鸟惊飞。
 　　那林黛玉正自啼哭，忽听“吱喽”一声，
 院门开处，不知是那一个出来。要知端的，且
-听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-vqnt8 Cached time: 2
-0261112033910 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (currentyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.071 seconds Rea
-l time usage: 0.080 
-seconds Preprocessor
- visited node count:
- 57/1000000 Revision
- size: 22034/2097152
- bytes Post‐expand i
-nclude size: 2923/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser function count: 0/5
-00 Unstrip recursion
- depth: 1/20 Unstrip
- post‐expand size: 3
-780/5000000 bytes Lu
-a time usage: 0.026/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 51.792 1 -tot
-al 83.86% 43.433 1 Template:清朝作品 81.50% 
-42.212 1 Template:PD
--old 78.85% 40.838 1
- Template:License 11.
-31% 5.859 1 Template:
-样式:古典小说 2.17% 1.124 
-1 Template:Center
-　　Render ID 9ee5ce44
--de4a-11f1-b03f-81b9
-56d8acd6
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:11989:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112033910 and revision id 2405830. Ren
-dering was triggered
- because: page_view<align=center><b>第二十七回　滴翠亭杨妃戏彩蝶　埋香冢飞燕</b></align>
+听下回分解。<align=center><b>第二十七回　滴翠亭杨妃戏彩蝶　埋香冢飞燕</b></align>
 <align=center><b>泣残红</b></align>
 
 <align=center><b>第二十七回滴翠亭杨妃戏彩蝶埋香冢飞燕泣残</b></align>
@@ -10002,62 +9066,7 @@ dering was triggered
 　　　　试看春残花渐落，便是红颜老死时。
 　　　　一朝春尽红颜老，花落人亡两不知！
 　　宝玉听了不觉痴倒。要知端详，且听下回
-分解。　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐64c57c9
-f96‐4vprw Cached tim
-e: 20261112012342 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.049 seconds
- Real time usage: 0.
-072 seconds Preproce
-ssor visited node co
-unt: 57/1000000 Revision size: 19344/209
-7152 bytes Post‐expa
-nd include size: 292
-3/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 1/20 Unst
-rip post‐expand size:
- 5641/5000000 bytes 
-Lua time usage: 0.01
-5/10.000 seconds Lua
- memory usage: 701705/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 44.597 1 -tot
-al 76.58% 34.150 1 T
-emplate:清朝作品 69.65% 
-31.060 1 Template:PD
--old 66.54% 29.674 1
- Template:License 9.
-72% 4.333 1 Template:
-样式:古典小说 5.58% 2.491 
-1 Template:Center
-　　Render ID b23b6c9a-de37-11f1-8a47-5196
-7aa5e24a
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:11988:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112012342 and revi
-sion id 2571896. Ren
-dering was triggered
- because: api-parse<align=center><b>第二十八回　蒋玉菡情赠茜香罗　薛宝钗羞笼</b></align>
+分解。<align=center><b>第二十八回　蒋玉菡情赠茜香罗　薛宝钗羞笼</b></align>
 <align=center><b>红麝串</b></align>
 
 <align=center><b>第二十八回蒋玉菡情赠茜香罗薛宝钗羞笼红麝</b></align>
@@ -10517,64 +9526,7 @@ dering was triggered
 瞧一瞧。”林黛玉道：“我才出来，他就‘忒
 儿’一声飞了。”口里说著，将手里的帕子一
 甩，向宝玉脸上甩来。宝玉不防，正打在眼上，
-“嗳哟”了一声。要知端的，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐64c57c9
-f96‐zlqj2 Cached tim
-e: 20261112020205 Cache expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [prevent‐sel
-ective‐update] CPU t
-ime usage: 0.089 sec
-onds Real time usage:
- 0.109 seconds Prepr
-ocessor visited node
- count: 74/1000000 R
-evision size: 28799/
-2097152 bytes Post‐e
-xpand include size: 
-2923/2097152 bytes Template argument siz
-e: 93/2097152 bytes 
-Highest expansion de
-pth: 8/100 Expensive
- parser function cou
-nt: 0/500 Unstrip re
-cursion depth: 0/20 
-Unstrip post‐expand 
-size: 4856/5000000 b
-ytes Lua time usage:
- 0.027/10.000 second
-s Lua memory usage: 
-701705/52428800 byte
-s Number of Wikibase
- entities loaded: 0/
-500　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 70.654 1 -tot
-al 70.01% 49.465 1 T
-emplate:清朝作品 67.12% 
-47.420 1 Template:PD
--old 64.48% 45.558 1
- Template:License 13.
-56% 9.578 1 Template:
-样式:古典小说 2.35% 1.663 
-1 Template:Center
-　　Render ID 0eed51e1
--de3d-11f1-941a-992d
-a084912d
-　　Saved in parser cache with key zhwikis
-ource:pcache:11987:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020205 and revi
-sion id 2588440. Ren
-dering was triggered
- because: api-parse<align=center><b>第二十九回　享福人福深还祷福　痴情女情重</b></align>
+“嗳哟”了一声。要知端的，且听下回分解。<align=center><b>第二十九回　享福人福深还祷福　痴情女情重</b></align>
 <align=center><b>愈斟情</b></align>
 
 <align=center><b>第二十九回享福人福深还祷福痴情女情重愈斟</b></align>
@@ -10984,63 +9936,7 @@ dering was triggered
 老太太越发要生气，一定弄的大家不安生。依
 我劝，你正经下个气，陪个不是，大家还是照
 常一样，这么也好，那么也好。”那宝玉听见
-了不知依与不依，要知端详，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐7bf7c54
-fb6‐qmq6b Cached tim
-e: 20261110032901 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complications: [] CPU time 
-usage: 0.078 seconds
- Real time usage: 0.
-092 seconds Preproce
-ssor visited node co
-unt: 81/1000000 Revi
-sion size: 26035/209
-7152 bytes Post‐expa
-nd include size: 428
-5/2097152 bytes Temp
-late argument size: 
-309/2097152 bytes Hi
-ghest expansion dept
-h: 8/100 Expensive p
-arser function count:
- 0/500 Unstrip recursion depth: 0/20 Uns
-trip post‐expand siz
-e: 3267/5000000 byte
-s Lua time usage: 0.
-029/10.000 seconds L
-ua memory usage: 701
-863/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 61.846 1 -tot
-al 90.27% 55.829 1 T
-emplate:清朝作品 88.06% 
-54.459 1 Template:PD-old 85.60% 52.942 1
- Template:License 6.
-64% 4.108 1 Template:
-僻字 3.82% 2.362 1 Tem
-plate:Lan 1.84% 1.13
-9 1 Template:Center
-　　Render ID df14486a
--dcb6-11f1-ba27-eb77
-649cc3aa
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:9905:|#
-|:idhash:canonical!z
-h and timestamp 2026
-1110032901 and revis
-ion id 2172413. Rendering was triggered 
-because: api-parse<align=center><b>第三十回　宝钗借扇机带双敲　龄官划蔷痴及</b></align>
+了不知依与不依，要知端详，且听下回分解。<align=center><b>第三十回　宝钗借扇机带双敲　龄官划蔷痴及</b></align>
 <align=center><b>局外　[　1　]</b></align>
 
 <align=center><b>第三十回宝钗借扇机带双敲龄官划蔷痴及局外</b></align>
@@ -11931,62 +10827,7 @@ because: api-parse<align=center><b>第三十回　宝钗借扇机带双敲　�
 人旁边坐著垂泪。王夫人正才说他，因宝钗来
 了，却掩了口不说了。宝钗见此光景，察言观
 色，早知觉了八分，于是将衣服交割明白。王
-夫人将他母亲叫来拿了去。再看下回便知。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-vkkpv Cached time: 2
-0261112020003 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complications: [] CPU time usag
-e: 0.061 seconds Rea
-l time usage: 0.073 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 17680/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.027/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 49.378 1 -tot
-al 96.92% 47.856 1 T
-emplate:清朝作品 93.85% 
-46.339 1 Template:PD-old 90.69% 44.781 1
- Template:License 2.
-08% 1.025 1 Template:
-Center
-　　Render ID c635a334
--de3c-11f1-a5ea-3707
-ec2a21fe
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12822:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020003 and revi
-sion id 2626917. Ren
-dering was triggered
- because: page_view<align=center><b>第三十三回　手足耽耽小动唇舌　不肖种种大</b></align>
+夫人将他母亲叫来拿了去。再看下回便知。<align=center><b>第三十三回　手足耽耽小动唇舌　不肖种种大</b></align>
 <align=center><b>承笞挞</b></align>
 
 <align=center><b>第三十三回手足耽耽小动唇舌不肖种种大承笞</b></align>
@@ -12217,61 +11058,7 @@ dering was triggered
 房内去”。众人答应，七手八脚，忙把宝玉送
 入怡红院内自己床上卧好。又乱了半日，众人
 渐渐散去，袭人方进前来经心服侍，问他端的。
-且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-rltkk Cached time: 2
-0261112033429 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expiry: false Complicatio
-ns: [] CPU time usag
-e: 0.073 seconds Rea
-l time usage: 0.084 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 14612/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/500 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.032/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 53.863 1 -tot
-al 96.42% 51.932 1 T
-emplate:清朝作品 93.32% 50.263 1 Template:PD
--old 90.30% 48.636 1
- Template:License 2.
-52% 1.356 1 Template:
-Center
-　　Render ID f7689277
--de49-11f1-abd0-b1cc
-1dc0e725
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12821:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112033429 and revi
-sion id 2112454. Ren
-dering was triggered because: page_view<align=center><b>第三十四回　情中情因情感妹妹　错里错以错</b></align>
+且听下回分解。<align=center><b>第三十四回　情中情因情感妹妹　错里错以错</b></align>
 <align=center><b>劝哥哥</b></align>
 
 <align=center><b>第三十四回情中情因情感妹妹错里错以错劝哥</b></align>
@@ -12620,63 +11407,7 @@ dering was triggered because: page_view<align=center><b>第三十四回　情�
 玉见他无精打采的去了，又见眼上有哭泣之状，
 大非往日可比，便在后面笑道：“姐姐也自保
 重些儿。就是哭出两缸眼泪来，也医不好棒疮。”
-不知宝钗如何答对，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-5bbsl Cached time: 2
-0261112033231 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usage: 0.071 seconds Rea
-l time usage: 0.085 
-seconds Preprocessor
- visited node count:
- 69/1000000 Revision
- size: 22095/2097152
- bytes Post‐expand i
-nclude size: 2923/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 1/20 Unstrip post‐expand size: 4
-081/5000000 bytes Lu
-a time usage: 0.027/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 57.924 1 -tot
-al 82.95% 48.049 1 T
-emplate:清朝作品 80.83% 
-46.819 1 Template:PD
--old 78.35% 45.386 1 Template:License 11.
-86% 6.867 1 Template:
-样式:古典小说 2.14% 1.241 
-1 Template:Center
-　　Render ID b11331d7
--de49-11f1-926a-99da
-9ce62afd
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12820:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112033231 and revi
-sion id 2371237. Ren
-dering was triggered
- because: page_view<align=center><b>第三十五回　白玉钏亲尝莲叶羹　黄金莺巧结</b></align>
+不知宝钗如何答对，且听下回分解。<align=center><b>第三十五回　白玉钏亲尝莲叶羹　黄金莺巧结</b></align>
 <align=center><b>梅花络</b></align>
 
 <align=center><b>第三十五回白玉钏亲尝莲叶羹黄金莺巧结梅花</b></align>
@@ -13052,62 +11783,7 @@ dering was triggered
 得了，必请太太的安去。疼的比先好些，请太
 太放心罢。”一面叫他两个坐下，一面又叫秋
 纹来，把才拿来的那果子拿一半送与林姑娘去。秋纹答应了，刚欲去时，只听黛玉在院内说话，
-宝玉忙叫“快请”。要知端的，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐64c57c9
-f96‐j4vvj Cached tim
-e: 20261112020215 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.045 seconds
- Real time usage: 0.
-054 seconds Preprocessor visited node co
-unt: 45/1000000 Revi
-sion size: 23975/209
-7152 bytes Post‐expa
-nd include size: 288
-1/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.017/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 37.513 1 -tot
-al 96.34% 36.141 1 T
-emplate:清朝作品 93.94% 
-35.241 1 Template:PD
--old 91.73% 34.410 1
- Template:License 2.
-65% 0.993 1 Template:
-Center　　Render ID 14e33d21
--de3d-11f1-9404-6709
-93c4a190
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12819:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020215 and revi
-sion id 2114128. Ren
-dering was triggered
- because: api-parse<align=center><b>第三十六回　绣鸳鸯梦兆绛芸轩　识分定情悟</b></align>
+宝玉忙叫“快请”。要知端的，且听下回分解。<align=center><b>第三十六回　绣鸳鸯梦兆绛芸轩　识分定情悟</b></align>
 <align=center><b>梨香院</b></align>
 
 <align=center><b>第三十六回绣鸳鸯梦兆绛芸轩识分定情悟梨香</b></align>
@@ -13428,61 +12104,7 @@ dering was triggered
 回身又叫宝玉到跟前，悄悄的嘱道：“便是老
 太太想不起我来，你时常提著打发人接我去。”
 宝玉连连答应了。眼看著他上车去了，大家方
-才进来。要知端的，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-z86m2 Cached time: 2
-0261112015949 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expiry: false Complicatio
-ns: [] CPU time usag
-e: 0.074 seconds Rea
-l time usage: 0.084 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 20430/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/500 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.030/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 53.034 1 -tot
-al 95.96% 50.893 1 T
-emplate:清朝作品 91.94% 48.762 1 Template:PD
--old 89.11% 47.256 1
- Template:License 2.
-69% 1.425 1 Template:
-Center
-　　Render ID bddd6383
--de3c-11f1-ad8e-2b88
-9824cfdd
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12834:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112015949 and revi
-sion id 2114129. Ren
-dering was triggered because: page_view<align=center><b>第三十七回　秋爽斋偶结海棠社　蘅芜苑夜拟</b></align>
+才进来。要知端的，且听下回分解。<align=center><b>第三十七回　秋爽斋偶结海棠社　蘅芜苑夜拟</b></align>
 <align=center><b>菊花题</b></align>
 
 <align=center><b>第三十七回秋爽斋偶结海棠社蘅芜苑夜拟菊花</b></align>
@@ -13923,62 +12545,7 @@ dering was triggered because: page_view<align=center><b>第三十七回　秋�
 不能的，一首不成也可。高才捷足者为尊。若
 十二首已全，便不许他后赶著又作，罚他就完
 了。”湘云道：“这倒也罢了。”二人商议妥
-贴，方才息灯安寝。要知端的，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐bjk4q Cached time:
- 20261112020727 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced expiry: false Complicat
-ions: [] CPU time us
-age: 0.054 seconds R
-eal time usage: 0.06
-9 seconds Preprocess
-or visited node coun
-t: 109/1000000 Revis
-ion size: 27666/2097
-152 bytes Post‐expan
-d include size: 2923
-/2097152 bytes Templ
-ate argument size: 9
-3/2097152 bytes High
-est expansion depth:
- 8/100 Expensive par
-ser function count: 0/500 Unstrip recurs
-ion depth: 1/20 Unst
-rip post‐expand size:
- 6916/5000000 bytes 
-Lua time usage: 0.02
-2/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 42.528 1 -tot
-al 81.62% 34.713 1 T
-emplate:清朝作品 79.73% 33.907 1 Template:PD
--old 77.42% 32.924 1
- Template:License 11.
-88% 5.054 1 Template:
-样式:古典小说 1.76% 0.750 
-1 Template:Center
-　　Render ID cedaa9ab
--de3d-11f1-ad2b-a709
-e056bcaa
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12831:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020727 and revi
-sion id 2566280. Rendering was triggered
- because: api-parse<align=center><b>第三十八回　林潇湘魁夺菊花诗　薛蘅芜讽和</b></align>
+贴，方才息灯安寝。要知端的，且听下回分解。<align=center><b>第三十八回　林潇湘魁夺菊花诗　薛蘅芜讽和</b></align>
 <align=center><b>螃蟹咏</b></align>
 
 <align=center><b>第三十八回林潇湘魁夺菊花诗薛蘅芜讽和螃蟹</b></align>
@@ -14274,62 +12841,7 @@ sion id 2566280. Rendering was triggered
 　　众人看毕，都说这是食螃蟹绝唱，这些小
 题目，原要寓大意才算是大才，只是讽刺世人
 太毒了些。说著，只见平儿复进园来。不知作
-什么，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐bf78f8c
-68‐fl8nr Cached time: 20261112092017 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time us
-age: 0.080 seconds R
-eal time usage: 0.09
-7 seconds Preprocess
-or visited node coun
-t: 213/1000000 Revis
-ion size: 17421/2097
-152 bytes Post‐expan
-d include size: 2923
-/2097152 bytes Template argument size: 9
-3/2097152 bytes High
-est expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 1/20 Unst
-rip post‐expand size:
- 9246/5000000 bytes 
-Lua time usage: 0.02
-8/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expansion time report (%,
-ms,calls,template) 1
-00.00% 64.646 1 -tot
-al 79.25% 51.234 1 T
-emplate:清朝作品 76.90% 
-49.715 1 Template:PD
--old 74.32% 48.045 1
- Template:License 11.
-34% 7.334 1 Template:
-样式:古典小说 2.45% 1.581 
-1 Template:Center
-　　Render ID 462e23b3
--de7a-11f1-b925-3b1f
-cf96b8f5
-　　Saved in parser ca
-che with key zhwikisource:pcache:12832:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112092017 and revi
-sion id 2371242. Ren
-dering was triggered
- because: api-parse<align=center><b>第三十九回　村老妪谎谈承色笑　痴情子实意</b></align>
+什么，且听下回分解。<align=center><b>第三十九回　村老妪谎谈承色笑　痴情子实意</b></align>
 <align=center><b>觅踪迹　[　1　]</b></align>
 
 <align=center><b>第三十九回村老妪谎谈承色笑痴情子实意觅踪</b></align>
@@ -15075,62 +13587,7 @@ dering was triggered
 姥姥道：“一个萝卜一头蒜。”众人又笑了。
 鸳鸯笑道：“凑成便是一枝花。”刘姥姥两只
 手比著，说道：“花儿落了结个大倭瓜。”众
-人大笑起来。只听外面乱嚷——且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc844‐7mxkx Cached time:
- 20261112020732 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time us
-age: 0.068 seconds R
-eal time usage: 0.07
-6 seconds Preprocess
-or visited node coun
-t: 53/1000000 Revisi
-on size: 28410/20971
-52 bytes Post‐expand
- include size: 2920/2097152 bytes Templa
-te argument size: 90
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursi
-on depth: 0/20 Unstr
-ip post‐expand size:
- 3613/5000000 bytes 
-Lua time usage: 0.02
-5/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 50.407 1 -tot
-al 84.64% 42.667 1 T
-emplate:清朝作品 82.58% 
-41.627 1 Template:PD
--old 80.10% 40.378 1
- Template:License 10.
-10% 5.090 1 Template:
-样式:古典小说 1.93% 0.974 
-1 Template:Center
-　　Render ID d1d596fe
--de3d-11f1-a939-fd2c
-03121b75
-　　Saved in parser cache with key zhwikis
-ource:pcache:12310:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020732 and revi
-sion id 2593609. Ren
-dering was triggered
- because: api-parse<align=center><b>第四十一回　贾宝玉品茶拢翠庵　刘姥姥醉卧</b></align>
+人大笑起来。只听外面乱嚷——且听下回分解。<align=center><b>第四十一回　贾宝玉品茶拢翠庵　刘姥姥醉卧</b></align>
 <align=center><b>怡红院　[　1　]</b></align>
 
 <align=center><b>第四十一回贾宝玉品茶拢翠庵刘姥姥醉卧怡红</b></align>
@@ -15802,61 +14259,7 @@ dering was triggered
 处来请安。贾母原没有大病，不过是劳乏了，
 兼著了些凉，温存了一日，又吃了一剂药疏散
 一疏散，至晚也就好了。不知次日又有何话，
-且听下回分解。
-　　NewPP limit report Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-f7s4t Cached time: 2
-0261112043540 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.059 seconds Rea
-l time usage: 0.070 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 22859/2097152 bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.027/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Number of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 45.433 1 -tot
-al 95.66% 43.463 1 T
-emplate:清朝作品 93.82% 
-42.627 1 Template:PD
--old 91.53% 41.583 1
- Template:License 3.
-33% 1.514 1 Template:
-Center
-　　Render ID 837ebd83
--de52-11f1-8a9d-7753
-17355ca3　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12867:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112043540 and revi
-sion id 2090362. Ren
-dering was triggered
- because: page_view<align=center><b>第四十三回　闲取乐偶攒金庆寿　不了情暂撮</b></align>
+且听下回分解。<align=center><b>第四十三回　闲取乐偶攒金庆寿　不了情暂撮</b></align>
 <align=center><b>土为香</b></align>
 
 <align=center><b>第四十三回闲取乐偶攒金庆寿不了情暂撮土为</b></align>
@@ -16176,62 +14579,7 @@ dering was triggered
 著了惊怕，反百般的哄他。袭人早过来伏侍。
 大家仍旧看戏。当日演的是《荆钗记》。贾母
 薛姨妈等都看的心酸落泪，也有叹的，也有骂
-的。要知端的，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-f878z Cached time: 2
-0261112051301 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complications: [] CPU time usag
-e: 0.074 seconds Rea
-l time usage: 0.086 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 20288/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.032/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 56.843 1 -tot
-al 96.37% 54.777 1 T
-emplate:清朝作品 92.90% 
-52.807 1 Template:PD-old 89.75% 51.016 1
- Template:License 2.
-46% 1.397 1 Template:
-Center
-　　Render ID bb3c3d85
--de57-11f1-b5f6-c92a
-d3c95fa0
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12866:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112051301 and revi
-sion id 2593725. Ren
-dering was triggered
- because: page_view<align=center><b>第四十四回　变生不测凤姐泼醋　喜出望外平</b></align>
+的。要知端的，下回分解。<align=center><b>第四十四回　变生不测凤姐泼醋　喜出望外平</b></align>
 <align=center><b>儿理妆</b></align>
 
 <align=center><b>第四十四回变生不测凤姐泼醋喜出望外平儿理</b></align>
@@ -16552,61 +14900,7 @@ dering was triggered
 因房中无人，便拉平儿笑道：“我昨儿灌丧了
 酒了，你别愤怨，打了那里，让我瞧瞧。”平
 儿道：“也没打重。”只听得说，奶奶姑娘都
-进来了。要知端的，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-v8fjs Cached time: 2
-0261112035025 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expiry: false Complicatio
-ns: [] CPU time usag
-e: 0.045 seconds Rea
-l time usage: 0.058 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 20291/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/500 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.017/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 35.916 1 -tot
-al 95.34% 34.241 1 T
-emplate:清朝作品 86.90% 31.210 1 Template:PD
--old 83.82% 30.104 1
- Template:License 1.
-67% 0.601 1 Template:
-Center
-　　Render ID 313aa36a
--de4c-11f1-bae1-a54d
-f501cac8
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12865:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112035025 and revi
-sion id 2090350. Ren
-dering was triggered because: page_view<align=center><b>第四十五回　金兰契互剖金兰语　风雨夕闷制</b></align>
+进来了。要知端的，下回分解。<align=center><b>第四十五回　金兰契互剖金兰语　风雨夕闷制</b></align>
 <align=center><b>风雨词</b></align>
 
 <align=center><b>第四十五回金兰契互剖金兰语风雨夕闷制风雨</b></align>
@@ -16974,62 +15268,7 @@ dering was triggered because: page_view<align=center><b>第四十五回　金�
 母兄，一面又想宝玉虽素习和睦，终有嫌疑。
 又听见窗外竹梢焦叶之上，雨声淅沥，清寒透
 幕，不觉又滴下泪来。直到四更将阑，方渐渐
-的睡了。暂且无话。要知端的，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-djln8 Cached time: 2
-0261112043103 Cache 
-expiry: 2592000 Cach
-e expiry source: Template:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.082 seconds Rea
-l time usage: 0.097 
-seconds Preprocessor
- visited node count:
- 57/1000000 Revision
- size: 23420/2097152
- bytes Post‐expand i
-nclude size: 2923/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 1/20 Unstrip
- post‐expand size: 4
-354/5000000 bytes Lu
-a time usage: 0.034/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 69.451 1 -total 85.73% 59.543 1 T
-emplate:清朝作品 82.82% 
-57.516 1 Template:PD
--old 79.74% 55.379 1
- Template:License 10.
-25% 7.119 1 Template:
-样式:古典小说 1.79% 1.246 
-1 Template:Center
-　　Render ID de63e171
--de51-11f1-be2f-f145
-e47678f1
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12370:|
-#|:idhash:canonical!
-zh and timestamp 20261112043103 and revi
-sion id 2566858. Ren
-dering was triggered
- because: page_view<align=center><b>第四十六回　尴尬人难免尴尬事　鸳鸯女誓绝</b></align>
+的睡了。暂且无话。要知端的，下回分解。<align=center><b>第四十六回　尴尬人难免尴尬事　鸳鸯女誓绝</b></align>
 <align=center><b>鸳鸯偶</b></align>
 
 <align=center><b>第四十六回尴尬人难免尴尬事鸳鸯女誓绝鸳鸯</b></align>
@@ -17420,62 +15659,7 @@ dering was triggered
 脸的公公还要不要了！”凤姐儿道：“琏儿不
 配，就只配我和平儿这一对烧糊了的卷子和他
 混罢。”说的众人都笑起来了。丫鬟回说：“大太太来了。”王夫人忙迎了出去。要知端
-的，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-66hff Cached time: 2
-0261112042137 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.041 seconds Rea
-l time usage: 0.052 
-seconds Preprocessor visited node count:
- 45/1000000 Revision
- size: 24926/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.017/10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 32.976 1 -tot
-al 96.81% 31.924 1 T
-emplate:清朝作品 93.56% 
-30.853 1 Template:PD
--old 90.76% 29.930 1
- Template:License 2.
-27% 0.748 1 Template:
-Center　　Render ID 8d0729c4
--de50-11f1-9a37-e3ef
-56d9afbf
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12864:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112042137 and revi
-sion id 2260167. Ren
-dering was triggered
- because: page_view<align=center><b>第四十七回　呆霸王调情遭苦打　冷郎君惧祸</b></align>
+的，下回分解。<align=center><b>第四十七回　呆霸王调情遭苦打　冷郎君惧祸</b></align>
 <align=center><b>走他乡</b></align>
 
 <align=center><b>第四十七回呆霸王调情遭苦打冷郎君惧祸走他</b></align>
@@ -17826,61 +16010,7 @@ dering was triggered
 子，打死他，和他打官司。薛姨妈禁住小厮们，
 只说柳湘莲一时酒后放肆，如今酒醒，后悔不
 及，惧罪逃走了。薛蟠听见如此说了，要知端
-的，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐6c9fc48bd9‐
-l7w9v Cached time: 2
-0261112090543 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expiry: false Complicatio
-ns: [] CPU time usag
-e: 0.061 seconds Rea
-l time usage: 0.069 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 22055/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/500 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.027/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 45.650 1 -tot
-al 96.56% 44.080 1 T
-emplate:清朝作品 94.15% 42.981 1 Template:PD
--old 91.28% 41.670 1
- Template:License 2.
-38% 1.086 1 Template:
-Center
-　　Render ID 3d3c5f7c
--de78-11f1-a7f4-0b31
-9f86808b
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12863:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112090543 and revi
-sion id 2260169. Ren
-dering was triggered because: page_view<align=center><b>第四十八回　滥情人情误思游艺　慕雅女雅集</b></align>
+的，且听下回分解。<align=center><b>第四十八回　滥情人情误思游艺　慕雅女雅集</b></align>
 <align=center><b>苦吟诗</b></align>
 
 <align=center><b>第四十八回滥情人情误思游艺慕雅女雅集苦吟</b></align>
@@ -18201,62 +16331,7 @@ dering was triggered because: page_view<align=center><b>第四十八回　滥�
 找黛玉。刚到沁芳亭，只见李纨与众姊妹方从
 王夫人处回来，宝钗正告诉他们说他梦中作诗
 说梦话。众人正笑，抬头见他来了，便都争著
-要诗看，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-gtfm5 Cached time: 2
-0261112024754 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expiry: false Complicatio
-ns: [] CPU time usag
-e: 0.086 seconds Rea
-l time usage: 0.099 
-seconds Preprocessor
- visited node count:
- 57/1000000 Revision
- size: 20052/2097152
- bytes Post‐expand i
-nclude size: 2923/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/500 Unstrip recursion
- depth: 1/20 Unstrip
- post‐expand size: 4
-185/5000000 bytes Lu
-a time usage: 0.028/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 58.330 1 -tot
-al 83.50% 48.703 1 T
-emplate:清朝作品 80.97% 47.228 1 Template:PD
--old 78.47% 45.773 1
- Template:License 11.
-91% 6.950 1 Template:
-样式:古典小说 1.62% 0.946 
-1 Template:Center
-　　Render ID 75757691
--de43-11f1-ad3e-d7de
-84383645
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12862:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112024754 and revi
-sion id 2371245. Rendering was triggered
- because: page_view<align=center><b>第四十九回　琉璃世界白雪红梅　脂粉香娃割</b></align>
+要诗看，且听下回分解。<align=center><b>第四十九回　琉璃世界白雪红梅　脂粉香娃割</b></align>
 <align=center><b>腥啖膻　[　1　]</b></align>
 
 <align=center><b>第四十九回琉璃世界白雪红梅脂粉香娃割腥啖</b></align>
@@ -19336,62 +17411,7 @@ sion id 2371245. Rendering was triggered
 第一林妹妹如何禁得住？就连宝兄弟也禁不住，
 何况众位姑娘。”贾母道：“正是这话了。上
 次我要说这话，我见你们的大事太多了，如今
-又添出这些事来……”要知端的，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-tssv8 Cached time: 2
-0261112011138 Cache expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.068 seconds Rea
-l time usage: 0.077 
-seconds Preprocessor
- visited node count:
- 129/1000000 Revisio
-n size: 21044/209715
-2 bytes Post‐expand 
-include size: 2923/2
-097152 bytes Templat
-e argument size: 93/2097152 bytes Highes
-t expansion depth: 8
-/100 Expensive parse
-r function count: 0/
-500 Unstrip recursio
-n depth: 1/20 Unstri
-p post‐expand size: 
-5558/5000000 bytes L
-ua time usage: 0.025
-/10.000 seconds Lua 
-memory usage: 701705
-/52428800 bytes Numb
-er of Wikibase entit
-ies loaded: 0/500
-　　Transclusion expan
-sion time report (%,ms,calls,template) 1
-00.00% 50.765 1 -tot
-al 83.12% 42.194 1 T
-emplate:清朝作品 80.76% 
-41.000 1 Template:PD
--old 78.52% 39.858 1
- Template:License 10.
-55% 5.358 1 Template:
-样式:古典小说 1.68% 0.852 
-1 Template:Center
-　　Render ID 02b1d254
--de36-11f1-a8b0-e36b
-5b90bdfd
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12886:|#|:idhash:canonical!
-zh and timestamp 202
-61112011138 and revi
-sion id 2371253. Ren
-dering was triggered
- because: page_view<align=center><b>第五十二回　俏平儿情掩虾须镯　勇晴雯病补</b></align>
+又添出这些事来……”要知端的，下回分解。<align=center><b>第五十二回　俏平儿情掩虾须镯　勇晴雯病补</b></align>
 <align=center><b>雀金裘</b></align>
 
 <align=center><b>第五十二回俏平儿情掩虾须镯勇晴雯病补雀金</b></align>
@@ -19789,62 +17809,7 @@ dering was triggered
 一样了。”晴雯已嗽了几阵，好容易补完了，
 说了一声：“补虽补了，到底不象，我也再不
 能了！”嗳哟了一声，便身不由主倒下。要知
-端的，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-nlrnl Cached time: 2
-0261112024633 Cache 
-expiry: 2592000 Cach
-e expiry source: Template:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.061 seconds Rea
-l time usage: 0.073 
-seconds Preprocessor
- visited node count:
- 57/1000000 Revision
- size: 25089/2097152
- bytes Post‐expand i
-nclude size: 2923/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 1/20 Unstrip
- post‐expand size: 3
-820/5000000 bytes Lu
-a time usage: 0.024/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 50.751 1 -total 84.08% 42.671 1 T
-emplate:清朝作品 80.78% 
-40.995 1 Template:PD
--old 78.26% 39.716 1
- Template:License 11.
-76% 5.966 1 Template:
-样式:古典小说 1.57% 0.795 
-1 Template:Center
-　　Render ID 452dceb6
--de43-11f1-8dc4-f5ed
-2580956f
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12885:|
-#|:idhash:canonical!
-zh and timestamp 20261112024633 and revi
-sion id 2566303. Ren
-dering was triggered
- because: page_view<align=center><b>第五十三回　宁国府除夕祭宗祠　荣国府元宵</b></align>
+端的，且听下回分解。<align=center><b>第五十三回　宁国府除夕祭宗祠　荣国府元宵</b></align>
 <align=center><b>开夜宴</b></align>
 
 <align=center><b>第五十三回宁国府除夕祭宗祠荣国府元宵开夜</b></align>
@@ -20234,63 +18199,7 @@ dering was triggered
 宗、姨太太、亲家太太赏文豹买果子吃的！”
 说著，向台上便一撒，只听豁啷啷满台的钱响。
 贾珍、贾琏已命小厮们抬了大簸箩的钱来，暗
-暗的预备在那里。听见贾母一赏，要知端的，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐tmnc2 Cached time:
- 20261112020755 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time us
-age: 0.077 seconds R
-eal time usage: 0.09
-0 seconds Preprocess
-or visited node count: 61/1000000 Revisi
-on size: 24596/20971
-52 bytes Post‐expand
- include size: 2923/
-2097152 bytes Templa
-te argument size: 93
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursi
-on depth: 1/20 Unstr
-ip post‐expand size:
- 3836/5000000 bytes 
-Lua time usage: 0.02
-6/10.000 seconds Lua memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 53.025 1 -tot
-al 82.14% 43.554 1 T
-emplate:清朝作品 79.72% 
-42.272 1 Template:PD
--old 77.44% 41.061 1
- Template:License 12.
-17% 6.456 1 Template:
-样式:古典小说 2.31% 1.227 
-1 Template:Center　　Render ID df8b1090
--de3d-11f1-8ed5-ab2a
-dda8740c
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12883:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020755 and revi
-sion id 2727039. Ren
-dering was triggered
- because: api-parse<align=center><b>第五十四回　史太君破陈腐旧套　王熙凤效戏</b></align>
+暗的预备在那里。听见贾母一赏，要知端的，下回分解。<align=center><b>第五十四回　史太君破陈腐旧套　王熙凤效戏</b></align>
 <align=center><b>彩斑衣</b></align>
 
 <align=center><b>第五十四回史太君破陈腐旧套王熙凤效戏彩斑</b></align>
@@ -20706,61 +18615,7 @@ dering was triggered
 玉只除王子腾家去了，余者亦皆不会，只说贾
 母留下解闷。所以倒是家下人家来请，贾母可
 以自便之处，方高兴去逛逛。闲言不提，且说
-当下元宵已过——要知端的，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐786cb66
-57d‐jkhrw Cached time: 20261112093008 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.083 seconds
- Real time usage: 0.
-096 seconds Preproce
-ssor visited node co
-unt: 45/1000000 Revi
-sion size: 26462/209
-7152 bytes Post‐expa
-nd include size: 288
-1/2097152 bytes Template argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.03
-1/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expansion time report (%,
-ms,calls,template) 1
-00.00% 65.133 1 -tot
-al 96.84% 63.075 1 T
-emplate:清朝作品 93.96% 
-61.200 1 Template:PD
--old 90.67% 59.054 1
- Template:License 2.
-20% 1.432 1 Template:
-Center
-　　Render ID a671a2c4
--de7b-11f1-84ae-ff0b
-ec5db77b
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12884:|#|:idhash:canonical!
-zh and timestamp 202
-61112093008 and revi
-sion id 2090319. Ren
-dering was triggered
- because: api-parse<align=center><b>第五十五回　辱亲女愚妾争闲气　欺幼主刁奴</b></align>
+当下元宵已过——要知端的，下回分解。<align=center><b>第五十五回　辱亲女愚妾争闲气　欺幼主刁奴</b></align>
 <align=center><b>蓄险心</b></align>
 
 <align=center><b>第五十五回辱亲女愚妾争闲气欺幼主刁奴蓄险</b></align>
@@ -21150,62 +19005,7 @@ dering was triggered
 菜端至桌上，与平儿盛了饭来。平儿屈一膝于
 炕沿之上，半身犹立于炕下，陪著凤姐儿吃了
 饭，伏侍漱口毕，吩咐了丰儿些话，方往探春
-处来。只见院中寂静，人已散出。　　要知后事何如，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-cztdf Cached time: 2
-0261112020435 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.076 seconds Rea
-l time usage: 0.090 
-seconds Preprocessor
- visited node count: 45/1000000 Revision
- size: 24657/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.031/
-10.000 seconds Lua memory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 61.137 1 -tot
-al 95.97% 58.675 1 T
-emplate:清朝作品 92.84% 
-56.759 1 Template:PD
--old 89.10% 54.474 1
- Template:License 2.
-86% 1.746 1 Template:
-Center
-　　Render ID 6855888e-de3d-11f1-aeb8-21a1
-7d4372d1
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12882:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020435 and revi
-sion id 2114159. Ren
-dering was triggered
- because: page_view<align=center><b>第五十六回　敏探春兴利除宿弊　识宝钗小惠</b></align>
+处来。只见院中寂静，人已散出。　　要知后事何如，且听下回分解。<align=center><b>第五十六回　敏探春兴利除宿弊　识宝钗小惠</b></align>
 <align=center><b>全大体　[　1　]</b></align>
 
 <align=center><b>第五十六回敏探春兴利除宿弊识宝钗小惠全大</b></align>
@@ -22149,61 +19949,7 @@ dering was triggered
 他去，明儿也把他接到咱们苑里一处住去，岂
 不好？”宝钗笑道：“明日再商量。”说著，
 人报：“三姑娘四姑娘来了。”三人听了，忙
-掩了口不提此事。要知端的，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-ws5xn Cached time: 2
-0261112031119 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expiry: false Complicatio
-ns: [] CPU time usag
-e: 0.037 seconds Rea
-l time usage: 0.048 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 33754/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/500 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.016/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 30.403 1 -tot
-al 96.20% 29.247 1 T
-emplate:清朝作品 93.26% 28.354 1 Template:PD
--old 90.41% 27.488 1
- Template:License 2.
-61% 0.795 1 Template:
-Center
-　　Render ID bb800d00
--de46-11f1-b34f-2bf0
-33c58a19
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:9904:|#
-|:idhash:canonical!z
-h and timestamp 2026
-1112031119 and revis
-ion id 2114161. Rend
-ering was triggered because: diff-page<align=center><b>第五十八回　杏子阴假凤泣虚凰　茜纱窗真情</b></align>
+掩了口不提此事。要知端的，且听下回分解。<align=center><b>第五十八回　杏子阴假凤泣虚凰　茜纱窗真情</b></align>
 <align=center><b>揆痴理</b></align>
 
 <align=center><b>第五十八回杏子阴假凤泣虚凰茜纱窗真情揆痴</b></align>
@@ -22537,62 +20283,7 @@ ering was triggered because: diff-page<align=center><b>第五十八回　杏�
 享，所以说，只在敬不在虚名。以后快命他不
 可再烧纸。”芳官听了，便答应著。一时吃过
 饭，便有人回：“老太太、太太回来了。”要
-知端的，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐hxjkk Cached time:
- 20261112020803 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time usage: 0.070 seconds R
-eal time usage: 0.07
-9 seconds Preprocess
-or visited node coun
-t: 45/1000000 Revisi
-on size: 21197/20971
-52 bytes Post‐expand
- include size: 2881/
-2097152 bytes Templa
-te argument size: 93
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursi
-on depth: 0/20 Unstrip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.02
-7/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 53.752 1 -tot
-al 96.88% 52.075 1 T
-emplate:清朝作品 94.97% 
-51.047 1 Template:PD
--old 92.71% 49.833 1 Template:License 2.
-34% 1.257 1 Template:
-Center
-　　Render ID e44fd58e
--de3d-11f1-ac2a-f7c8
-91de5ad0
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12880:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020803 and revi
-sion id 2131868. Ren
-dering was triggered
- because: api-parse<align=center><b>第五十九回　柳叶渚边嗔莺咤燕　绛芸轩里召</b></align>
+知端的，且听下回分解。<align=center><b>第五十九回　柳叶渚边嗔莺咤燕　绛芸轩里召</b></align>
 <align=center><b>将飞符</b></align>
 
 <align=center><b>第五十九回柳叶渚边嗔莺咤燕绛芸轩里召将飞</b></align>
@@ -22834,62 +20525,7 @@ dering was triggered
 处。”平儿笑道：“这算什么。正和珍大奶奶
 算呢，这三四日的工夫，一共大小出来了八九件了。你这里是极小的，算不起数儿来，还有
 大的可气可笑之事。”不知袭人问他果系何事，
-且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-6w8j9 Cached time: 2
-0261112053826 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.067 seconds Rea
-l time usage: 0.079 seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 15234/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lua time usage: 0.029/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 50.772 1 -tot
-al 96.56% 49.023 1 T
-emplate:清朝作品 93.59% 
-47.519 1 Template:PD
--old 91.14% 46.275 1
- Template:License 2.
-33% 1.183 1 Template:Center
-　　Render ID 4834b76b
--de5b-11f1-91ee-fda3
-25b086cf
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12879:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112053826 and revi
-sion id 2090363. Ren
-dering was triggered
- because: page_view<align=center><b>第六十回　茉莉粉替去蔷薇硝　玫瑰露引来茯</b></align>
+且听下回分解。<align=center><b>第六十回　茉莉粉替去蔷薇硝　玫瑰露引来茯</b></align>
 <align=center><b>苓霜</b></align>
 
 <align=center><b>第六十回茉莉粉替去蔷薇硝玫瑰露引来茯苓霜</b></align>
@@ -23249,62 +20885,7 @@ dering was triggered
 里头三次两趟叫人传呢，我们三四个人都找你
 老去了，还没来。你老人家却从那里来了？这
 条路又不是家去的路，我倒疑心起来。”那柳
-家的笑骂道：“好猴儿崽子，……”要知端的，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-rz5sg Cached time: 2
-0261112024752 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.042 seconds Rea
-l time usage: 0.056 
-seconds Preprocessor
- visited node count: 45/1000000 Revision
- size: 22723/2097152
- bytes Post‐expand i
-nclude size: 2878/20
-97152 bytes Template
- argument size: 90/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.018/
-10.000 seconds Lua memory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 36.230 1 -tot
-al 94.92% 34.389 1 T
-emplate:清朝作品 91.00% 
-32.969 1 Template:PD
--old 88.28% 31.985 1
- Template:License 3.
-72% 1.347 1 Template:
-Center
-　　Render ID 74444602-de43-11f1-9a7d-c55c
-e28e65b0
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12351:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112024752 and revi
-sion id 2148538. Ren
-dering was triggered
- because: page_view<align=center><b>第六十一回　投鼠忌器宝玉瞒赃　判冤决狱平</b></align>
+家的笑骂道：“好猴儿崽子，……”要知端的，且听下回分解。<align=center><b>第六十一回　投鼠忌器宝玉瞒赃　判冤决狱平</b></align>
 <align=center><b>儿行权</b></align>
 
 <align=center><b>第六十一回投鼠忌器宝玉瞒赃判冤决狱平儿行</b></align>
@@ -23616,61 +21197,7 @@ dering was triggered
 说的凤姐儿倒笑了，说道：“凭你这小蹄子发
 放去罢。我才精爽些了，没的淘气。”平儿笑
 道：“这不是正经！”说毕，转身出来，一一
-发放。要知端的，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc844‐8dkjw Cached time:
- 20261112035701 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time us
-age: 0.043 seconds R
-eal time usage: 0.05
-4 seconds Preprocess
-or visited node coun
-t: 45/1000000 Revisi
-on size: 19937/20971
-52 bytes Post‐expand
- include size: 2881/2097152 bytes Templa
-te argument size: 93
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursi
-on depth: 0/20 Unstr
-ip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.01
-7/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 34.952 1 -tot
-al 96.88% 33.860 1 T
-emplate:清朝作品 94.53% 
-33.041 1 Template:PD
--old 92.39% 32.293 1
- Template:License 2.
-21% 0.772 1 Template:
-Center
-　　Render ID 1d43718f
--de4d-11f1-8acc-4f00
-3d7ef70c
-　　Saved in parser ca
-che with key zhwikisource:pcache:12927:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112035701 and revi
-sion id 2090460. Ren
-dering was triggered
- because: api-parse<align=center><b>第六十二回　憨湘云醉眠芍药裀　呆香菱情解</b></align>
+发放。要知端的，且听下回分解。<align=center><b>第六十二回　憨湘云醉眠芍药裀　呆香菱情解</b></align>
 <align=center><b>石榴裙</b></align>
 
 <align=center><b>第六十二回憨湘云醉眠芍药裀呆香菱情解石榴</b></align>
@@ -24236,62 +21763,7 @@ dering was triggered
 可别向你哥哥说才好。”说毕，即转身走了。
 宝玉笑道：“可不我疯了，往虎口里探头儿去
 呢。”说著，也回去洗手去了。要知端详，且
-听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-989r5 Cached time: 20261112025555 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.083 seconds Rea
-l time usage: 0.097 
-seconds Preprocessor
- visited node count:
- 69/1000000 Revision
- size: 35626/2097152
- bytes Post‐expand i
-nclude size: 2923/20
-97152 bytes Template argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 4
-095/5000000 bytes Lu
-a time usage: 0.026/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expansion time report (%,
-ms,calls,template) 1
-00.00% 56.925 1 -tot
-al 83.77% 47.686 1 T
-emplate:清朝作品 81.03% 
-46.128 1 Template:PD
--old 78.48% 44.678 1
- Template:License 11.
-00% 6.262 1 Template:
-样式:古典小说 2.09% 1.190 
-1 Template:Center
-　　Render ID 94283ac8
--de44-11f1-9599-f752
-fb55b013
-　　Saved in parser ca
-che with key zhwikisource:pcache:12926:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112025555 and revi
-sion id 2642744. Ren
-dering was triggered
- because: page_view<align=center><b>第六十三回　寿怡红群芳开夜宴　死金丹独艳</b></align>
+听下回分解。<align=center><b>第六十三回　寿怡红群芳开夜宴　死金丹独艳</b></align>
 <align=center><b>理亲丧</b></align>
 
 <align=center><b>第六十三回寿怡红群芳开夜宴死金丹独艳理亲</b></align>
@@ -24824,65 +22296,7 @@ dering was triggered
 打的。”连丫头们都说：“天老爷有眼，仔细
 雷要紧！”又值人来回话：“事已完了，请哥
 儿出去看了，回爷的话去。”那贾蓉方笑嘻嘻
-的去了。不知如何，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐56b89ddc9c‐
-p2dkv Cached time: 2
-0261109153718 Cache 
-expiry: 2592000 Cach
-e expiry source: Template:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.049 seconds Rea
-l time usage: 0.066 
-seconds Preprocessor
- visited node count:
- 301/1000000 Revisio
-n size: 33703/209715
-2 bytes Post‐expand 
-include size: 11239/
-2097152 bytes Templa
-te argument size: 12
-81/2097152 bytes Hig
-hest expansion depth: 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 4289/5000000 bytes 
-Lua time usage: 0.01
-6/10.000 seconds Lua
- memory usage: 70186
-3/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 47.506 1 -total 71.67% 34.046 1 T
-emplate:清朝作品 68.85% 
-32.706 1 Template:PD
--old 63.95% 30.381 1
- Template:License 12.
-97% 6.159 6 Template:
-僻字 9.70% 4.608 1 Tem
-plate:样式:古典小说 3.67% 
-1.741 6 Template:Lan
- 1.67% 0.795 1 Templ
-ate:Center
-　　Render ID 721b9a98
--dc53-11f1-9e2f-2185
-248cce1a
-　　Saved in parser ca
-che with key zhwikisource:pcache:12925:|
-#|:idhash:canonical!
-zh and timestamp 202
-61109153718 and revi
-sion id 2643642. Ren
-dering was triggered
- because: page_view<align=center><b>第六十四回　幽淑女悲题五美吟　浪荡子情遗</b></align>
+的去了。不知如何，且听下回分解。<align=center><b>第六十四回　幽淑女悲题五美吟　浪荡子情遗</b></align>
 <align=center><b>九龙佩</b></align>
 
 <align=center><b>第六十四回幽淑女悲题五美吟浪荡子情遗九龙</b></align>
@@ -25347,67 +22761,7 @@ dering was triggered
 　　这里贾琏等见诸事已妥，遂择了初三黄道
 吉日，以便迎娶二姐过门。未知如何，下回分
 解。正是：
-　　　　只为同枝贪色欲，致教连理起戈矛。　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐56b4d6c
-7d6‐h7f9f Cached tim
-e: 20261109171234 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [prevent‐sel
-ective‐update] CPU t
-ime usage: 0.077 sec
-onds Real time usage:
- 0.098 seconds Prepr
-ocessor visited node count: 142/1000000 
-Revision size: 30208
-/2097152 bytes Post‐
-expand include size:
- 4311/2097152 bytes 
-Template argument si
-ze: 293/2097152 byte
-s Highest expansion 
-depth: 8/100 Expensi
-ve parser function c
-ount: 0/500 Unstrip 
-recursion depth: 1/2
-0 Unstrip post‐expan
-d size: 4909/5000000
- bytes Lua time usag
-e: 0.026/10.000 seconds Lua memory usage:
- 701863/52428800 byt
-es Number of Wikibas
-e entities loaded: 0
-/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 65.497 1 -tot
-al 71.20% 46.637 1 T
-emplate:清朝作品 69.00% 
-45.191 1 Template:PD
--old 66.71% 43.695 1
- Template:License 11.
-01% 7.210 1 Template:
-样式:古典小说 6.34% 4.152 1 Template:僻字 3.37% 
-2.207 1 Template:Lan
- 2.21% 1.447 1 Templ
-ate:Center
-　　Render ID c11bff87
--dc60-11f1-ad53-3763
-7919bcd8
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12924:|
-#|:idhash:canonical!
-zh and timestamp 202
-61109171234 and revi
-sion id 2566853. Ren
-dering was triggered
- because: api-parse<align=center><b>第六十五回　贾二舍偷娶尤二姨　尤三姐思嫁</b></align>
+　　　　只为同枝贪色欲，致教连理起戈矛。<align=center><b>第六十五回　贾二舍偷娶尤二姨　尤三姐思嫁</b></align>
 <align=center><b>柳二郎　[　1　]</b></align>
 
 <align=center><b>第六十五回贾二舍偷娶尤二姨尤三姐思嫁柳二</b></align>
@@ -25977,62 +23331,7 @@ dering was triggered
 不过暂来歇足而已。”柳湘莲听了，不觉冷然
 如寒冰侵骨，掣出那股雄剑，将万根烦恼丝一
 挥而尽，便随那道士，不知往那里去了。后回
-便见。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-h74h4 Cached time: 2
-0261112074408 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usage: 0.040 seconds Rea
-l time usage: 0.048 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 15466/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.017/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 30.733 1 -tot
-al 96.22% 29.571 1 T
-emplate:清朝作品 92.14% 
-28.317 1 Template:PD
--old 89.39% 27.472 1 Template:License 2.
-77% 0.851 1 Template:
-Center
-　　Render ID d796a65f
--de6c-11f1-80db-c7b9
-8fb4a172
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12923:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112074408 and revi
-sion id 2147900. Ren
-dering was triggered
- because: diff-page<align=center><b>第六十七回　见土仪颦卿思故里　闻秘事凤姐</b></align>
+便见。<align=center><b>第六十七回　见土仪颦卿思故里　闻秘事凤姐</b></align>
 <align=center><b>讯家童　[　1　]</b></align>
 
 <align=center><b>第六十七回见土仪颦卿思故里闻秘事凤姐讯家</b></align>
@@ -26820,61 +24119,7 @@ dering was triggered
 事告诉与尤二姐，又说我怎么操心打听，又怎
 么设法子，须得如此如此方救下众人无罪，少
 不得我去拆开这鱼头，大家才好。不知端详，
-且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-qzz9s Cached time: 2
-0261112034249 Cache 
-expiry: 2592000 Cache expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.039 seconds Rea
-l time usage: 0.051 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 22470/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.016/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 100.00% 33.633 1 -tot
-al 95.96% 32.273 1 T
-emplate:清朝作品 93.48% 
-31.442 1 Template:PD
--old 91.40% 30.740 1
- Template:License 2.
-94% 0.988 1 Template:
-Center
-　　Render ID 216e83d0
--de4b-11f1-9a21-e1ee
-b63ae98c
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12921:|
-#|:idhash:canonical!
-zh and timestamp 20261112034249 and revi
-sion id 2114177. Ren
-dering was triggered
- because: page_view<align=center><b>第六十九回　弄小巧用借剑杀人　觉大限吞生</b></align>
+且听下回分解。<align=center><b>第六十九回　弄小巧用借剑杀人　觉大限吞生</b></align>
 <align=center><b>金自逝</b></align>
 
 <align=center><b>第六十九回弄小巧用借剑杀人觉大限吞生金自</b></align>
@@ -27216,61 +24461,7 @@ dering was triggered
 买板。好的又贵，中的又不要。贾琏骑马自去
 要瞧，至晚间果抬了一副好板进来，价银五百
 两赊著，连夜赶造。一面分派了人口穿孝守灵，
-晚来也不进去，只在这里伴宿。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐kxcm4 Cached time: 2
-0261112050216 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.064 seconds Rea
-l time usage: 0.074 
-seconds Preprocessor
- visited node count:
- 50/1000000 Revision
- size: 21915/2097152
- bytes Post‐expand i
-nclude size: 2881/2097152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-422/5000000 bytes Lu
-a time usage: 0.027/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 46.652 1 -tot
-al 94.86% 44.255 1 T
-emplate:清朝作品 92.25% 
-43.037 1 Template:PD
--old 89.67% 41.832 1
- Template:License 2.
-23% 1.041 1 Template:
-Center
-　　Render ID 3ac9061c
--de56-11f1-94c3-a994
-c2bfb48e
-　　Saved in parser ca
-che with key zhwikisource:pcache:12920:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112050216 and revi
-sion id 2090308. Ren
-dering was triggered
- because: diff-page<align=center><b>第七十回　林黛玉重建桃花社　史湘云偶填柳</b></align>
+晚来也不进去，只在这里伴宿。<align=center><b>第七十回　林黛玉重建桃花社　史湘云偶填柳</b></align>
 <align=center><b>絮词</b></align>
 
 <align=center><b>第七十回林黛玉重建桃花社史湘云偶填柳絮词</b></align>
@@ -27584,62 +24775,7 @@ dering was triggered
 我也乏了，我也要歇歇去了。”宝钗说：“且
 等我们放了去，大家好散。”说著，看姊妹都
 放去了，大家方散。黛玉回房歪著养乏。要知
-端的，下回便见。
-　　NewPP limit report Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-ktkwc Cached time: 2
-0261112020549 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.079 seconds Rea
-l time usage: 0.090 
-seconds Preprocessor
- visited node count:
- 93/1000000 Revision
- size: 19597/2097152 bytes Post‐expand i
-nclude size: 2920/20
-97152 bytes Template
- argument size: 90/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 1/20 Unstrip
- post‐expand size: 6
-161/5000000 bytes Lu
-a time usage: 0.026/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Number of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 54.741 1 -tot
-al 82.82% 45.337 1 T
-emplate:清朝作品 80.59% 
-44.113 1 Template:PD
--old 78.06% 42.728 1
- Template:License 10.
-15% 5.555 1 Template:
-样式:古典小说 2.17% 1.186 
-1 Template:Center
-　　Render ID 94710c22
--de3d-11f1-8786-c39ddaf0ed97
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12317:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020549 and revi
-sion id 2569397. Ren
-dering was triggered
- because: page_view<align=center><b>第七十一回　嫌隙人有心生嫌隙　鸳鸯女无意</b></align>
+端的，下回便见。<align=center><b>第七十一回　嫌隙人有心生嫌隙　鸳鸯女无意</b></align>
 <align=center><b>遇鸳鸯</b></align>
 
 <align=center><b>第七十一回嫌隙人有心生嫌隙鸳鸯女无意遇鸳</b></align>
@@ -28065,63 +25201,7 @@ dering was triggered
 得脱身，听见如此说，便接声道：“我在这里
 有事，且略住手，我出来了。”司棋听了，只
 得松手让他去了。
-　　要知端底，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐8675c7d
-46b‐6lp5z Cached tim
-e: 20261109180537 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced expiry: false Complic
-ations: [] CPU time 
-usage: 0.068 seconds
- Real time usage: 0.
-082 seconds Preproce
-ssor visited node co
-unt: 81/1000000 Revi
-sion size: 27089/209
-7152 bytes Post‐expa
-nd include size: 426
-7/2097152 bytes Temp
-late argument size: 
-291/2097152 bytes Hi
-ghest expansion dept
-h: 8/100 Expensive p
-arser function count: 0/500 Unstrip recur
-sion depth: 0/20 Uns
-trip post‐expand siz
-e: 3267/5000000 byte
-s Lua time usage: 0.
-027/10.000 seconds L
-ua memory usage: 701
-863/52428800 bytes N
-umber of Wikibase en
-tities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 56.013 1 -tot
-al 89.92% 50.367 1 T
-emplate:清朝作品 88.41% 49.523 1 Template:PD
--old 86.45% 48.425 1
- Template:License 6.
-81% 3.815 1 Template:
-僻字 3.70% 2.074 1 Tem
-plate:Lan 2.18% 1.22
-3 1 Template:Center
-　　Render ID 2a532fab
--dc68-11f1-8dd1-c5b3
-f60cdf36
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13012:|
-#|:idhash:canonical!
-zh and timestamp 202
-61109180537 and revision id 2147904. Ren
-dering was triggered
- because: unknown<align=center><b>第七十二回　王熙凤恃强羞说病　来旺妇倚势</b></align>
+　　要知端底，且听下回分解。<align=center><b>第七十二回　王熙凤恃强羞说病　来旺妇倚势</b></align>
 <align=center><b>霸成亲</b></align>
 
 <align=center><b>第七十二回王熙凤恃强羞说病来旺妇倚势霸成</b></align>
@@ -28476,61 +25556,7 @@ dering was triggered
 了，老爷还不知道？”贾政听了忙问道：“谁
 给的？”赵姨娘方欲说话，只听外面一声响，
 不知何物，大家吃了一惊不小。要知端的，且
-听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-vmsnh Cached time: 2
-0261112030315 Cache expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.039 seconds Rea
-l time usage: 0.049 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 22720/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.016/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,ms,calls,template) 1
-00.00% 32.083 1 -tot
-al 92.87% 29.795 1 T
-emplate:清朝作品 90.38% 
-28.997 1 Template:PD
--old 87.78% 28.164 1
- Template:License 5.
-62% 1.802 1 Template:
-Center
-　　Render ID 9a6adb81
--de45-11f1-b128-55c3
-35743bce
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13011:|
-#|:idhash:canonical!zh and timestamp 202
-61112030315 and revi
-sion id 2114181. Ren
-dering was triggered
- because: diff-page<align=center><b>第七十三回　痴丫头误拾绣春囊　懦小姐不问</b></align>
+听下回分解。<align=center><b>第七十三回　痴丫头误拾绣春囊　懦小姐不问</b></align>
 <align=center><b>累金凤</b></align>
 
 <align=center><b>第七十三回痴丫头误拾绣春囊懦小姐不问累金</b></align>
@@ -28885,61 +25911,7 @@ dering was triggered
 男人，这一家上下若许人，又如何裁治他们。”
 迎春笑道：“正是。多少男人尚如此，何况我
 哉。”一语未了，只见又有一个人进来。正不
-知道是那个，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-hgdh2 Cached time: 2
-0261112040327 Cache expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.058 seconds Rea
-l time usage: 0.067 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 22560/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.027/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,ms,calls,template) 1
-00.00% 45.183 1 -tot
-al 96.72% 43.701 1 T
-emplate:清朝作品 94.46% 
-42.682 1 Template:PD
--old 92.15% 41.636 1
- Template:License 2.
-33% 1.054 1 Template:
-Center
-　　Render ID 03565dff
--de4e-11f1-a1d6-034f
-38f2d008
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13010:|
-#|:idhash:canonical!zh and timestamp 202
-61112040327 and revi
-sion id 2090443. Ren
-dering was triggered
- because: page_view<align=center><b>第七十四回　惑奸谗抄拣大观园　矢孤介杜绝</b></align>
+知道是那个，且听下回分解。<align=center><b>第七十四回　惑奸谗抄拣大观园　矢孤介杜绝</b></align>
 <align=center><b>宁国府　[　1　]</b></align>
 
 <align=center><b>第七十四回惑奸谗抄拣大观园矢孤介杜绝宁国</b></align>
@@ -29908,62 +26880,7 @@ dering was triggered
 “你们去罢。自然外头还有相公们候著，也不
 可轻忽了他们。况且二更多了，你们散了，再
 让我和姑娘们多乐一回，好歇著了。”贾赦等
-听了，方止了令，又大家公进了一杯酒，方带著子侄们出去了。要知端详，再听下回。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐64c57c9
-f96‐kb897 Cached tim
-e: 20261112035903 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.075 seconds
- Real time usage: 0.
-086 seconds Preproce
-ssor visited node count: 45/1000000 Revi
-sion size: 28831/209
-7152 bytes Post‐expa
-nd include size: 288
-1/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.02
-8/10.000 seconds Lua memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 57.648 1 -tot
-al 97.06% 55.952 1 T
-emplate:清朝作品 94.68% 
-54.581 1 Template:PD
--old 91.95% 53.009 1
- Template:License 2.
-10% 1.212 1 Template:
-Center
-　　Render ID 65fb1e11-de4d-11f1-b717-8186
-471c0651
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12371:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112035903 and revi
-sion id 2148540. Ren
-dering was triggered
- because: unknown<align=center><b>第七十六回　凸碧堂品笛感凄清　凹晶馆联诗</b></align>
+听了，方止了令，又大家公进了一杯酒，方带著子侄们出去了。要知端详，再听下回。<align=center><b>第七十六回　凸碧堂品笛感凄清　凹晶馆联诗</b></align>
 <align=center><b>悲寂寞</b></align>
 
 <align=center><b>第七十六回凸碧堂品笛感凄清凹晶馆联诗悲寂</b></align>
@@ -30341,63 +27258,7 @@ dering was triggered
 “我有择席的病，况且走了困，只好躺躺罢。你怎么也睡不著？”黛玉叹道：“我这睡不著
 也并非今日，大约一年之中，通共也只好睡十
 夜满足的。”湘云道：“却是你病的原故，所
-以……”不知下文什么，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐kc9m9 Cached time:
- 20261112020835 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time us
-age: 0.048 seconds Real time usage: 0.06
-5 seconds Preprocess
-or visited node coun
-t: 145/1000000 Revis
-ion size: 22869/2097
-152 bytes Post‐expan
-d include size: 2923
-/2097152 bytes Templ
-ate argument size: 9
-3/2097152 bytes High
-est expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 1/20 Unst
-rip post‐expand size: 5843/5000000 bytes 
-Lua time usage: 0.01
-5/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 37.893 1 -tot
-al 79.88% 30.271 1 T
-emplate:清朝作品 76.79% 
-29.099 1 Template:PD
--old 73.23% 27.750 1
- Template:License 13.71% 5.195 1 Template:
-样式:古典小说 1.38% 0.523 
-1 Template:Center
-　　Render ID f7629dcf
--de3d-11f1-a593-8f41
-41d7e836
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13008:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020835 and revi
-sion id 2371666. Ren
-dering was triggered
- because: api-parse<align=center><b>第七十七回　俏丫鬟抱屈夭风流　美优伶斩情</b></align>
+以……”不知下文什么，且听下回分解。<align=center><b>第七十七回　俏丫鬟抱屈夭风流　美优伶斩情</b></align>
 <align=center><b>归水月</b></align>
 
 <align=center><b>第七十七回俏丫鬟抱屈夭风流美优伶斩情归水</b></align>
@@ -30894,62 +27755,7 @@ dering was triggered
 夫人。王夫人见他们意皆决断，知不可强了，
 反倒伤心可怜，忙命人取了些东西来继赏了他们，又送了两个姑子些礼物。从此芳官跟了水
 月庵的智通，蕊官藕官二人跟了地藏庵的圆心，
-各自出家去了。再听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-z4rvq Cached time: 2
-0261112013003 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.040 seconds Rea
-l time usage: 0.052 seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 31755/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lua time usage: 0.016/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 33.145 1 -tot
-al 96.43% 31.962 1 T
-emplate:清朝作品 91.87% 
-30.450 1 Template:PD
--old 87.29% 28.931 1
- Template:License 2.
-60% 0.862 1 Template:Center
-　　Render ID 95536b0b
--de38-11f1-a9f6-4593
-d9e784b3
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13007:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112013003 and revi
-sion id 2603699. Ren
-dering was triggered
- because: page_view<align=center><b>第七十八回　老学士闲征姽婳词　痴公子杜撰</b></align>
+各自出家去了。再听下回分解。<align=center><b>第七十八回　老学士闲征姽婳词　痴公子杜撰</b></align>
 <align=center><b>芙蓉诔</b></align>
 
 <align=center><b>第七十八回老学士闲征姽婳词痴公子杜撰芙蓉</b></align>
@@ -31472,65 +28278,7 @@ dering was triggered
 “且请留步。”二人听了，不免一惊。那小鬟
 回头一看，却是个人影从芙蓉花中走出来，他
 便大叫：“不好，有鬼。晴雯真来显魂了！”
-唬得宝玉也忙看时，——且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ext.eqiad.main‐64c57c9
-f96‐6zv6w Cached tim
-e: 20261112022342 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.163 seconds
- Real time usage: 0.
-189 seconds Preproce
-ssor visited node co
-unt: 415/1000000 Rev
-ision size: 33898/20
-97152 bytes Post‐expand include size: 18
-607/2097152 bytes Te
-mplate argument size:
- 93/2097152 bytes Hi
-ghest expansion dept
-h: 8/100 Expensive p
-arser function count:
- 0/500 Unstrip recur
-sion depth: 0/20 Uns
-trip post‐expand siz
-e: 161311/5000000 by
-tes Lua time usage: 
-0.044/10.000 seconds
- Lua memory usage: 1
-189905/52428800 byte
-s Number of Wikibase entities loaded: 0/
-500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 138.459 1 -to
-tal 62.50% 86.531 34
- Template:Ppoem 24.2
-7% 33.600 1 Template:
-清朝作品 22.32% 30.906 1
- Template:PD-old 19.
-55% 27.067 1 Templat
-e:License 7.06% 9.77
-8 1 Template:样式:古典小说
- 1.07% 1.481 1 Templ
-ate:Center　　Render ID 13ffd48b
--de40-11f1-a024-6dae
-6b07f9f8
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13006:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112022342 and revi
-sion id 2571902. Ren
-dering was triggered
- because: api-parse<align=center><b>第七十九回　薛文龙悔娶河东狮　贾迎春误嫁</b></align>
+唬得宝玉也忙看时，——且听下回分解。<align=center><b>第七十九回　薛文龙悔娶河东狮　贾迎春误嫁</b></align>
 <align=center><b>中山狼</b></align>
 
 <align=center><b>第七十九回薛文龙悔娶河东狮贾迎春误嫁中山</b></align>
@@ -31757,63 +28505,7 @@ dering was triggered
 回问他”香菱”二字是谁起的名字，香菱便答：
 “姑娘起的。”金桂冷笑道：“人人都说姑娘通，只这一个名字就不通。”香菱忙笑道：
 “嗳哟，奶奶不知道，我们姑娘的学问连我们
-姨老爷时常还夸呢。”欲明后事，且见下回。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.canary‐77c7965cd
-4‐mnw92 Cached time:
- 20261112021448 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time us
-age: 0.086 seconds R
-eal time usage: 0.101 seconds Preprocess
-or visited node coun
-t: 53/1000000 Revisi
-on size: 14497/20971
-52 bytes Post‐expand
- include size: 2923/
-2097152 bytes Templa
-te argument size: 93
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursi
-on depth: 1/20 Unstr
-ip post‐expand size:
- 3868/5000000 bytes Lua time usage: 0.03
-3/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 72.300 1 -tot
-al 78.71% 56.911 1 T
-emplate:清朝作品 76.31% 
-55.170 1 Template:PD
--old 73.63% 53.233 1
- Template:License 16.
-53% 11.954 1 Template:样式:古典小说 1.65% 1.19
-4 1 Template:Center
-　　Render ID d5b5e8f7
--de3e-11f1-bb30-e354
-d5417cb5
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13005:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112021448 and revi
-sion id 2371670. Ren
-dering was triggered
- because: page_view<align=center><b>第八十回　懦弱迎春肠回九曲　姣怯香菱病入</b></align>
+姨老爷时常还夸呢。”欲明后事，且见下回。<align=center><b>第八十回　懦弱迎春肠回九曲　姣怯香菱病入</b></align>
 <align=center><b>膏肓　[　1　]</b></align>
 
 <align=center><b>第八十回懦弱迎春肠回九曲姣怯香菱病入膏肓</b></align>
@@ -32464,61 +29156,7 @@ dering was triggered
 了。但是你又不是很愚夯的，明日我倒要你先
 讲一两章书我听，试试你近来的工课何如，我
 才晓得你到怎么个分儿上头。”说得宝玉心中
-乱跳。欲知明日听解何如，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐ksfwb Cached time: 2
-0261112031447 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.064 seconds Rea
-l time usage: 0.076 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 20815/2097152
- bytes Post‐expand i
-nclude size: 2881/2097152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.027/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 50.997 1 -tot
-al 96.34% 49.130 1 T
-emplate:清朝作品 93.94% 
-47.908 1 Template:PD
--old 91.59% 46.708 1
- Template:License 2.
-72% 1.389 1 Template:
-Center
-　　Render ID 36e1bdc0
--de47-11f1-aad7-1bc1
-85c7b183
-　　Saved in parser ca
-che with key zhwikisource:pcache:13310:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112031447 and revi
-sion id 2114203. Ren
-dering was triggered
- because: page_view<align=center><b>第八十二回　老学究讲义警顽心　病潇湘痴魂</b></align>
+乱跳。欲知明日听解何如，且听下回分解。<align=center><b>第八十二回　老学究讲义警顽心　病潇湘痴魂</b></align>
 <align=center><b>惊恶梦</b></align>
 
 <align=center><b>第八十二回老学究讲义警顽心病潇湘痴魂惊恶</b></align>
@@ -32919,61 +29557,7 @@ dering was triggered
 回来再瞧你。”黛玉道：“累你两位惦著。”
 探春又嘱咐紫鹃好生留神伏侍姑娘，紫鹃答应
 著。探春才要走，只听外面一个人嚷起来。未
-知是谁，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-bxmd9 Cached time: 20261112031508 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.060 seconds Rea
-l time usage: 0.070 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 25573/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.026/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expansion time report (%,
-ms,calls,template) 1
-00.00% 46.088 1 -tot
-al 96.44% 44.449 1 T
-emplate:清朝作品 94.21% 
-43.418 1 Template:PD
--old 91.91% 42.361 1
- Template:License 2.
-41% 1.110 1 Template:
-Center
-　　Render ID 43660eb4
--de47-11f1-8458-81e3
-88ce99b0
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13309:|#|:idhash:canonical!
-zh and timestamp 202
-61112031508 and revi
-sion id 2114205. Ren
-dering was triggered
- because: page_view<align=center><b>第八十三回　省宫闱贾元妃染恙　闹闺阃薛宝</b></align>
+知是谁，下回分解。<align=center><b>第八十三回　省宫闱贾元妃染恙　闹闺阃薛宝</b></align>
 <align=center><b>钗吞声</b></align>
 
 <align=center><b>第八十三回省宫闱贾元妃染恙闹闺阃薛宝钗吞</b></align>
@@ -33358,62 +29942,7 @@ dering was triggered
 了。宝钗正嘱咐香菱些话，只听薛姨妈忽然叫
 道：“左肋疼痛的很。”说著，便向炕上躺下。
 唬得宝钗香菱二人手足无措。要知后事如何，
-下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐64c57c9
-f96‐p768r Cached tim
-e: 20261112035926 Cache expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.081 seconds
- Real time usage: 0.
-096 seconds Preproce
-ssor visited node co
-unt: 53/1000000 Revi
-sion size: 24402/209
-7152 bytes Post‐expa
-nd include size: 292
-3/2097152 bytes Temp
-late argument size: 93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 3988/5000000 bytes 
-Lua time usage: 0.03
-0/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,ms,calls,template) 1
-00.00% 60.618 1 -tot
-al 85.23% 51.666 1 T
-emplate:清朝作品 82.07% 
-49.749 1 Template:PD
--old 79.32% 48.084 1
- Template:License 9.
-82% 5.953 1 Template:
-样式:古典小说 2.34% 1.421 
-1 Template:Center
-　　Render ID 73b0ab8d
--de4d-11f1-8100-df22
-42a343ec
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13308:|#|:idhash:canonical!
-zh and timestamp 202
-61112035926 and revi
-sion id 2371671. Ren
-dering was triggered
- because: unknown<align=center><b>第八十四回　试文字宝玉始提亲　探惊风贾环</b></align>
+下回分解。<align=center><b>第八十四回　试文字宝玉始提亲　探惊风贾环</b></align>
 <align=center><b>重结怨</b></align>
 
 <align=center><b>第八十四回试文字宝玉始提亲探惊风贾环重结</b></align>
@@ -33783,61 +30312,7 @@ dering was triggered
 又不就走，还要虎头上捉虱子。你看我回了老
 爷，打你不打！”这里赵姨娘正说著，只听贾
 环在外间屋子里更说出些惊心动魄的话来。未
-知何言，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-bmxsg Cached time: 2
-0261112030704 Cache expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.090 seconds Rea
-l time usage: 0.114 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 23309/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.036/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,ms,calls,template) 1
-00.00% 70.639 1 -tot
-al 96.63% 68.258 1 T
-emplate:清朝作品 91.69% 
-64.766 1 Template:PD
--old 86.94% 61.416 1
- Template:License 2.
-42% 1.709 1 Template:
-Center
-　　Render ID 22e985e2
--de46-11f1-9c54-bb63
-f9531c43
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13307:|
-#|:idhash:canonical!zh and timestamp 202
-61112030704 and revi
-sion id 2114221. Ren
-dering was triggered
- because: page_view<align=center><b>第八十五回　贾存周报升郎中任　薛文起复惹</b></align>
+知何言，下回分解。<align=center><b>第八十五回　贾存周报升郎中任　薛文起复惹</b></align>
 <align=center><b>放流刑</b></align>
 
 <align=center><b>第八十五回贾存周报升郎中任薛文起复惹放流</b></align>
@@ -34223,62 +30698,7 @@ dering was triggered
 进来。薛姨妈便问小厮道：“你把大爷的事细
 说与我听听。”小厮道：“我那一天晚上听见
 大爷和二爷说的，把我唬糊涂了。”未知小厮
-说出什么话来，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐547dbdf
-bb6‐mclzg Cached time: 20261112094229 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.042 seconds
- Real time usage: 0.
-054 seconds Preproce
-ssor visited node co
-unt: 57/1000000 Revi
-sion size: 24206/209
-7152 bytes Post‐expa
-nd include size: 292
-3/2097152 bytes Template argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 3954/5000000 bytes 
-Lua time usage: 0.01
-5/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expansion time report (%,
-ms,calls,template) 1
-00.00% 36.920 1 -tot
-al 83.13% 30.693 1 T
-emplate:清朝作品 80.96% 
-29.891 1 Template:PD
--old 77.12% 28.473 1
- Template:License 11.
-57% 4.272 1 Template:
-样式:古典小说 2.05% 0.759 
-1 Template:Center
-　　Render ID 601d3dce
--de7d-11f1-9244-afc3
-63d148df
-　　Saved in parser ca
-che with key zhwikisource:pcache:12372:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112094229 and revi
-sion id 2371672. Ren
-dering was triggered
- because: api-parse<align=center><b>第八十六回　受私贿老官翻案牍　寄闲情淑女</b></align>
+说出什么话来，下回分解。<align=center><b>第八十六回　受私贿老官翻案牍　寄闲情淑女</b></align>
 <align=center><b>解琴书</b></align>
 
 <align=center><b>第八十六回受私贿老官翻案牍寄闲情淑女解琴</b></align>
@@ -34601,62 +31021,7 @@ dering was triggered
 景，却想不出原故来。方才宝玉在这里那么高
 兴，如今好好的看花，怎么又伤起心来。正愁
 著没法儿解，只见宝钗那边打发人来。未知何
-事，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐4ll7l Cached time:
- 20261112020854 Cach
-e expiry: 2592000 Ca
-che expiry source: Template:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time us
-age: 0.073 seconds R
-eal time usage: 0.08
-3 seconds Preprocess
-or visited node coun
-t: 61/1000000 Revisi
-on size: 20314/20971
-52 bytes Post‐expand
- include size: 2923/
-2097152 bytes Templa
-te argument size: 93
-/2097152 bytes Highe
-st expansion depth: 8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursi
-on depth: 0/20 Unstr
-ip post‐expand size:
- 5135/5000000 bytes 
-Lua time usage: 0.02
-6/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 54.735 1 -total 83.82% 45.879 1 T
-emplate:清朝作品 82.15% 
-44.964 1 Template:PD
--old 80.01% 43.795 1
- Template:License 10.
-47% 5.730 1 Template:
-样式:古典小说 2.22% 1.215 
-1 Template:Center
-　　Render ID 02b5cd19
--de3e-11f1-9897-dff7
-1ea00ce6
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13306:|
-#|:idhash:canonical!
-zh and timestamp 20261112020854 and revi
-sion id 2371673. Ren
-dering was triggered
- because: api-parse<align=center><b>第八十七回　感深秋抚琴悲往事　坐禅寂走火</b></align>
+事，下回分解。<align=center><b>第八十七回　感深秋抚琴悲往事　坐禅寂走火</b></align>
 <align=center><b>入邪魔</b></align>
 
 <align=center><b>第八十七回感深秋抚琴悲往事坐禅寂走火入邪</b></align>
@@ -34981,62 +31346,7 @@ dering was triggered
 不出奇，“三十六局杀角势”一时也难会难记，
 独看到“八龙走马”，觉得甚有意思。正在那
 里作想，只听见外面一个人走进院来，连叫彩
-屏。未知是谁，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐vj96f Cached time:
- 20261112020856 Cache expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time us
-age: 0.078 seconds R
-eal time usage: 0.09
-5 seconds Preprocess
-or visited node coun
-t: 77/1000000 Revisi
-on size: 20195/20971
-52 bytes Post‐expand
- include size: 2923/
-2097152 bytes Templa
-te argument size: 93/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursi
-on depth: 1/20 Unstr
-ip post‐expand size:
- 5473/5000000 bytes 
-Lua time usage: 0.02
-6/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,ms,calls,template) 1
-00.00% 58.372 1 -tot
-al 80.01% 46.701 1 T
-emplate:清朝作品 74.56% 
-43.520 1 Template:PD
--old 71.07% 41.483 1
- Template:License 13.
-12% 7.657 1 Template:
-样式:古典小说 2.12% 1.237 
-1 Template:Center
-　　Render ID 03e6f752
--de3e-11f1-bb5c-13c0
-ff8fa44d
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13305:|#|:idhash:canonical!
-zh and timestamp 202
-61112020856 and revi
-sion id 2371678. Ren
-dering was triggered
- because: api-parse<align=center><b>第八十八回　博庭欢宝玉赞孤儿　正家法贾珍</b></align>
+屏。未知是谁，下回分解。<align=center><b>第八十八回　博庭欢宝玉赞孤儿　正家法贾珍</b></align>
 <align=center><b>鞭悍仆</b></align>
 
 <align=center><b>第八十八回博庭欢宝玉赞孤儿正家法贾珍鞭悍</b></align>
@@ -35354,62 +31664,7 @@ dering was triggered
 姑娘在屋里么？”平儿答应了一声，那小丫头掀起帘子进来，却是王夫人打发过来来找贾琏，
 说：“外头有人回要紧的官事。老爷才出了门，
 太太叫快请二爷过去呢。”凤姐听见唬了一跳。
-未知何事，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐cd56g Cached time:
- 20261112020858 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time us
-age: 0.071 seconds Real time usage: 0.08
-3 seconds Preprocess
-or visited node coun
-t: 45/1000000 Revisi
-on size: 20301/20971
-52 bytes Post‐expand
- include size: 2881/
-2097152 bytes Templa
-te argument size: 93
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursi
-on depth: 0/20 Unstr
-ip post‐expand size: 3267/5000000 bytes 
-Lua time usage: 0.02
-8/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 58.292 1 -tot
-al 96.83% 56.443 1 T
-emplate:清朝作品 94.21% 
-54.915 1 Template:PD
--old 91.35% 53.248 1
- Template:License 2.31% 1.346 1 Template:
-Center
-　　Render ID 051828d0
--de3e-11f1-bf70-99db
-9e4f8074
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13304:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020858 and revi
-sion id 2090251. Ren
-dering was triggered
- because: api-parse<align=center><b>第八十九回　人亡物在公子填词　蛇影杯弓颦</b></align>
+未知何事，下回分解。<align=center><b>第八十九回　人亡物在公子填词　蛇影杯弓颦</b></align>
 <align=center><b>卿绝粒</b></align>
 
 <align=center><b>第八十九回人亡物在公子填词蛇影杯弓颦卿绝</b></align>
@@ -35701,62 +31956,7 @@ dering was triggered
 速死。睡梦之中，常听见有人叫宝二奶奶的。
 一片疑心，竟成蛇影。一日竟是绝粒，粥也不
 喝，恹恹一息，垂毙殆尽。未知黛玉性命如何，
-且看下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-hlzdc Cached time: 2
-0261112015615 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (currentyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.058 seconds Rea
-l time usage: 0.070 
-seconds Preprocessor
- visited node count:
- 61/1000000 Revision
- size: 18351/2097152
- bytes Post‐expand i
-nclude size: 2923/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser function count: 0/5
-00 Unstrip recursion
- depth: 1/20 Unstrip
- post‐expand size: 4
-058/5000000 bytes Lu
-a time usage: 0.021/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 47.551 1 -tot
-al 82.99% 39.464 1 Template:清朝作品 80.50% 
-38.281 1 Template:PD
--old 77.76% 36.975 1
- Template:License 12.
-45% 5.922 1 Template:
-样式:古典小说 1.65% 0.785 
-1 Template:Center
-　　Render ID 3e4f8f73
--de3c-11f1-9a32-05fb
-b6fa0ef5
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13303:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112015615 and revision id 2371676. Ren
-dering was triggered
- because: page_view<align=center><b>第九十回　失绵衣贫女耐嗷嘈　送果品小郎惊</b></align>
+且看下回分解。<align=center><b>第九十回　失绵衣贫女耐嗷嘈　送果品小郎惊</b></align>
 <align=center><b>叵测</b></align>
 
 <align=center><b>第九十回失绵衣贫女耐嗷嘈送果品小郎惊叵测</b></align>
@@ -36053,62 +32253,7 @@ dering was triggered
 法儿，要把我拉在浑水里，弄一个不清不白的
 名儿，也未可知。”想到这里，索性倒怕起来。
 正在不得主意的时候，忽听窗外扑哧的笑了一
-声，把薛蝌倒唬了一跳。未知是谁，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐2zm8b Cached time: 2
-0261112032153 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.069 seconds Rea
-l time usage: 0.078 
-seconds Preprocessor
- visited node count:
- 57/1000000 Revision
- size: 18763/2097152
- bytes Post‐expand i
-nclude size: 2920/2097152 bytes Template
- argument size: 90/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 1/20 Unstrip
- post‐expand size: 3
-780/5000000 bytes Lu
-a time usage: 0.025/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 50.172 1 -tot
-al 84.57% 42.429 1 T
-emplate:清朝作品 82.37% 
-41.328 1 Template:PD
--old 79.96% 40.116 1
- Template:License 11.
-18% 5.611 1 Template:
-样式:古典小说 1.81% 0.906 
-1 Template:Center
-　　Render ID 34cc2472
--de48-11f1-a0f5-e786
-ccc6ea29
-　　Saved in parser cache with key zhwikis
-ource:pcache:12315:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112032153 and revi
-sion id 2371679. Ren
-dering was triggered
- because: page_view<align=center><b>第九十一回　纵淫心宝蟾工设计　布疑阵宝玉</b></align>
+声，把薛蝌倒唬了一跳。未知是谁，下回分解。<align=center><b>第九十一回　纵淫心宝蟾工设计　布疑阵宝玉</b></align>
 <align=center><b>妄谈禅</b></align>
 
 <align=center><b>第九十一回纵淫心宝蟾工设计布疑阵宝玉妄谈</b></align>
@@ -36368,62 +32513,7 @@ dering was triggered
 里来问过，说二爷打学里回来了没有。袭人姐
 姐只说已经来了。快去罢。”吓得宝玉站起身
 来往外忙走，黛玉也不敢相留。未知何事，下
-回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-zlrkr Cached time: 2
-0261112033121 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complications: [] CPU time usag
-e: 0.042 seconds Rea
-l time usage: 0.054 
-seconds Preprocessor
- visited node count:
- 53/1000000 Revision
- size: 16379/2097152
- bytes Post‐expand i
-nclude size: 2923/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion depth: 0/20 Unstrip
- post‐expand size: 4
-033/5000000 bytes Lu
-a time usage: 0.015/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 35.829 1 -tot
-al 78.70% 28.197 1 T
-emplate:清朝作品 75.88% 
-27.186 1 Template:PD-old 73.87% 26.466 1
- Template:License 14.
-17% 5.076 1 Template:
-样式:古典小说 3.65% 1.307 
-1 Template:Center
-　　Render ID 875a1b20
--de49-11f1-b3f8-8fc6
-12c92436
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13802:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112033121 and revi
-sion id 2371680. Ren
-dering was triggered because: page_view<align=center><b>第九十二回　评女传巧姐慕贤良　玩母珠贾政</b></align>
+回分解。<align=center><b>第九十二回　评女传巧姐慕贤良　玩母珠贾政</b></align>
 <align=center><b>参聚散</b></align>
 
 <align=center><b>第九十二回评女传巧姐慕贤良玩母珠贾政参聚</b></align>
@@ -36759,61 +32849,7 @@ dering was triggered because: page_view<align=center><b>第九十二回　评�
 钱还自然让些。”贾政道：“我留神就是了。”
 紫英道：“我再听信罢。天气冷，请罢，别送
 了。”贾赦贾政便命贾琏送了出去。未知后事
-如何，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-6d4jk Cached time: 2
-0261112034745 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expiry: false Complicatio
-ns: [] CPU time usag
-e: 0.064 seconds Rea
-l time usage: 0.072 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 21343/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/500 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.028/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 48.003 1 -tot
-al 95.85% 46.009 1 T
-emplate:清朝作品 93.46% 44.864 1 Template:PD
--old 91.18% 43.769 1
- Template:License 2.
-92% 1.401 1 Template:
-Center
-　　Render ID d1dc877c
--de4b-11f1-963f-0169
-20b7b5ed
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13801:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112034745 and revi
-sion id 2114237. Ren
-dering was triggered because: page_view<align=center><b>第九十三回　甄家仆投靠贾家门　水月庵掀翻</b></align>
+如何，下回分解。<align=center><b>第九十三回　甄家仆投靠贾家门　水月庵掀翻</b></align>
 <align=center><b>风月案</b></align>
 
 <align=center><b>第九十三回甄家仆投靠贾家门水月庵掀翻风月</b></align>
@@ -37124,62 +33160,7 @@ dering was triggered because: page_view<align=center><b>第九十三回　甄�
 地方儿，又给赖大磕头。赖大说：“我的小爷，
 你太闹的不象了。不知得罪了谁，闹出这个乱
 儿。你想想谁和你不对罢。”贾芹想了一想，
-忽然想起一个人来。未知是谁，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-bzm5x Cached time: 20261112033317 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.070 seconds Rea
-l time usage: 0.085 
-seconds Preprocessor
- visited node count:
- 57/1000000 Revision
- size: 19661/2097152
- bytes Post‐expand i
-nclude size: 2923/20
-97152 bytes Template argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 1/20 Unstrip
- post‐expand size: 4
-155/5000000 bytes Lu
-a time usage: 0.027/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expansion time report (%,
-ms,calls,template) 1
-00.00% 56.949 1 -tot
-al 84.29% 48.004 1 T
-emplate:清朝作品 81.85% 
-46.611 1 Template:PD
--old 79.08% 45.036 1
- Template:License 11.
-49% 6.543 1 Template:
-样式:古典小说 1.50% 0.856 
-1 Template:Center
-　　Render ID cc7e4e4f
--de49-11f1-984a-45cf
-1ffc9256
-　　Saved in parser ca
-che with key zhwikisource:pcache:13800:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112033317 and revi
-sion id 2371681. Ren
-dering was triggered
- because: page_view<align=center><b>第九十四回　宴海棠贾母赏花妖　失宝玉通灵</b></align>
+忽然想起一个人来。未知是谁，下回分解。<align=center><b>第九十四回　宴海棠贾母赏花妖　失宝玉通灵</b></align>
 <align=center><b>知奇祸</b></align>
 
 <align=center><b>第九十四回宴海棠贾母赏花妖失宝玉通灵知奇</b></align>
@@ -37576,62 +33557,7 @@ dering was triggered
 “你快说罢，怎么这么累赘。”焙茗笑著拍手
 道：“我告诉姑娘，姑娘进去回了，咱们两个
 人都得赏钱呢。你打量什么，宝二爷的那块玉
-呀，我得了准信来了。”未知如何，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐64c57c9
-f96‐kb897 Cached tim
-e: 20261112040021 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (currentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.090 seconds
- Real time usage: 0.
-102 seconds Preproce
-ssor visited node co
-unt: 61/1000000 Revi
-sion size: 24923/209
-7152 bytes Post‐expa
-nd include size: 292
-3/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive parser function count: 
-0/500 Unstrip recurs
-ion depth: 1/20 Unst
-rip post‐expand size:
- 4016/5000000 bytes 
-Lua time usage: 0.02
-7/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 56.273 1 -tot
-al 82.55% 46.452 1 Template:清朝作品 80.05% 
-45.049 1 Template:PD
--old 77.23% 43.461 1
- Template:License 12.
-26% 6.901 1 Template:
-样式:古典小说 1.77% 0.996 
-1 Template:Center
-　　Render ID 9478f912
--de4d-11f1-b717-8186
-471c0651
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13799:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112040021 and revision id 2371682. Ren
-dering was triggered
- because: unknown<align=center><b>第九十五回　因讹成实元妃薨逝　以假混真宝</b></align>
+呀，我得了准信来了。”未知如何，下回分解。<align=center><b>第九十五回　因讹成实元妃薨逝　以假混真宝</b></align>
 <align=center><b>玉疯颠</b></align>
 
 <align=center><b>第九十五回因讹成实元妃薨逝以假混真宝玉疯</b></align>
@@ -37946,63 +33872,7 @@ dering was triggered
 了，才肯有信儿就送来呢。若是难为了这一个
 人，就有真的，人家也不敢拿来了。”贾琏答
 应出去。那人还等著呢，半日不见人来，正在
-那里心里发虚，只见贾琏气忿走出来了。未知何如，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-rf8p7 Cached time: 2
-0261112040224 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.084 seconds Rea
-l time usage: 0.097 
-seconds Preprocessor
- visited node count: 53/1000000 Revision
- size: 19963/2097152
- bytes Post‐expand i
-nclude size: 2923/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-679/5000000 bytes Lu
-a time usage: 0.035/
-10.000 seconds Lua memory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 73.658 1 -tot
-al 84.02% 61.890 1 T
-emplate:清朝作品 81.95% 
-60.364 1 Template:PD
--old 79.37% 58.465 1
- Template:License 11.
-74% 8.649 1 Template:
-样式:古典小说 1.92% 1.414 
-1 Template:Center　　Render ID ddc94c55
--de4d-11f1-8609-9d29
-5be90c58
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12347:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112040224 and revi
-sion id 2371684. Ren
-dering was triggered
- because: page_view<align=center><b>第九十六回　瞒消息凤姐设奇谋　泄机关颦儿</b></align>
+那里心里发虚，只见贾琏气忿走出来了。未知何如，下回分解。<align=center><b>第九十六回　瞒消息凤姐设奇谋　泄机关颦儿</b></align>
 <align=center><b>迷本性</b></align>
 
 <align=center><b>第九十六回瞒消息凤姐设奇谋泄机关颦儿迷本</b></align>
@@ -38321,62 +34191,7 @@ dering was triggered
 道：“阿弥陀佛，可到了家了！”只这一句话
 没说完，只见黛玉身子往前一栽，哇的一声，
 一口血直吐出来。未知性命如何，且听下回分
-解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐598vn Cached time:
- 20261112020913 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time usage: 0.071 seconds R
-eal time usage: 0.08
-0 seconds Preprocess
-or visited node coun
-t: 45/1000000 Revisi
-on size: 20357/20971
-52 bytes Post‐expand
- include size: 2881/
-2097152 bytes Templa
-te argument size: 93
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursi
-on depth: 0/20 Unstrip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.02
-7/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 53.544 1 -tot
-al 96.80% 51.831 1 T
-emplate:清朝作品 94.53% 
-50.616 1 Template:PD
--old 92.29% 49.418 1 Template:License 2.
-20% 1.181 1 Template:
-Center
-　　Render ID 0e08f56b
--de3e-11f1-983f-cd15
-5bde44a4
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13798:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020913 and revi
-sion id 2090330. Ren
-dering was triggered
- because: api-parse<align=center><b>第九十七回　林黛玉焚稿断痴情　薛宝钗出闺</b></align>
+解。<align=center><b>第九十七回　林黛玉焚稿断痴情　薛宝钗出闺</b></align>
 <align=center><b>成大礼</b></align>
 
 <align=center><b>第九十七回林黛玉焚稿断痴情薛宝钗出闺成大</b></align>
@@ -38847,61 +34662,7 @@ dering was triggered
 了一番训饬。大家举酒送行，一班子弟及晚辈
 亲友，直送至十里长亭而别。不言贾政起程赴
 任。且说宝玉回来，旧病陡发，更加昏愦，连
-饮食也不能进了。未知性命如何，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐zpr92 Cached time:
- 20261112020915 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced expiry: false Complicat
-ions: [] CPU time us
-age: 0.050 seconds R
-eal time usage: 0.06
-2 seconds Preprocess
-or visited node coun
-t: 45/1000000 Revisi
-on size: 29826/20971
-52 bytes Post‐expand
- include size: 2881/
-2097152 bytes Templa
-te argument size: 93
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0/500 Unstrip recursi
-on depth: 0/20 Unstr
-ip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.01
-8/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 43.355 1 -tot
-al 97.10% 42.096 1 T
-emplate:清朝作品 94.56% 40.995 1 Template:PD
--old 91.45% 39.647 1
- Template:License 2.
-14% 0.927 1 Template:
-Center
-　　Render ID 0f3a1b78
--de3e-11f1-b228-afe8
-961f8ac0
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13797:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020915 and revi
-sion id 2090339. Ren
-dering was triggered because: api-parse<align=center><b>第九十八回　苦绛珠魂归离恨天　病神瑛泪洒</b></align>
+饮食也不能进了。未知性命如何，下回分解。<align=center><b>第九十八回　苦绛珠魂归离恨天　病神瑛泪洒</b></align>
 <align=center><b>相思地</b></align>
 
 <align=center><b>第九十八回苦绛珠魂归离恨天病神瑛泪洒相思</b></align>
@@ -39186,62 +34947,7 @@ dering was triggered because: api-parse<align=center><b>第九十八回　苦�
 贾母拭了拭眼泪，微笑道：“你又不知要编派
 谁呢，你说来我和姨太太听听。说不笑我们可
 不依。”只见那凤姐未从张口，先用两只手比
-著，笑弯了腰了。未知他说出些什么来，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐7b4ff55ddc‐
-2c2g8 Cached time: 2
-0261112092222 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.095 seconds Rea
-l time usage: 0.110 
-seconds Preprocessor
- visited node count: 45/1000000 Revision
- size: 17891/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.049/
-10.000 seconds Lua memory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 79.357 1 -tot
-al 96.79% 76.810 1 T
-emplate:清朝作品 93.82% 
-74.451 1 Template:PD
--old 90.72% 71.996 1
- Template:License 2.
-11% 1.675 1 Template:
-Center
-　　Render ID 90af9cb2-de7a-11f1-bc57-a114
-acc43752
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13796:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112092222 and revi
-sion id 2090341. Ren
-dering was triggered
- because: page_view<align=center><b>第九十九回　守官箴恶奴同破例　阅邸报老舅</b></align>
+著，笑弯了腰了。未知他说出些什么来，下回分解。<align=center><b>第九十九回　守官箴恶奴同破例　阅邸报老舅</b></align>
 <align=center><b>自担惊</b></align>
 
 <align=center><b>第九十九回守官箴恶奴同破例阅邸报老舅自担</b></align>
@@ -39528,63 +35234,7 @@ dering was triggered
 事。”贾政道：“你们那里知道，只可惜那知
 县听了一个情，把这个官都丢了，还不知道有罪没有呢。”李十儿道：“如今想他也无益，
 外头伺侯著好半天了，请老爷就去罢。”贾政
-不知节度传办何事，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐547dbdf
-bb6‐dw8mp Cached tim
-e: 20261112094532 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.073 seconds
- Real time usage: 0.084 seconds Preproce
-ssor visited node co
-unt: 57/1000000 Revi
-sion size: 18124/209
-7152 bytes Post‐expa
-nd include size: 292
-3/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 5601/5000000 bytes Lua time usage: 0.02
-5/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 50.792 1 -tot
-al 83.01% 42.160 1 T
-emplate:清朝作品 80.78% 
-41.031 1 Template:PD
--old 78.45% 39.848 1
- Template:License 11.
-30% 5.741 1 Template:样式:古典小说 1.96% 0.995 
-1 Template:Center
-　　Render ID cd30d882
--de7d-11f1-b020-319e
-a69a1f57
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13795:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112094532 and revi
-sion id 2371685. Ren
-dering was triggered
- because: api-parse<align=center><b>第一零零回　破好事香菱结深恨　悲远嫁宝玉</b></align>
+不知节度传办何事，且听下回分解。<align=center><b>第一零零回　破好事香菱结深恨　悲远嫁宝玉</b></align>
 <align=center><b>感离情</b></align>
 
 <align=center><b>第一零零回破好事香菱结深恨悲远嫁宝玉感离</b></align>
@@ -39852,61 +35502,7 @@ dering was triggered
 母又想起探春远行，虽不备妆奁，其一应动用
 之物俱该预备，便把凤姐叫来，将老爷的主意
 告诉了一遍，即叫他料理去。凤姐答应，不知
-怎么办理，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.codfw.main‐5c679c8f6f‐
-cbnj9 Cached time: 2
-0261112064533 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.067 seconds Rea
-l time usage: 0.083 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 17033/2097152
- bytes Post‐expand include size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.029/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 55.485 1 -tot
-al 95.91% 53.215 1 T
-emplate:清朝作品 93.07% 
-51.638 1 Template:PD
--old 90.65% 50.295 1
- Template:License 2.
-90% 1.608 1 Template:
-Center
-　　Render ID a87c3741
--de64-11f1-b8cb-f12a
-19aabc49
-　　Saved in parser cache with key zhwikis
-ource:pcache:12314:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112064533 and revi
-sion id 2090281. Ren
-dering was triggered
- because: page_view<align=center><b>第一零一回　大观园月夜感幽魂　散花寺神签</b></align>
+怎么办理，下回分解。<align=center><b>第一零一回　大观园月夜感幽魂　散花寺神签</b></align>
 <align=center><b>惊异兆</b></align>
 
 <align=center><b>第一零一回大观园月夜感幽魂散花寺神签惊异</b></align>
@@ -40285,63 +35881,7 @@ dering was triggered
 是好的，今儿你又偏生看出缘故来了。依你说，
 这‘衣锦还乡’还有什么别的解说？”宝钗正
 要解说，只见王夫人那边打发丫头过来请二奶
-奶。宝钗立刻过去。未知何事，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐547dbdf
-bb6‐d9bv9 Cached tim
-e: 20261112094742 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time usage: 0.067 seconds
- Real time usage: 0.
-076 seconds Preproce
-ssor visited node co
-unt: 57/1000000 Revi
-sion size: 24018/209
-7152 bytes Post‐expa
-nd include size: 292
-3/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 1/20 Unstrip post‐expand size:
- 3780/5000000 bytes 
-Lua time usage: 0.02
-5/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 47.605 1 -tot
-al 84.24% 40.102 1 T
-emplate:清朝作品 82.13% 
-39.097 1 Template:PD
--old 79.71% 37.945 1 Template:License 11.
-09% 5.282 1 Template:
-样式:古典小说 1.82% 0.867 
-1 Template:Center
-　　Render ID 1aad42b8
--de7e-11f1-860e-5b13
-398b9dcc
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:13963:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112094742 and revi
-sion id 2371687. Ren
-dering was triggered
- because: api-parse<align=center><b>第一零二回　宁国府骨肉病灾襟　大观园符水</b></align>
+奶。宝钗立刻过去。未知何事，下回分解。<align=center><b>第一零二回　宁国府骨肉病灾襟　大观园符水</b></align>
 <align=center><b>驱妖孽</b></align>
 
 <align=center><b>第一零二回宁国府骨肉病灾襟大观园符水驱妖</b></align>
@@ -40578,61 +36118,7 @@ dering was triggered
 倒是避重就轻的意思也未可知。”贾赦未听说
 完，便叫贾琏：“先去告诉你婶子知道，且不
 必告诉老太太就是了。”贾琏去回王夫人。未
-知有何话说，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐547dbdfbb6‐jgvvp Cached tim
-e: 20261112094746 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.072 seconds
- Real time usage: 0.
-086 seconds Preproce
-ssor visited node co
-unt: 45/1000000 Revi
-sion size: 14974/209
-7152 bytes Post‐expa
-nd include size: 2881/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.02
-7/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 60.634 1 -tot
-al 95.79% 58.085 1 T
-emplate:清朝作品 92.94% 
-56.352 1 Template:PD
--old 89.62% 54.340 1
- Template:License 3.
-06% 1.857 1 Template:
-Center
-　　Render ID 1d0f9496
--de7e-11f1-8ab8-e75e
-b1ff9122
-　　Saved in parser ca
-che with key zhwikisource:pcache:13964:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112094746 and revi
-sion id 2090315. Ren
-dering was triggered
- because: api-parse<align=center><b>第一零三回　施毒计金桂自焚身　昧真禅雨村</b></align>
+知有何话说，下回分解。<align=center><b>第一零三回　施毒计金桂自焚身　昧真禅雨村</b></align>
 <align=center><b>空遇旧</b></align>
 
 <align=center><b>第一零三回施毒计金桂自焚身昧真禅雨村空遇</b></align>
@@ -40960,61 +36446,7 @@ dering was triggered
 面有期，迟则风浪顿起。果蒙不弃，贫道他日
 尚在渡头候教。”说毕，仍合眼打坐。雨村无
 奈，只得辞了道人出庙。正要过渡，只见一人
-飞奔而来。未知何事，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ext.codfw.main‐547dbdf
-bb6‐d9bv9 Cached tim
-e: 20261112094749 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.063 seconds
- Real time usage: 0.
-074 seconds Preproce
-ssor visited node co
-unt: 45/1000000 Revi
-sion size: 20885/209
-7152 bytes Post‐expand include size: 288
-1/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.02
-7/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase entities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 49.439 1 -tot
-al 96.80% 47.856 1 T
-emplate:清朝作品 94.67% 
-46.804 1 Template:PD
--old 92.13% 45.550 1
- Template:License 2.
-21% 1.093 1 Template:
-Center
-　　Render ID 1ed96038
--de7e-11f1-860e-5b13
-398b9dcc
-　　Saved in parser cache with key zhwikis
-ource:pcache:14229:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112094749 and revi
-sion id 2114244. Ren
-dering was triggered
- because: api-parse<align=center><b>第一零四回　醉金刚小鳅生大浪　痴公子余痛</b></align>
+飞奔而来。未知何事，下回分解。<align=center><b>第一零四回　醉金刚小鳅生大浪　痴公子余痛</b></align>
 <align=center><b>触前情</b></align>
 
 <align=center><b>第一零四回醉金刚小鳅生大浪痴公子余痛触前</b></align>
@@ -41314,62 +36746,7 @@ dering was triggered
 听得外头传进话来，说：“众亲朋因老爷回家，
 都要送戏接风。老爷再三推辞，说不必唱戏，
 竟在家里备了水酒，倒请亲朋过来大家谈谈。
-于是定了后儿摆席请人，所以进来告诉。”不知所请何人，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐547dbdf
-bb6‐4f7j5 Cached tim
-e: 20261112094752 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.044 seconds
- Real time usage: 0.
-058 seconds Preproce
-ssor visited node count: 45/1000000 Revi
-sion size: 18926/209
-7152 bytes Post‐expa
-nd include size: 288
-1/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.01
-7/10.000 seconds Lua memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 41.797 1 -tot
-al 97.25% 40.648 1 T
-emplate:清朝作品 94.86% 
-39.647 1 Template:PD
--old 91.88% 38.405 1
- Template:License 2.
-01% 0.841 1 Template:
-Center
-　　Render ID 20a32313-de7e-11f1-964f-5743
-03e71073
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:14230:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112094752 and revi
-sion id 2090447. Ren
-dering was triggered
- because: api-parse<align=center><b>第一零五回　锦衣军查抄宁国府　骢马使弹劾</b></align>
+于是定了后儿摆席请人，所以进来告诉。”不知所请何人，下回分解。<align=center><b>第一零五回　锦衣军查抄宁国府　骢马使弹劾</b></align>
 <align=center><b>平安州</b></align>
 
 <align=center><b>第一零五回锦衣军查抄宁国府骢马使弹劾平安</b></align>
@@ -41626,62 +37003,7 @@ dering was triggered
 忒不成事体。如今老太太与琏儿媳妇是死是活
 还不知道呢。你再打听去，我到老太太那边瞧瞧。若有信，能够早一步才好。”正说著，听
 见里头乱嚷出来说：“老太太不好了！”急得
-贾政即忙进去。未知生死如何，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-d5p82 Cached time: 2
-0261112060754 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.060 seconds Rea
-l time usage: 0.070 seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 16446/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lua time usage: 0.027/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 46.167 1 -tot
-al 96.91% 44.741 1 T
-emplate:清朝作品 94.69% 
-43.716 1 Template:PD
--old 92.10% 42.520 1
- Template:License 2.
-16% 0.997 1 Template:Center
-　　Render ID 66042c77
--de5f-11f1-bf7a-cd0a
-dd985c29
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12348:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112060754 and revi
-sion id 2114531. Ren
-dering was triggered
- because: page_view<align=center><b>第一零六回　王熙凤致祸抱羞惭　贾太君祷天</b></align>
+贾政即忙进去。未知生死如何，下回分解。<align=center><b>第一零六回　王熙凤致祸抱羞惭　贾太君祷天</b></align>
 <align=center><b>消祸患</b></align>
 
 <align=center><b>第一零六回王熙凤致祸抱羞惭贾太君祷天消祸</b></align>
@@ -41952,62 +37274,7 @@ dering was triggered
 众人，早打了主意在心里了，且听贾赦等事审
 得怎样再定。
 　　一日正在书房筹算，只见一人飞奔进来说：“请老爷快进内廷问话。”贾政听了心下著忙，
-只得进去。未知凶吉，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐7b4ff55ddc‐
-2btrh Cached time: 2
-0261112091744 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.043 seconds Rea
-l time usage: 0.055 
-seconds Preprocessor visited node count:
- 45/1000000 Revision
- size: 17344/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.018/10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 36.346 1 -tot
-al 95.74% 34.799 1 T
-emplate:清朝作品 89.03% 
-32.358 1 Template:PD
--old 84.43% 30.687 1
- Template:License 2.
-97% 1.081 1 Template:
-Center　　Render ID eafc2f54
--de79-11f1-ae4b-a389
-a0798c0a
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:14231:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112091744 and revi
-sion id 2142539. Ren
-dering was triggered
- because: diff-page<align=center><b>第一零七回　散余资贾母明大义　复世职政老</b></align>
+只得进去。未知凶吉，下回分解。<align=center><b>第一零七回　散余资贾母明大义　复世职政老</b></align>
 <align=center><b>沐天恩</b></align>
 
 <align=center><b>第一零七回散余资贾母明大义复世职政老沐天</b></align>
@@ -42306,61 +37573,7 @@ dering was triggered
 走。那包勇本是直爽的脾气，投了主子他便赤
 心护主，岂知贾政反倒责骂他。他也不敢再辨，
 只得收拾行李往园中看守浇灌去了。未知后事
-如何，下回分解。
-　　NewPP limit report Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-xzqbw Cached time: 2
-0261112034259 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.094 seconds Rea
-l time usage: 0.111 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 18946/2097152 bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.048/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Number of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 81.182 1 -tot
-al 94.17% 76.447 1 T
-emplate:清朝作品 91.26% 
-74.085 1 Template:PD
--old 88.62% 71.948 1
- Template:License 2.
-76% 2.238 1 Template:
-Center
-　　Render ID 27646dfa
--de4b-11f1-96d6-29de
-c6abf44c　　Saved in parser ca
-che with key zhwikis
-ource:pcache:14232:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112034259 and revi
-sion id 2090292. Ren
-dering was triggered
- because: page_view<align=center><b>第一零八回　强欢笑蘅芜庆生辰　死缠绵潇湘</b></align>
+如何，下回分解。<align=center><b>第一零八回　强欢笑蘅芜庆生辰　死缠绵潇湘</b></align>
 <align=center><b>闻鬼哭</b></align>
 
 <align=center><b>第一零八回强欢笑蘅芜庆生辰死缠绵潇湘闻鬼</b></align>
@@ -42692,62 +37905,7 @@ dering was triggered
 春那里去了。余者各自回去。不题。独有宝玉
 回到房中，嗳声叹气。宝钗明知其故，也不理他，只是怕他忧闷，勾出旧病来，便进里间叫
 袭人来细问他宝玉到园怎么的光景。未知袭人
-怎生回说，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐68454d64df‐
-vx9tj Cached time: 2
-0261130085059 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.076 seconds Rea
-l time usage: 0.089 seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 21282/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lua time usage: 0.029/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 57.446 1 -tot
-al 95.46% 54.837 1 T
-emplate:清朝作品 92.11% 
-52.913 1 Template:PD
--old 88.88% 51.059 1
- Template:License 3.
-03% 1.739 1 Template:Center
-　　Render ID 29c41f2d
--ec9b-11f1-bd18-87a0
-b2aec90e
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:14233:|
-#|:idhash:canonical!
-zh and timestamp 202
-61130085059 and revi
-sion id 2142543. Ren
-dering was triggered
- because: page_view<align=center><b>第一零九回　候芳魂五儿承错爱　还孽债迎女</b></align>
+怎生回说，下回分解。<align=center><b>第一零九回　候芳魂五儿承错爱　还孽债迎女</b></align>
 <align=center><b>返真元</b></align>
 
 <align=center><b>第一零九回候芳魂五儿承错爱还孽债迎女返真</b></align>
@@ -43179,61 +38337,7 @@ dering was triggered
 要什么只管说，可以不必坐起来才好。”贾母
 道：“我喝了口水，心里好些，略靠著和你们
 说说话。”珍珠等用手轻轻的扶起，看见贾母
-这回精神好些。未知生死，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.eqiad.main‐64c57c9f96‐89vn6 Cached tim
-e: 20261112040130 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.046 seconds
- Real time usage: 0.
-060 seconds Preproce
-ssor visited node co
-unt: 45/1000000 Revi
-sion size: 27455/209
-7152 bytes Post‐expa
-nd include size: 2881/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.01
-8/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 41.395 1 -tot
-al 93.39% 38.660 1 T
-emplate:清朝作品 91.18% 
-37.743 1 Template:PD
--old 88.37% 36.581 1
- Template:License 5.
-60% 2.320 1 Template:
-Center
-　　Render ID bd9997b8
--de4d-11f1-9a86-f9e4
-11e5cc86
-　　Saved in parser ca
-che with key zhwikisource:pcache:14234:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112040130 and revi
-sion id 2142554. Ren
-dering was triggered
- because: unknown<align=center><b>第一一零回　史太君寿终归地府　王凤姐力诎</b></align>
+这回精神好些。未知生死，下回分解。<align=center><b>第一一零回　史太君寿终归地府　王凤姐力诎</b></align>
 <align=center><b>失人心</b></align>
 
 <align=center><b>第一一零回史太君寿终归地府王凤姐力诎失人</b></align>
@@ -43552,62 +38656,7 @@ dering was triggered
 黑，嗓子里一甜，便喷出鲜红的血来，身子站
 不住，就蹲倒在地。幸亏平儿急忙过来扶住。
 只见凤姐的血吐个不住。未知性命如何，下回
-分解。
-　　NewPP limit report
- Parsed by mw‐web.eq
-iad.main‐784b855b47‐
-8z6gt Cached time: 2
-0261112033122 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usage: 0.120 seconds Rea
-l time usage: 0.135 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 20285/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.053/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 87.181 1 -tot
-al 96.72% 84.318 1 T
-emplate:清朝作品 93.09% 
-81.156 1 Template:PD
--old 89.73% 78.229 1 Template:License 2.
-35% 2.053 1 Template:
-Center
-　　Render ID 87f2ac24
--de49-11f1-8708-ad4f
-32c98270
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12313:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112033122 and revi
-sion id 2142612. Ren
-dering was triggered
- because: page_view<align=center><b>第一一一回　鸳鸯女殉主登太虚　狗彘奴欺天</b></align>
+分解。<align=center><b>第一一一回　鸳鸯女殉主登太虚　狗彘奴欺天</b></align>
 <align=center><b>招伙盗</b></align>
 
 <align=center><b>第一一一回鸳鸯女殉主登太虚狗彘奴欺天招伙</b></align>
@@ -43953,62 +39002,7 @@ dering was triggered
 子，必是他们通同一气的。”凤姐听了，气的
 眼睛直瞪瞪的便说：“把那些上夜的女人都拴
 起来，交给营里审问。”众人叫苦连天，跪地哀求。不知怎生发放，并失去的物有无著落，
-下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐547dbdf
-bb6‐twllc Cached tim
-e: 20261112094852 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.071 seconds
- Real time usage: 0.
-082 seconds Preprocessor visited node co
-unt: 45/1000000 Revi
-sion size: 22024/209
-7152 bytes Post‐expa
-nd include size: 288
-1/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.027/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 52.195 1 -tot
-al 97.05% 50.656 1 T
-emplate:清朝作品 94.99% 
-49.578 1 Template:PD
--old 92.76% 48.417 1
- Template:License 2.
-17% 1.132 1 Template:
-Center　　Render ID 44665d39
--de7e-11f1-939f-6fc0
-dea32cf4
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:14235:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112094852 and revi
-sion id 2142665. Ren
-dering was triggered
- because: api-parse<align=center><b>第一一二回　活冤孽妙尼遭大劫　死雠仇赵妾</b></align>
+下回分解。<align=center><b>第一一二回　活冤孽妙尼遭大劫　死雠仇赵妾</b></align>
 <align=center><b>赴冥曹</b></align>
 
 <align=center><b>第一一二回活冤孽妙尼遭大劫死雠仇赵妾赴冥</b></align>
@@ -44348,61 +39342,7 @@ dering was triggered
 贾琏也不敢言语。贾政道：“传出话去，让人
 带了大夫瞧瞧去。”贾琏急忙答应著出来，叫
 人带了大夫到铁槛寺去瞧赵姨娘。未知死活，
-下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐547dbdf
-bb6‐bxj6k Cached tim
-e: 20261112094856 Cache expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.085 seconds
- Real time usage: 0.
-096 seconds Preproce
-ssor visited node co
-unt: 45/1000000 Revi
-sion size: 21265/209
-7152 bytes Post‐expa
-nd include size: 288
-1/2097152 bytes Temp
-late argument size: 93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 3267/5000000 bytes 
-Lua time usage: 0.02
-9/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,ms,calls,template) 1
-00.00% 58.563 1 -tot
-al 95.94% 56.186 1 T
-emplate:清朝作品 93.06% 
-54.500 1 Template:PD
--old 89.88% 52.636 1
- Template:License 3.
-06% 1.789 1 Template:
-Center
-　　Render ID 46c8bd9f
--de7e-11f1-bcc8-bd51
-a2ebc3f3
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:14236:|
-#|:idhash:canonical!zh and timestamp 202
-61112094856 and revi
-sion id 2142698. Ren
-dering was triggered
- because: api-parse<align=center><b>第一一三回　忏宿冤凤姐托村妪　释旧憾情婢</b></align>
+下回分解。<align=center><b>第一一三回　忏宿冤凤姐托村妪　释旧憾情婢</b></align>
 <align=center><b>感痴郎</b></align>
 
 <align=center><b>第一一三回忏宿冤凤姐托村妪释旧憾情婢感痴</b></align>
@@ -44733,62 +39673,7 @@ dering was triggered
 泪悲啼。可怜那死的倒未必知道，这活的真真
 是苦恼伤心，无休无了。算来竟不如草木石头，
 无知无觉，倒也心中干净！”想到此处，倒把一片酸热之心一时冰冷了。才要收拾睡时，只
-听东院里吵嚷起来。未知何事，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-gcxjx Cached time: 2
-0261112053046 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.071 seconds Rea
-l time usage: 0.079 
-seconds Preprocessor visited node count:
- 45/1000000 Revision
- size: 21063/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.034/10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 55.486 1 -tot
-al 96.58% 53.590 1 T
-emplate:清朝作品 94.21% 
-52.273 1 Template:PD
--old 91.75% 50.910 1
- Template:License 2.
-40% 1.332 1 Template:
-Center　　Render ID 3606547c
--de5a-11f1-b56f-73d5
-9ac74f3c
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:14237:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112053046 and revi
-sion id 2114537. Ren
-dering was triggered
- because: page_view<align=center><b>第一一四回　王熙凤历幻返金陵　甄应嘉蒙恩</b></align>
+听东院里吵嚷起来。未知何事，下回分解。<align=center><b>第一一四回　王熙凤历幻返金陵　甄应嘉蒙恩</b></align>
 <align=center><b>还玉阙</b></align>
 
 <align=center><b>第一一四回王熙凤历幻返金陵甄应嘉蒙恩还玉</b></align>
@@ -45026,61 +39911,7 @@ dering was triggered
 象。”宝钗听了道：“嗳，你说话怎么越发不
 留神了，什么男人同你一样都说出来了，还叫
 我们瞧去吗！”宝玉听了，知是失言，脸上一
-红，连忙的还要解说。不知何话，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.codfw.main‐5c679c8f6f‐
-2hg5f Cached time: 2
-0261112041156 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.074 seconds Rea
-l time usage: 0.082 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 15088/2097152
- bytes Post‐expand include size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3
-267/5000000 bytes Lu
-a time usage: 0.038/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entities loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 59.276 1 -tot
-al 97.10% 57.555 1 T
-emplate:清朝作品 95.07% 
-56.352 1 Template:PD
--old 93.18% 55.232 1
- Template:License 2.
-04% 1.206 1 Template:
-Center
-　　Render ID 32b997c6
--de4f-11f1-8d33-fbde
-5a58fe34
-　　Saved in parser cache with key zhwikis
-ource:pcache:14239:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112041156 and revi
-sion id 2114538. Ren
-dering was triggered
- because: page_view<align=center><b>第一一五回　惑偏私惜春矢素志　证同类宝玉</b></align>
+红，连忙的还要解说。不知何话，下回分解。<align=center><b>第一一五回　惑偏私惜春矢素志　证同类宝玉</b></align>
 <align=center><b>失相知</b></align>
 
 <align=center><b>第一一五回惑偏私惜春矢素志证同类宝玉失相</b></align>
@@ -45412,62 +40243,7 @@ dering was triggered
 过来了，便要坐起来。麝月上去轻轻的扶起，
 因心里喜欢，忘了情说道：“真是宝贝，才看见了一会儿就好了。亏的当初没有砸破。”宝
 玉听了这话，神色一变，把玉一撂，身子往后
-一仰。未知死活，下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐547dbdf
-bb6‐pz8gx Cached tim
-e: 20261112094908 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.074 seconds
- Real time usage: 0.088 seconds Preproce
-ssor visited node co
-unt: 45/1000000 Revi
-sion size: 21029/209
-7152 bytes Post‐expa
-nd include size: 288
-1/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 0/20 Unst
-rip post‐expand size:
- 3267/5000000 bytes Lua time usage: 0.03
-0/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 60.843 1 -tot
-al 94.96% 57.779 1 T
-emplate:清朝作品 92.20% 
-56.094 1 Template:PD
--old 89.30% 54.331 1
- Template:License 3.
-98% 2.421 1 Template:Center
-　　Render ID 4defcd1c
--de7e-11f1-9acd-b110
-ac753042
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:12349:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112094908 and revi
-sion id 2143109. Ren
-dering was triggered
- because: api-parse<align=center><b>第一一六回　得通灵幻境悟仙缘　送慈柩故乡</b></align>
+一仰。未知死活，下回分解。<align=center><b>第一一六回　得通灵幻境悟仙缘　送慈柩故乡</b></align>
 <align=center><b>全孝道</b></align>
 
 <align=center><b>第一一六回得通灵幻境悟仙缘送慈柩故乡全孝</b></align>
@@ -45796,62 +40572,7 @@ dering was triggered
 一万银子呢。太太著急，叫琏二爷和他讲去，
 偏偏琏二爷又不在家。那和尚在外头说些疯话，
 太太叫请二奶奶过去商量。”不知怎样打发那
-和尚，下回分解。
-　　NewPP limit report Parsed by mw‐api‐ex
-t.codfw.main‐547dbdf
-bb6‐hrsj6 Cached tim
-e: 20261112094911 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.071 seconds
- Real time usage: 0.
-085 seconds Preproce
-ssor visited node co
-unt: 61/1000000 Revi
-sion size: 20742/2097152 bytes Post‐expa
-nd include size: 292
-3/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 1/20 Unst
-rip post‐expand size:
- 3836/5000000 bytes 
-Lua time usage: 0.02
-6/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Number of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 54.604 1 -tot
-al 83.18% 45.417 1 T
-emplate:清朝作品 80.77% 
-44.105 1 Template:PD
--old 78.12% 42.655 1
- Template:License 11.
-70% 6.390 1 Template:
-样式:古典小说 2.10% 1.145 
-1 Template:Center
-　　Render ID 4fb98884
--de7e-11f1-903e-7d2f729213cf
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:14240:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112094911 and revi
-sion id 2371688. Ren
-dering was triggered
- because: api-parse<align=center><b>第一一七回　阻超凡佳人双护玉　欣聚党恶子</b></align>
+和尚，下回分解。<align=center><b>第一一七回　阻超凡佳人双护玉　欣聚党恶子</b></align>
 <align=center><b>独承家</b></align>
 
 <align=center><b>第一一七回阻超凡佳人双护玉欣聚党恶子独承</b></align>
@@ -46214,62 +40935,7 @@ dering was triggered
 下小姑子，逼他出了家了就完了。若说到外头去呢，断断使不得。若在家里呢，太太们都在
 这里，算我的主意罢。叫蔷哥儿写封书子给你
 珍大爷琏二叔就是了。”贾蔷等答应了。不知
-邢王二夫人依与不依，下回分解。
-　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-6j8b8 Cached time: 2
-0261112032306 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.088 seconds Real time usage: 0.096 
-seconds Preprocessor
- visited node count:
- 45/1000000 Revision
- size: 23133/2097152
- bytes Post‐expand i
-nclude size: 2881/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 0/20 Unstrip
- post‐expand size: 3267/5000000 bytes Lu
-a time usage: 0.048/
-10.000 seconds Lua m
-emory usage: 701705/
-52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 69.452 1 -tot
-al 97.99% 68.057 1 T
-emplate:清朝作品 96.07% 
-66.724 1 Template:PD
--old 94.02% 65.298 1
- Template:License 1.28% 0.886 1 Template:
-Center
-　　Render ID 604f1b33
--de48-11f1-8248-67d7
-1736aec3
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:14241:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112032306 and revi
-sion id 2114540. Ren
-dering was triggered
- because: page_view<align=center><b>第一一八回　记微嫌舅兄欺弱女　惊谜语妻妾</b></align>
+邢王二夫人依与不依，下回分解。<align=center><b>第一一八回　记微嫌舅兄欺弱女　惊谜语妻妾</b></align>
 <align=center><b>谏痴人</b></align>
 
 <align=center><b>第一一八回记微嫌舅兄欺弱女惊谜语妻妾谏痴</b></align>
@@ -46629,63 +41295,7 @@ dering was triggered
 然能够一辈子是丫头，你这个造化比我们还大
 呢！”莺儿听见这话似乎又是疯话了，恐怕自
 己招出宝玉的病根来，打算著要走。只见宝玉
-笑著说道：“傻丫头，我告诉你罢。”未知宝玉又说出什么话来，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐547dbdf
-bb6‐g2mqj Cached tim
-e: 20261112094918 Ca
-che expiry: 2592000 
-Cache expiry source:
- Template:PD‐old (cu
-rrentyear) Reduced e
-xpiry: false Complic
-ations: [] CPU time 
-usage: 0.073 seconds
- Real time usage: 0.
-085 seconds Preproce
-ssor visited node count: 53/1000000 Revi
-sion size: 22743/209
-7152 bytes Post‐expa
-nd include size: 292
-3/2097152 bytes Temp
-late argument size: 
-93/2097152 bytes Hig
-hest expansion depth:
- 8/100 Expensive par
-ser function count: 
-0/500 Unstrip recurs
-ion depth: 1/20 Unst
-rip post‐expand size:
- 3706/5000000 bytes 
-Lua time usage: 0.02
-5/10.000 seconds Lua memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 51.530 1 -tot
-al 83.10% 42.820 1 T
-emplate:清朝作品 80.81% 
-41.644 1 Template:PD
--old 78.16% 40.276 1
- Template:License 12.
-13% 6.249 1 Template:
-样式:古典小说 1.96% 1.011 
-1 Template:Center　　Render ID 53e5a3b7
--de7e-11f1-9fb0-73be
-bca7f576
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:14228:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112094918 and revi
-sion id 2371689. Ren
-dering was triggered
- because: api-parse<align=center><b>第一一九回　中乡魁宝玉却尘缘　沐皇恩贾家</b></align>
+笑著说道：“傻丫头，我告诉你罢。”未知宝玉又说出什么话来，且听下回分解。<align=center><b>第一一九回　中乡魁宝玉却尘缘　沐皇恩贾家</b></align>
 <align=center><b>延世泽</b></align>
 
 <align=center><b>第一一九回中乡魁宝玉却尘缘沐皇恩贾家延世</b></align>
@@ -47139,63 +41749,7 @@ dering was triggered
 请安，各自提各自的苦处。又说到“皇上隆恩，
 咱们家该兴旺起来了。想来宝二爷必回来的。”
 正说到这话，只见秋纹急忙来说：“袭人不好
-了！”不知何事，且听下回分解。
-　　NewPP limit report
- Parsed by mw‐api‐ex
-t.codfw.main‐798fbc8
-44‐qk85b Cached time:
- 20261112020954 Cach
-e expiry: 2592000 Ca
-che expiry source: T
-emplate:PD‐old (curr
-entyear) Reduced exp
-iry: false Complicat
-ions: [] CPU time usage: 0.044 seconds R
-eal time usage: 0.05
-4 seconds Preprocess
-or visited node coun
-t: 53/1000000 Revisi
-on size: 28662/20971
-52 bytes Post‐expand
- include size: 2923/
-2097152 bytes Templa
-te argument size: 93
-/2097152 bytes Highe
-st expansion depth: 
-8/100 Expensive pars
-er function count: 0
-/500 Unstrip recursi
-on depth: 0/20 Unstrip post‐expand size:
- 3625/5000000 bytes 
-Lua time usage: 0.01
-5/10.000 seconds Lua
- memory usage: 70170
-5/52428800 bytes Num
-ber of Wikibase enti
-ties loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 35.627 1 -tot
-al 81.93% 29.191 1 T
-emplate:清朝作品 78.94% 
-28.126 1 Template:PD
--old 76.28% 27.176 1 Template:License 11.
-63% 4.143 1 Template:
-样式:古典小说 1.71% 0.609 
-1 Template:Center
-　　Render ID 26790f9f
--de3e-11f1-84b4-b1ae
-ddf2d8b6
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:14242:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112020954 and revi
-sion id 2371691. Ren
-dering was triggered
- because: api-parse<align=center><b>第一二零回　甄士隐详说太虚情　贾雨村归结</b></align>
+了！”不知何事，且听下回分解。<align=center><b>第一二零回　甄士隐详说太虚情　贾雨村归结</b></align>
 <align=center><b>红楼梦</b></align>
 
 <align=center><b>第一二零回甄士隐详说太虚情贾雨村归结红楼</b></align>
@@ -47570,59 +42124,4 @@ dering was triggered
 后人见了这本奇传，亦曾题过四句偈语，为作
 者缘起之言更转一竿头云：
 　　　　说到辛酸处，荒唐愈可悲。
-　　　　由来同一梦，休笑世人痴！　　NewPP limit report
- Parsed by mw‐web.co
-dfw.main‐5c679c8f6f‐
-9x86m Cached time: 2
-0261112034939 Cache 
-expiry: 2592000 Cach
-e expiry source: Tem
-plate:PD‐old (curren
-tyear) Reduced expir
-y: false Complicatio
-ns: [] CPU time usag
-e: 0.079 seconds Rea
-l time usage: 0.088 
-seconds Preprocessor
- visited node count:
- 61/1000000 Revision size: 23476/2097152
- bytes Post‐expand i
-nclude size: 2923/20
-97152 bytes Template
- argument size: 93/2
-097152 bytes Highest
- expansion depth: 8/
-100 Expensive parser
- function count: 0/5
-00 Unstrip recursion
- depth: 1/20 Unstrip
- post‐expand size: 4
-007/5000000 bytes Lu
-a time usage: 0.027/
-10.000 seconds Lua m
-emory usage: 701705/52428800 bytes Numbe
-r of Wikibase entiti
-es loaded: 0/500
-　　Transclusion expan
-sion time report (%,
-ms,calls,template) 1
-00.00% 55.888 1 -tot
-al 80.30% 44.878 1 T
-emplate:清朝作品 77.20% 
-43.144 1 Template:PD
--old 74.17% 41.454 1
- Template:License 14.
-56% 8.136 1 Template:
-样式:古典小说 1.56% 0.873 
-1 Template:Center
-　　Render ID 15cf964f-de4c-11f1-a047-f7c2
-e5d9ff3a
-　　Saved in parser ca
-che with key zhwikis
-ource:pcache:14243:|
-#|:idhash:canonical!
-zh and timestamp 202
-61112034939 and revi
-sion id 2371692. Ren
-dering was triggered
- because: page_view
+　　　　由来同一梦，休笑世人痴！
